@@ -1,0 +1,22 @@
+{
+  "queued_at_KST": "2026-11-23T01:55:19.790879+09:00",
+  "reason_run": "6b031beb539d6349959fddca",
+  "burst_gate_gain_us": 18,
+  "burst_gate_noise_us": 15,
+  "measurements": [
+    {
+      "label": "crt-carry-s6",
+      "commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+      "seeds": 6
+    },
+    {
+      "label": "hyb-crt-carry-s6",
+      "commit": "0750b1b02093508386e013afd22ad2cb8fc89aa8",
+      "seeds": 6
+    }
+  ],
+  "hybrid_base_commit": "01e50ca9970ea92d95744abe9e55d7c23ed8b79a",
+  "remote_hash_verified": true,
+  "runner_restarted": false,
+  "adopted": false
+}

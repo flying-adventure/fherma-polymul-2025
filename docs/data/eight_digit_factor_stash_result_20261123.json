@@ -1,0 +1,192 @@
+{
+  "label": "bench-eight-factor-stash",
+  "commit": "18ebc033adbec220a542ee8a4c08c369dfd0e194",
+  "candidate_commits": {
+    "F": "7dd6bc1933276fa1f2a2b17d62430dcd06e4fbd0",
+    "FM": "91f2a01ca715f06199e93a90aabf86c207d61461"
+  },
+  "job_id": "6b044071539d634995cb420b",
+  "run": {
+    "id": "6b044541539d634995cc2df3",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.020530438,
+          "median": 0.0205465735,
+          "mean": 0.0205465735,
+          "max": 0.020562709
+        },
+        "memory_mb": {
+          "min": 19672.9,
+          "median": 19672.9,
+          "max": 19672.9
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43895,
+            "max": 43895
+          },
+          "gpu_power_w": {
+            "min": 403.3,
+            "max": 403.3
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 58,
+            "max": 58
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 60,
+            "max": 60
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08265526649999999,
+            "total": 0.16531053299999998
+          },
+          "d2h_s": {
+            "median": 0.070496042,
+            "total": 0.140992084
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19672.9,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U s=16818 m=16475 f=23185 fm=20504 s2=16792 m2=16447 f2=23384 fm2=20454 n=48 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.020562709,
+            "memory_mb": 19672.9,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081854818,
+              "d2h_s": 0.070181157
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.020530438,
+            "memory_mb": 19672.9,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.083455715,
+              "d2h_s": 0.070810927
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T13:53:05.671Z",
+    "finished_at": "2026-11-23T13:58:55.745Z",
+    "failure": null
+  },
+  "diagnostic_note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U s=16818 m=16475 f=23185 fm=20504 s2=16792 m2=16447 f2=23384 fm2=20454 n=48 c=0/0/0/0/0/0/0",
+  "measurements_us": {
+    "S": [
+      16818,
+      16792
+    ],
+    "M": [
+      16475,
+      16447
+    ],
+    "F": [
+      23185,
+      23384
+    ],
+    "FM": [
+      20504,
+      20454
+    ]
+  },
+  "eta_us": 199,
+  "difference_ranges_us": {
+    "M_minus_S": [
+      -371,
+      -317
+    ],
+    "F_minus_S": [
+      6367,
+      6592
+    ],
+    "FM_minus_S": [
+      3636,
+      3712
+    ],
+    "FM_minus_F": [
+      -2930,
+      -2681
+    ],
+    "FM_minus_M": [
+      3979,
+      4057
+    ]
+  },
+  "interaction_FM_minus_M_minus_F_plus_S_us": [
+    -2613,
+    -2310
+  ],
+  "range_definition": "Full cross-product of duplicate medians; not statistical confidence intervals.",
+  "edge_patterns": 6,
+  "independent_oracle_checks": 4,
+  "whole_output_comparisons": 7,
+  "all_diagnostic_correctness_differences_zero": true,
+  "normal_case_SHA_matches_verified_baseline": true,
+  "normal_cases_are": "FM; no R inside this comparison",
+  "interpretation": "F and FM fail the full-pipeline speed gate versus S. M recovers more time on F than on S, but does not offset the added cost of this full eight-point mixed-prime implementation. Do not score F/FM alone again or build FIC/FMIC now. Q avoids the full 8-point digit transform and 31-bit canonical branch; verify QIC and QICT as distinct, locally reviewed candidates against measured IC and operating R. No measured gains added across runs.",
+  "adopted": false
+}

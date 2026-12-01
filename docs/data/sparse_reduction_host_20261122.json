@@ -1,0 +1,8 @@
+{
+  "source_sha256": "26ed4aee0491ee89cf17b28451f6fc521c98cf0eea037485c443a31971a1354e",
+  "actual_cpp_body_cases": 126976,
+  "fixed_8169_cases": 4096,
+  "ASan_UBSan": true,
+  "scope": "CUDA C++ arithmetic body using CPU models of umulhi/funnelshift; inline PTX branch and GPU scheduling are not executed",
+  "GPU_runtime_verified": false
+}

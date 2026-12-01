@@ -1,0 +1,220 @@
+{
+  "parent": "d18ad9116d807a4780333e364fc72290e10abe5c",
+  "native_ptx_cmake_link": true,
+  "all_stack_local_zero": true,
+  "off_all6_exact_parent": true,
+  "on_other5_exact_parent": true,
+  "registers": {
+    "on": {
+      "k_crt8": 128,
+      "k_crt": 122,
+      "k_i1": 48,
+      "k_f2": 122,
+      "k_conv": 96,
+      "k_icrt64": 120
+    },
+    "off": {
+      "k_crt8": 128,
+      "k_crt": 122,
+      "k_i1": 72,
+      "k_f2": 122,
+      "k_conv": 96,
+      "k_icrt64": 120
+    }
+  },
+  "static_shared_includes_reserved": {
+    "on": {
+      "k_crt8": 1024,
+      "k_crt": 1024,
+      "k_i1": 1024,
+      "k_f2": 17472,
+      "k_conv": 1056,
+      "k_icrt64": 1024
+    },
+    "off": {
+      "k_crt8": 1024,
+      "k_crt": 1024,
+      "k_i1": 9216,
+      "k_f2": 17472,
+      "k_conv": 1056,
+      "k_icrt64": 1024
+    }
+  },
+  "kernels": {
+    "parent": {
+      "k_crt8": {
+        "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "instructions": 3520,
+        "shfl": 60,
+        "imad_hi": 2
+      },
+      "k_crt": {
+        "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "instructions": 5672,
+        "shfl": 194,
+        "imad_hi": 6
+      },
+      "k_i1": {
+        "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+        "instructions": 336,
+        "shfl": 0,
+        "imad_hi": 24
+      },
+      "k_f2": {
+        "sha256": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644",
+        "instructions": 4104,
+        "shfl": 32,
+        "imad_hi": 488
+      },
+      "k_conv": {
+        "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "instructions": 1536,
+        "shfl": 0,
+        "imad_hi": 70
+      },
+      "k_icrt64": {
+        "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+        "instructions": 6176,
+        "shfl": 224,
+        "imad_hi": 168
+      }
+    },
+    "on": {
+      "k_crt8": {
+        "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "instructions": 3520,
+        "shfl": 60,
+        "imad_hi": 2
+      },
+      "k_crt": {
+        "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "instructions": 5672,
+        "shfl": 194,
+        "imad_hi": 6
+      },
+      "k_i1": {
+        "sha256": "b829d6197418ab89824e95a573feae29957148d70634fb7fd8364832b1caef2f",
+        "instructions": 392,
+        "shfl": 28,
+        "imad_hi": 24
+      },
+      "k_f2": {
+        "sha256": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644",
+        "instructions": 4104,
+        "shfl": 32,
+        "imad_hi": 488
+      },
+      "k_conv": {
+        "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "instructions": 1536,
+        "shfl": 0,
+        "imad_hi": 70
+      },
+      "k_icrt64": {
+        "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+        "instructions": 6176,
+        "shfl": 224,
+        "imad_hi": 168
+      }
+    }
+  },
+  "resources": {
+    "on": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:48 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:122 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e38k_icrt64EPKjPjPK5uint2S5_iS1_:\n  REG:120 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n",
+    "off": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:72 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:122 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e38k_icrt64EPKjPjPK5uint2S5_iS1_:\n  REG:120 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n"
+  },
+  "model": {
+    "source_sha256": "2c11877a387023579718e7b24983a0157616d9b50c774c5f465339e15be28ed4",
+    "lazy_residues": 2126848,
+    "mutants_detected": {
+      "skip_store_exchange": true,
+      "wrong_v4_order": true
+    },
+    "owned_digit_columns": 1024,
+    "owned_plane_words": 262144,
+    "cross_warp_inplace_conflicts": 0,
+    "producer_f2_cross_CTA_words": 0,
+    "unsafe_column_major_mutant_cross_CTA_words": 63488,
+    "load_and_store_warp_useful_bytes": 512,
+    "load_sector_bytes": 1024,
+    "store_sector_bytes": 512,
+    "vector_alignment": 16,
+    "crt_grid_ownership": {
+      "128": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "256": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "264": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "272": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "280": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "288": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "292": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "296": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "320": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "376": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "512": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      }
+    },
+    "gs2_i1_crt_chained_coefficients": 256,
+    "graph": "conv -> f2 -> i1 -> crt; f2(j) -> conv(j+1) programmatic; crt(j) -> conv(j+2) full; same as separate baseline",
+    "in_place_safety": "Each warp owns eight whole 256-word columns; all current-column reads precede shuffle and stores; the f2 producer keeps its original CTA-owned physical rows; next-column prefetch is disjoint",
+    "GPU_runtime_verified": false
+  },
+  "i1_threads": 128,
+  "i1_dynamic_shared_bytes": 0,
+  "i1_registers_per_block": 6144,
+  "resource_upper_bound_i1_blocks_per_SM": 10,
+  "one_i1_plus_one_conv": {
+    "registers": 61440,
+    "shared_before_rounding_including_reserved": 100384,
+    "shared_conservative_256B_rounding": 100608,
+    "threads": 704,
+    "warps": 22,
+    "concurrent_scheduling_verified": false,
+    "balanced_partition_registers": [
+      16896,
+      16896,
+      13824,
+      13824
+    ],
+    "partition_register_limit": 16384,
+    "fits_balanced_partition_model": false,
+    "allocation_note": "18 conv warps allocate55296 registers;61440 is its hardware CTA launch-limit check, not physical allocation. Mixed-CTA balanced placement is a model, not a CUDA scheduling guarantee."
+  },
+  "extra_device_buffers": 0,
+  "separate_transpose_kernels": 0,
+  "GPU_runtime_verified": false,
+  "queued": false,
+  "candidate_commit": "796ddcdf5022dda6fae4430873baf1bb25b66827",
+  "candidate_branch": "candidate-i1-warp4",
+  "resource_model_corrected_at_kst": "2026-11-22 20:54"
+}

@@ -1,0 +1,14 @@
+{
+  "source": "~/.fherma-queue/results.tsv",
+  "source_sha256": "d1e4d819f45b9af15e9bc2fb1e710f4281203d5fad1464ce5cdcfe56e6f50f34",
+  "result_rows": 150,
+  "finished_rows": 147,
+  "failed_rows": 3,
+  "commit_suffix": "#N preserves requested seed count in legacy rows",
+  "omitted_free_form_failure_details": [
+    "hyb9-t12",
+    "hyb9-k2",
+    "bench-cpu-padthreads"
+  ],
+  "latest_result": "bench-eight-sign / 2f2cc0833d834597879bca0755ab639f08580af8"
+}

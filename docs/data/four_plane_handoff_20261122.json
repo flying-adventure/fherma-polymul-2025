@@ -1,0 +1,75 @@
+{
+  "source_commit": "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc",
+  "source_sha256": "fc0764eb947f55f7c4ef7dd5848ef4b7505f0360fb986bee2bd73e0750143fdf",
+  "observed_trigger_position": "after A and B digits0/1 reads, before B digits2/3 reads",
+  "scope": "inter-kernel resource phase ordering;not hardware schedule,time,cache or intra-kernel proof",
+  "previous_coarse_model_error": "treated f2(j) completion as prerequisite of conv(j+1), but real edge is programmatic after front reads",
+  "current_three_planes": {
+    "planes": 3,
+    "full_f2_edge": false,
+    "batch": 128,
+    "phase_nodes": 768,
+    "unordered_conflicts": 0,
+    "first_counterexample": null
+  },
+  "four_planes_without_extra_edge": {
+    "planes": 4,
+    "full_f2_edge": false,
+    "batch": 128,
+    "phase_nodes": 768,
+    "unordered_conflicts": 254,
+    "first_counterexample": {
+      "first": [
+        0,
+        "f_tail"
+      ],
+      "second": [
+        1,
+        "f_write"
+      ],
+      "resource": "B0/digits23"
+    },
+    "dependency_permitted_counterexample_prefix": [
+      [
+        0,
+        "conv"
+      ],
+      [
+        0,
+        "f_front"
+      ],
+      [
+        1,
+        "conv"
+      ],
+      [
+        1,
+        "f_front"
+      ],
+      [
+        1,
+        "f_tail"
+      ],
+      [
+        1,
+        "f_write"
+      ],
+      [
+        0,
+        "f_tail"
+      ]
+    ]
+  },
+  "four_planes_with_full_f2_to_next_f2": {
+    "planes": 4,
+    "full_f2_edge": true,
+    "batch": 128,
+    "phase_nodes": 768,
+    "unordered_conflicts": 0,
+    "first_counterexample": null
+  },
+  "corrective_choice": "separate output needs explicit f2(j) completion before f2(j+1) writes reused input;full f2-to-next-f2 edge is sufficient in this phase model",
+  "GPU_failure_observed": false,
+  "four_plane_CUDA_implemented": false,
+  "performance_verified": false
+}

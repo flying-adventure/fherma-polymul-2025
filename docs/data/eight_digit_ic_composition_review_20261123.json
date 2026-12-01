@@ -1,0 +1,386 @@
+{
+  "date": "2026-11-23",
+  "status": "PASS_LOCAL_COMPOSITION_REVIEW_GPU_GATE_REQUIRED",
+  "conclusion_ko": "QIC의 소스 결합, 입력 bit 배선, 실제 상수, CRT 소유권과 native 경계를 확인했다. 새 GPU 정답·속도는 미검증이다.",
+  "baseline_Q_commit": "631c6a1252ae5741d5f527ce2234cae987ae7afd",
+  "baseline_Q_source": {
+    "path": "/tmp/fherma-eight-quartic-stash-20261123/src/solve.cu",
+    "sha256": "a5c5c75b5d0ba7442abb4575db3ef95c339362bfa931f256d710064028659788"
+  },
+  "files": [
+    {
+      "path": "docs/eight_digit_ic_composition_20261123.md",
+      "sha256": "f7075ab9e6f771fe9148cce002789a4a16df718a069c356ece2b49a50a450d58"
+    },
+    {
+      "path": "docs/data/eight_digit_ic_composition_20261123.json",
+      "sha256": "1763e3b5745687984b529e2188a85e47ee0cdb00a1abb4fb796a0bcc469c7545"
+    },
+    {
+      "path": "docs/data/eight_digit_ic_composition_compatibility_20261123.json",
+      "sha256": "8e4f73c48a34015d3445452fab06a1d0c33658173fda59e2b5d11c384ae2bc2b"
+    },
+    {
+      "path": "docs/data/eight_digit_ic_composition_q_build_20261123.json",
+      "sha256": "f743fd650339c5109d6218669baabfea6c0217a9aa46d9e3ca1e89a0c5d1cfbb"
+    },
+    {
+      "path": "docs/data/eight_digit_ic_composition_q_input_20261123.json",
+      "sha256": "b756f478bbaf107df930d49d6c5bcec2b1826c5a932189184eb3cb058012592f"
+    },
+    {
+      "path": "docs/data/eight_digit_ic_composition_q_host_20261123.json",
+      "sha256": "2ec1c25a45ffc0fabe59b1989ae3f7af7f7c516196c105c2dec5678720205eb8"
+    },
+    {
+      "path": "docs/data/eight_digit_ic_composition_q_crt_20261123.json",
+      "sha256": "1bb4c79c468921cece5850e86aeaeecc51949973a5365f038ce640294e18ab52"
+    },
+    {
+      "path": "docs/data/eight_digit_ic_composition_q_verification_20261123.json",
+      "sha256": "ecb32199f12a3aeb3fb4f23e8534f711196fe19ecf725f938feb61fc814d5728"
+    },
+    {
+      "path": "work/eight_digit/combine_ic_generate.py",
+      "sha256": "a2a48da37d9ba85ce6aced243266afc6ba3b836051d697cab9958221be91cf00"
+    },
+    {
+      "path": "work/eight_digit/combine_ic_build.py",
+      "sha256": "98aa2266e7fcc252e13344293a64f1ed9f0afccae9ab653ef79026cd5f996901"
+    },
+    {
+      "path": "work/eight_digit/combine_ic_verify.py",
+      "sha256": "7f32b91e40d02da11dabc6f9e9b081179b25257770972f18fe522b29901645a7"
+    },
+    {
+      "path": "work/eight_digit/review_ic_composition.py",
+      "sha256": "5e95cbeb411bcc4956344ed7d97890ab840f3de11476b7c317da34537c87accc"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/tmp/fherma-eight-qic-20261123/src/solve.cu",
+      "sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef"
+    },
+    {
+      "path": "/tmp/fherma-eight-qic-20261123/host/tables.bin",
+      "sha256": "9cd5ca88268477533264b44176c6ae4e0572801e758815f3e2fa7c0489d77d40"
+    },
+    {
+      "path": "/tmp/fherma-eight-qic-20261123/host/input.cpp",
+      "sha256": "5a93651907ab690725dfb2465ccb162c3e5cddac75c126f98673804b8531a77f"
+    },
+    {
+      "path": "/tmp/fherma-eight-qic-20261123/host/host.cpp",
+      "sha256": "19f2ebad07d7b7fd8edb3a6811e6dd3ab0ae5921113aa011e13d3dbe08f589c1"
+    },
+    {
+      "path": "/tmp/fherma-eight-qic-20261123/sass.txt",
+      "sha256": "ef5d59192f9f72ff2de10aa33b7e05344294d4645d75dd467a2a6e9f26916431"
+    },
+    {
+      "path": "/tmp/fherma-eight-qic-20261123/resources.txt",
+      "sha256": "c97c557a4da2758f72bbd8ac871cd56d9a91386befca1c1c9b934707e311d15c"
+    },
+    {
+      "path": "/tmp/fherma-eight-qic-20261123/ptx.txt",
+      "sha256": "45dbc46d6c92b054a2baab4d8f81f153827975792097ee75888235e8704b6bcc"
+    },
+    {
+      "path": "/tmp/fherma-eight-qic-20261123/build/solution",
+      "sha256": "457f7fee8fd58b881be9b577e8084718f8d6cec94fbbdf692f3e5c6158bf3901"
+    }
+  ],
+  "independent_checks": {
+    "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+    "review_script_sha256": "5e95cbeb411bcc4956344ed7d97890ab840f3de11476b7c317da34537c87accc",
+    "scope": "고정 QIC 소스 변환·비트 배선·host 표·보존된 기계어 독립 대조; GPU 실행 아님",
+    "I_C_transform_commutes_and_matches_actual_source": true,
+    "host_initialization_and_graph_source_identical": true,
+    "input_symbolic_output_bit_positions": 2048,
+    "input_flag_bytes": 24,
+    "all32_lane_shuffle_groups_valid": true,
+    "input_load_indices_range": [
+      0,
+      54
+    ],
+    "logical_loads_per_coefficient": 64,
+    "actual_QIC_helpers_equal_measured_I_and_embedded_in_CPP_test": true,
+    "all_host_tables_byte_identical_to_Q": true,
+    "host_tables_sha256": "9cd5ca88268477533264b44176c6ae4e0572801e758815f3e2fa7c0489d77d40",
+    "prime_count": 16,
+    "p_min": 1010565121,
+    "p_max": 1071513601,
+    "all4p_fit_u32": true,
+    "cv_mod_quotient_error_bound": 0.024967954515993786,
+    "CRT_unique_output_u64": 896,
+    "CRT_MMA": 166,
+    "CRT_LDS64": 120,
+    "CRT_all28_masks_unchanged": true,
+    "f2_i1_kcrt_raw_identical": {
+      "k_f2": true,
+      "k_i1": true,
+      "k_crt": true
+    },
+    "crt8_raw_identical_to_measured_C": true,
+    "conv_instruction_count": 3552,
+    "conv_only_relocations": [
+      [
+        33,
+        "MOV.64 R4, 0x290                                                                       ?trans2;",
+        "MOV.64 R4, 0xd90                                                                       ?trans2;"
+      ],
+      [
+        51,
+        "UMOV UR5, 0x210                                                                        ?trans1;",
+        "UMOV UR5, 0xd10                                                                        ?trans1;"
+      ],
+      [
+        863,
+        "UMOV UR4, 0x210                                                                        ?trans1;",
+        "UMOV UR4, 0xd10                                                                        ?trans1;"
+      ],
+      [
+        914,
+        "MOV.64 R16, 0x290                                             &req={1}                 ?trans2;",
+        "MOV.64 R16, 0xd90                                             &req={1}                 ?trans2;"
+      ],
+      [
+        3081,
+        "MOV.64 R16, 0x290                                                                      ?trans2;",
+        "MOV.64 R16, 0xd90                                                                      ?trans2;"
+      ]
+    ],
+    "conv_relocation_bytes": 2816,
+    "GPU_correctness_verified": false,
+    "GPU_speed_verified": false
+  },
+  "actual_native_resources": {
+    "k_crt8": {
+      "REG": 106,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "k_crt": {
+      "REG": 122,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "k_i1": {
+      "REG": 80,
+      "STACK": 0,
+      "SHARED": 9216,
+      "LOCAL": 0
+    },
+    "k_f2": {
+      "REG": 128,
+      "STACK": 32,
+      "SHARED": 17472,
+      "LOCAL": 0
+    },
+    "k_conv": {
+      "REG": 96,
+      "STACK": 0,
+      "SHARED": 1056,
+      "LOCAL": 0
+    }
+  },
+  "preserved_material_costs": {
+    "f2_stack_bytes": 32,
+    "f2_logical_spill_roundtrip_bytes_per128_products": 1073741824,
+    "A_temporary_roundtrip_bytes_per128_products": 8589934592,
+    "late_PDL": true
+  },
+  "builder_finite_tests_reviewed_not_recounted_as_independent_GPU_tests": {
+    "variant": "Q",
+    "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+    "generator_sha256": "a2a48da37d9ba85ce6aced243266afc6ba3b836051d697cab9958221be91cf00",
+    "actual_input_helper": {
+      "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+      "actual_helper_Cpp_ASan_UBSan": "cases=5847 packed_words=374208 load_words=374208 all_pass",
+      "all1747_input_basis_bits": true,
+      "independent_bit_layout_oracle": true,
+      "old_and_new_helper_word_exact": true,
+      "allowed_input_indices": "0..54",
+      "new_raw_loads_per_coefficient": 64,
+      "old_raw_loads_plus_top_sign": 65,
+      "GPU_correctness_verified": false,
+      "GPU_speed_verified": false,
+      "scope": "actual helper scalar/warp-emulated word equality and independent bit positions; no GPU scheduling validation"
+    },
+    "actual_arithmetic_and_initialization": {
+      "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+      "host_cpp_sha256": "19f2ebad07d7b7fd8edb3a6811e6dd3ab0ae5921113aa011e13d3dbe08f589c1",
+      "ASan_UBSan": "pass",
+      "extracted_CUDA_arithmetic": "pointwise=262144 quadratic_boundary_outputs=839808 dft4_outputs=65536 cv=3200000 final=36864 overflow_mutants=16",
+      "decoded_input_weights": 8192,
+      "decoded_CRT_bytes": 121856,
+      "decoded_roots_and_Shoup_companions": 96,
+      "cv_quotient_error_bound": 0.024967954515993786,
+      "cv_output_over_p_range": [
+        0.47503204548400624,
+        1.5249679545159938
+      ],
+      "actual_unsigned_scope": "A<p,B<2p; sumA<2p,sumB reduced<2p; t0,t1,t2<2p; both output coordinates<4p; spatial inverse inputs reduced<2p",
+      "GPU_correctness_verified": false,
+      "GPU_speed_verified": false
+    },
+    "actual_CRT_lane_model": {
+      "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+      "prior_lane_model_commit": "07df798",
+      "actual_table_CRT_lane_outputs": 192,
+      "ring_reuses": 9,
+      "nonzero_MMA_per_tile": 166,
+      "max_observed_s32_accumulator": 3245235,
+      "omitted_Cfix_mutants_detected": 192,
+      "reduction_branches": {
+        "amb": 48,
+        "serial": 0,
+        "fix": 32
+      },
+      "GPU_correctness_verified": false,
+      "scope": "actual host B fragments, exact FP32 two-chain FMA model, byte stores, MMA lane mapping and integer reduction semantics"
+    },
+    "all_host_tables_byte_identical_to_base": true,
+    "tables_sha256": "9cd5ca88268477533264b44176c6ae4e0572801e758815f3e2fa7c0489d77d40",
+    "actual_CRT_schedule": {
+      "warps": [
+        {
+          "warp": 0,
+          "ntiles": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mma": 24,
+          "A_LDS64": 18,
+          "B_fragment_u32_registers": 48,
+          "accumulator_u32_registers": 16
+        },
+        {
+          "warp": 1,
+          "ntiles": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "mma": 22,
+          "A_LDS64": 14,
+          "B_fragment_u32_registers": 44,
+          "accumulator_u32_registers": 16
+        },
+        {
+          "warp": 2,
+          "ntiles": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "mma": 26,
+          "A_LDS64": 18,
+          "B_fragment_u32_registers": 52,
+          "accumulator_u32_registers": 16
+        },
+        {
+          "warp": 3,
+          "ntiles": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "mma": 26,
+          "A_LDS64": 18,
+          "B_fragment_u32_registers": 52,
+          "accumulator_u32_registers": 16
+        },
+        {
+          "warp": 4,
+          "ntiles": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "mma": 22,
+          "A_LDS64": 14,
+          "B_fragment_u32_registers": 44,
+          "accumulator_u32_registers": 16
+        },
+        {
+          "warp": 5,
+          "ntiles": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "mma": 24,
+          "A_LDS64": 14,
+          "B_fragment_u32_registers": 48,
+          "accumulator_u32_registers": 16
+        },
+        {
+          "warp": 6,
+          "ntiles": [
+            24,
+            25
+          ],
+          "mma": 12,
+          "A_LDS64": 14,
+          "B_fragment_u32_registers": 24,
+          "accumulator_u32_registers": 8
+        },
+        {
+          "warp": 7,
+          "ntiles": [
+            26,
+            27
+          ],
+          "mma": 10,
+          "A_LDS64": 10,
+          "B_fragment_u32_registers": 20,
+          "accumulator_u32_registers": 8
+        }
+      ],
+      "mma_total": 166,
+      "A_LDS64_total": 120,
+      "mma_per_subpartition": [
+        46,
+        46,
+        38,
+        36
+      ],
+      "unique_output_u64_words": 896
+    },
+    "reduction_ring_buffers_and_carry_source_identical": true,
+    "unchanged_f2_i1_source_scope": "I changes onlyconv input helper/schedule;C changes onlyc8_nt;existing factor/stash arithmetic and PDL source preserved",
+    "GPU_correctness_verified": false,
+    "GPU_speed_verified": false,
+    "limitations": [
+      "scalar emulation replaces GPU memory/intrinsics",
+      "unchanged graph is a source proof, not new GPU race testing",
+      "source-host/table identity does not establish speed or occupancy"
+    ]
+  },
+  "limits": [
+    "FIC/FMIC native not reviewed",
+    "symbolic input proof covers bit wiring, not GPU memory scheduling",
+    "host/source/native identity does not establish speed or occupancy",
+    "serial carry fallback not exercised by listed192lane outputs",
+    "S IC interaction cannot be added arithmetically to Q timing"
+  ],
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "submitted": false,
+  "adopted": false,
+  "review_document": {
+    "path": "docs/eight_digit_ic_composition_review_20261123.md",
+    "sha256": "32466fddbcdd49b6dc09035d58858b13006d63d293aaa86ac8565b57cee60e97"
+  }
+}

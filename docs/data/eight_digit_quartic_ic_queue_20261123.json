@@ -1,0 +1,40 @@
+{
+  "label": "bench-eight-quartic-ic",
+  "commit": "027f558a04cf3bc5c0f7d8437a9980019fb4f2e2",
+  "remote_branch": "mine/bench-eight-quartic-ic",
+  "remote_branch_hash_verified": true,
+  "seeds": 3,
+  "queued_at_kst": "2026-11-23T23:15:33.498225+09:00",
+  "source_sha256": "6d3d1e72095579bffc3798a7ea414840022e534c97b0eee6896dae87545f0990",
+  "binary_sha256": "71296a37017205fe7d64f1a37185c79eae32f4760763bc187581a22e6dc1d79d",
+  "variants": [
+    "R",
+    "IC",
+    "QIC",
+    "QICT"
+  ],
+  "normal_candidate": "QICT",
+  "independent_review_reported_no_blocker_before_queue": true,
+  "previous_local_queue_label": "bench-crt-seven",
+  "previous_server_job": "6b044911539d634995ccd978",
+  "status": "server_finished",
+  "GPU_correctness_verified": true,
+  "GPU_speed_verified": true,
+  "adopted": false,
+  "independent_review_status": "PASS_LOCAL_BENCH_REVIEW_GPU_GATE_REQUIRED",
+  "independent_review_md_sha256": "15c869b2d3bd167db8a26919beef6ec579c78043286d88b65a96c7ff0cfab873",
+  "independent_review_json_sha256": "fc458a7c41eb6cd5fdcc4de2802ca531467a8bc23cbc9c51b31e44786c234673",
+  "server_job_id": "6b044e2f539d634995cd768f",
+  "server_accepted_at_utc": "2026-11-23T14:31:11.648Z",
+  "server_status_snapshot": {
+    "checked_at_utc": "2026-11-23T14:47:30.533659+00:00",
+    "job_status": "assigned",
+    "run_status": "running",
+    "run_id": "6b0451af539d634995ce1ece"
+  },
+  "run_id": "6b0451af539d634995ce1ece",
+  "run_started_at_utc": "2026-11-23T14:46:10.964Z",
+  "run_finished_at_utc": "2026-11-23T14:51:44.296Z",
+  "result_file": "eight_digit_quartic_ic_result_20261123.json",
+  "speed_improvement_vs_R": false
+}

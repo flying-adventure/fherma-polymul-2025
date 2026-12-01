@@ -1,0 +1,89 @@
+{
+  "scope": "exact digit/CRT identities and required error budget; FP32 FFT correctness, speed, and implementation are NOT established",
+  "degree": 65536,
+  "radix_bits": 437,
+  "gamma": 19398654,
+  "prime_count": 30,
+  "prime_product_bits": 899.0737784038594,
+  "balanced_digit_cases": 8214,
+  "bounds": {
+    "balanced_positive_input": {
+      "digit_max_abs": [
+        "177450860423732151013018507785157357019931972824052260810910693159335763699560039874558361990664932998233037501529828597054346100736",
+        "177450860423732151013018507785157357019931972824052260810910693159335763699560039874558361990664932998233037501529828597054346100736",
+        "177450860423732151013018507785157357019931972824052260810910693159335763699560039874558361990664932998233037501529828597054346100736",
+        "177450860423732151013018507785157357019931972824052260810910693159335763699560039874558361990664932998233037501529828597054346100736"
+      ],
+      "raw_coefficient_bound_bits": [
+        913.7944157423987,
+        913.2094532912581,
+        912.2094534399998,
+        890.0
+      ],
+      "required_approx_relative_bits_for_M_over_2": [
+        15.720637338539287,
+        15.135674887398718,
+        14.13567503614047,
+        -8.073778403859354
+      ],
+      "max_unit_roundoff_multiplier_if_error_at_most_CuH": [
+        310.69660382701034,
+        466.0448897241162,
+        932.08968334985,
+        4520322015.135588
+      ],
+      "four_guard_bits_included": false
+    },
+    "balanced_centered_input": {
+      "digit_max_abs": [
+        "177450860423732151013018507785157357019931972824052260810910693159335763699560039874558361990664932998233037501529828597054346100736",
+        "177450860423732151013018507785157357019931972824052260810910693159335763699560039874558361990664932998233037501529828597054346100736",
+        "177450860423732151013018507785157357019931972824052260810910693159335763699560039874558361990664932998233037501529828597054346100736",
+        "88725430211866075506509253892578678509965986412026130405455346579667881849780019937279180995332466499116518750764914298527173050368"
+      ],
+      "raw_coefficient_bound_bits": [
+        913.2094532540726,
+        912.209453365629,
+        910.2094541093376,
+        889.5849625007212
+      ],
+      "required_approx_relative_bits_for_M_over_2": [
+        15.135674850213277,
+        14.135674961769595,
+        12.135675705478164,
+        -8.488815903138198
+      ],
+      "max_unit_roundoff_multiplier_if_error_at_most_CuH": [
+        466.04490173641557,
+        932.0897313990387,
+        3728.3570036294973,
+        6027096020.180783
+      ],
+      "four_guard_bits_included": false
+    }
+  },
+  "small_full_negacyclic_outputs": 128,
+  "lift_theorem": "S=sum(y_i*M_i); y_i=(c mod p_i)*(M_i^-1 mod p_i) mod p_i. If |chat-c|<M/2, round((S-chat)/M)=(S-c)/M.",
+  "exact_lift_cases": 41200,
+  "outside_half_modulus_mutations_detected": 16480,
+  "FP32_lift_cases_with_assumed_quarter_modulus_guide": 24720,
+  "largest_observed_abs_rank": 18016,
+  "largest_observed_FP32_rank_error": 0.251953125,
+  "FP32_rank_arithmetic_bound": {
+    "assumptions": "round-to-nearest operations; reciprocal constants relative error<=2u; normalized finite guide; FTZ absolute terms included; guide FFT error bounded separately",
+    "all_input_absolute_rank_error_upper_bound": 0.004354136459276228,
+    "reserved_fraction_of_M": "1/64",
+    "required_guide_absolute_error_less_than_M_times": "31/64",
+    "max_C_if_complete_FFT_guide_error_le_CuH": 451.4809985571526
+  },
+  "FFT_error_bound_proved": false,
+  "GPU_implemented": false,
+  "GPU_speed_verified": false,
+  "remaining_costs": [
+    "Bit-exact balanced extraction and carries",
+    "Approximate negacyclic convolution with a rigorous bound or validated certificate",
+    "Wider signed CRT correction rank",
+    "Extra guide storage/reads and FFT twiddles",
+    "Actual removal of padded prime work"
+  ]
+}

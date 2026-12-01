@@ -1,0 +1,137 @@
+{
+  "id": "6b02ab64539d634995902a1f",
+  "status": "finished",
+  "cases": 3,
+  "passed": 2,
+  "points": [
+    {
+      "point": "B128-N65536-W1747",
+      "seeds": 3,
+      "passed": 2,
+      "unjudged": 0,
+      "lost": 1,
+      "seconds": {
+        "min": 0.017324109,
+        "median": 0.017332877,
+        "mean": 0.017332877,
+        "max": 0.017341645
+      },
+      "memory_mb": {
+        "min": 19640.6,
+        "median": 19640.6,
+        "max": 19640.6
+      },
+      "metrics": {
+        "gpu_mem_mb": {
+          "min": 11343,
+          "max": 11343
+        },
+        "gpu_power_w": {
+          "min": 552.5,
+          "max": 552.5
+        },
+        "gpu_util_pct": {
+          "min": 99,
+          "max": 99
+        },
+        "gpu_mem_util_pct": {
+          "min": 37,
+          "max": 37
+        },
+        "gpu_sm_clock_mhz": {
+          "min": 2430,
+          "max": 2430
+        },
+        "gpu_mem_clock_mhz": {
+          "min": 12481,
+          "max": 12481
+        },
+        "gpu_temp_c": {
+          "min": 56,
+          "max": 56
+        }
+      },
+      "stages": {
+        "h2d_s": {
+          "median": 0.0837892945,
+          "total": 0.167578589
+        },
+        "d2h_s": {
+          "median": 0.06986345299999999,
+          "total": 0.13972690599999998
+        }
+      },
+      "cases": [
+        {
+          "seed": 0,
+          "status": "crashed",
+          "seconds": null,
+          "memory_mb": 19640.6,
+          "passed": false,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": null,
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": "fherma_d2h: E p0=0/0/0 p1=0/0/0 p2=0/0/0 p3=0/0/0 p4=0 p5=0",
+          "output_sha": null
+        },
+        {
+          "seed": 1,
+          "status": "ok",
+          "seconds": 0.017324109,
+          "memory_mb": 19640.6,
+          "passed": true,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": {
+            "h2d_s": 0.085639814,
+            "d2h_s": 0.069679227
+          },
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": null,
+          "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+        },
+        {
+          "seed": 2,
+          "status": "ok",
+          "seconds": 0.017341645,
+          "memory_mb": 19640.6,
+          "passed": true,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": {
+            "h2d_s": 0.081938775,
+            "d2h_s": 0.070047679
+          },
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": null,
+          "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-22T08:44:20.746Z",
+  "finished_at": "2026-11-22T08:47:42.204Z",
+  "analysis": {
+    "candidate_commit": "0551365d5ed26612fa3c9ad09add9c52dbc305ed",
+    "bench_commit": "9a24e4fe753bc60317f5e37ce2505357768616c5",
+    "baseline_commit": "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc",
+    "edge_passed": true,
+    "normal_passed": 2,
+    "major_regression": true,
+    "decision": "reject icrt64; do not auto-enqueue prepared inverse-fusion burst or vector edge",
+    "cause": "not isolated: input sector scatter, serialized GS steps, or resources/cache may contribute; requires audit before new GPU run"
+  }
+}

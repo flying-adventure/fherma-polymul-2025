@@ -1,0 +1,16 @@
+{
+  "checked_at_KST": "2026-11-23 01:49",
+  "upstream_commit": "02e022f0e216577297f6a38516f3ef7122236304",
+  "upstream_path": "docs/ideas.md",
+  "source_fixed_commit_short": "919f1195",
+  "fixed_commit_source_available": false,
+  "author_reported_fixed_TMA_ms": 13.147,
+  "independently_verified_fixed_run": false,
+  "old_source_sha256": "6685773f2256f59a5f3163e2f2247911ebbeda7dc715743d2726d426a49c782d",
+  "old_coordinate_formula": "55*i0+cv_bb(d)/4",
+  "coordinate_pairs": 1024,
+  "misaligned_to_16B_pairs": 768,
+  "alignment_scope": "documented global bounding-box start address; not a guarantee of a particular error code",
+  "source_record": " 러너의 TMA tensor load는 가장 안쪽 box 시작이 16 B 정렬이 아니면 illegal instruction을 낸다(descriptor 위치, shared::cta/cluster와 무관). 러너는 case 0 전에 시간 측정 없는 warm-up `fherma_run`을 한 번 호출한다. 80 B 정렬 창으로 고친 TMA conv(919f1195, 3-slot ring)는 공식 13.147 ms로 더 느렸다(work/tmp/r55_tma.md).",
+  "proceed_with_duplicate_TMA_experiment": false
+}

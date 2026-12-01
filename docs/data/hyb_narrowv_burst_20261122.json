@@ -1,0 +1,153 @@
+{
+  "run": {
+    "id": "6b02bdae539d6349959168f8",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.010938813,
+          "median": 0.0109406955,
+          "mean": 0.0109406955,
+          "max": 0.010942578
+        },
+        "memory_mb": {
+          "min": 19766.3,
+          "median": 19766.3,
+          "max": 19766.3
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 22387,
+            "max": 22387
+          },
+          "gpu_power_w": {
+            "min": 475.2,
+            "max": 475.2
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 33,
+            "max": 33
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 68,
+            "max": 68
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08068367800000001,
+            "total": 0.16136735600000002
+          },
+          "d2h_s": {
+            "median": 0.0717413495,
+            "total": 0.143482699
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19766.3,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: U r=11084 h=11019 h2=11021 r2=11134 n=104 c=0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.010938813,
+            "memory_mb": 19766.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080699569,
+              "d2h_s": 0.070265693
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.010942578,
+            "memory_mb": 19766.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080667787,
+              "d2h_s": 0.073217006
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T10:06:55.892Z",
+    "finished_at": "2026-11-22T10:12:00.073Z"
+  },
+  "analysis": {
+    "candidate_commit": "01e50ca9970ea92d95744abe9e55d7c23ed8b79a",
+    "benchmark_commit": "e73002daeb07d3ada1025e1cf1808a8f6c509831",
+    "reference_commit": "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc",
+    "noise_us": 50,
+    "threshold_us": 11034,
+    "worst_candidate_us": 11021,
+    "gate_margin_us": 13,
+    "gain_range_us": [
+      63,
+      115
+    ],
+    "samples_per_interval": 104,
+    "comparison_all_correct": true,
+    "normal_seed_1_2_correct": true,
+    "shared_seed_SHA_matches_edge_and_GPU6": true,
+    "paired_speed_gate_passed": true,
+    "scored6_completed": false,
+    "adopted": false,
+    "scored6_queued": true,
+    "scored6_label": "hyb-narrowv-s6",
+    "queue_after": "bench-carveout",
+    "queue_before": "bench-edge-icrt-local2"
+  }
+}

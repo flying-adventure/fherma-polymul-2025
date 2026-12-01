@@ -1,0 +1,216 @@
+{
+  "recorded_at": "2026-11-22T15:15:00+09:00",
+  "source_branch": "candidate-hyb-d1a",
+  "source_commit": "10fc14b3bd5c0ad9c795bae626b66f275008021a",
+  "baseline": "0dbd9897dfe3f225d5e6786c390338f3369ffb6d",
+  "cpu_origin": "ca2401f447ce731978932ebea14e443e80638e1b",
+  "basis": {
+    "hyb9_passed": "6/6",
+    "hyb9_median_ms": 11.111,
+    "nearby_release_ms": 11.193,
+    "d1a_burst_gain_us": 63,
+    "d1a_burst_noise_us": 37
+  },
+  "operating_build": {
+    "on": {
+      "native_ptx_link": true,
+      "all_five_kernels_equal_d1a": true,
+      "all_stack_spills_zero": true,
+      "registers": [
+        "128",
+        "122",
+        "80",
+        "123",
+        "96"
+      ],
+      "kernel_encoding_sha256": {
+        "k_crt8": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2",
+        "k_crt": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "k_i1": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "k_f2": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "k_conv": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    },
+    "off": {
+      "native_ptx_link": true,
+      "all_five_kernels_equal_d1a": true,
+      "all_stack_spills_zero": true,
+      "registers": [
+        "128",
+        "122",
+        "80",
+        "123",
+        "96"
+      ],
+      "kernel_encoding_sha256": {
+        "k_crt8": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2",
+        "k_crt": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "k_i1": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "k_f2": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "k_conv": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    },
+    "cpu_engine_identical_hyb9": {
+      "cpu_mul.cpp": true,
+      "cpu_mul.h": true,
+      "simd.h": true
+    }
+  },
+  "benchmarks": {
+    "edge": {
+      "commit": "24abc248d4ed28ef64c9a87e6039dedd54f8cc68",
+      "build": {
+        "native_ptx_cmake_link": true,
+        "all_stack_spills_zero": true,
+        "all_10_kernels_match_standalone": true,
+        "comparison": [
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae6k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+            "kernel": "k_crt8",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae5k_crtILi0EEEvPKjPjPK5uint2i",
+            "kernel": "k_crt",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae4k_i1ILi0EEEvPjPK5uint2",
+            "kernel": "k_i1",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae4k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+            "kernel": "k_f2",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae6k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+            "kernel": "k_conv",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993666k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+            "kernel": "k_crt8",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993665k_crtILi0EEEvPKjPjPK5uint2i",
+            "kernel": "k_crt",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993664k_i1ILi0EEEvPjPK5uint2",
+            "kernel": "k_i1",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993664k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+            "kernel": "k_f2",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993666k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+            "kernel": "k_conv",
+            "equal_d1a_standalone": true
+          }
+        ],
+        "registers": [
+          18,
+          24,
+          12,
+          128,
+          122,
+          80,
+          123,
+          96,
+          128,
+          122,
+          80,
+          123,
+          96
+        ]
+      },
+      "queued": true
+    },
+    "burst": {
+      "commit": "fc9f7f0c1f2a9b973f812aa2519d5687762b4237",
+      "build": {
+        "native_ptx_cmake_link": true,
+        "all_stack_spills_zero": true,
+        "all_10_kernels_match_standalone": true,
+        "comparison": [
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae6k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+            "kernel": "k_crt8",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae5k_crtILi0EEEvPKjPjPK5uint2i",
+            "kernel": "k_crt",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae4k_i1ILi0EEEvPjPK5uint2",
+            "kernel": "k_i1",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae4k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+            "kernel": "k_f2",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN19v_candidate_hyb_d1a55_GLOBAL__N__193ac3be_22_v_candidate_hyb_d1a_cu_7d129bae6k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+            "kernel": "k_conv",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993666k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+            "kernel": "k_crt8",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993665k_crtILi0EEEvPKjPjPK5uint2i",
+            "kernel": "k_crt",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993664k_i1ILi0EEEvPjPK5uint2",
+            "kernel": "k_i1",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993664k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+            "kernel": "k_f2",
+            "equal_d1a_standalone": true
+          },
+          {
+            "function": "_ZN24v_candidate_kz2_g272_d1a60_GLOBAL__N__6730b9e2_27_v_candidate_kz2_g272_d1a_cu_8b0993666k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+            "kernel": "k_conv",
+            "equal_d1a_standalone": true
+          }
+        ],
+        "registers": [
+          18,
+          12,
+          128,
+          122,
+          80,
+          123,
+          96,
+          128,
+          122,
+          80,
+          123,
+          96
+        ]
+      },
+      "queued": true
+    }
+  },
+  "queue_backup": "queue.tsv.before-hyb-d1a-20261122-151432",
+  "queue_correction": "runner selected conv-rank edge before cooldown and retained it; accepted 15:12:22 KST, running since 15:12:48.590 KST. Next unfinished priority is D1a six seeds.",
+  "adopted": false,
+  "gpu_cpu_combination_run_verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "base_commit": "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc",
+  "source_sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+  "helper_sha256": "c035784002ec455f65cf747c08a197f47b1707d6987850db9397f5133a4be9cb",
+  "generator_reproduces_all_sources": true,
+  "PTX_blocks": 2,
+  "all_inputs_read_before_output_operands_written": true,
+  "word_sum_before_fold_upper_bound": 560750930035200,
+  "tested_word_bits": 50,
+  "input_vectors": 4194,
+  "exact_bigint_matches": 4194,
+  "missing_carry_mutant_detected_vectors": 10,
+  "ASan_UBSan_passed": true,
+  "scope": "actual CUDA helper PTX interpreted under documented u32 semantics;not GPU execution",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

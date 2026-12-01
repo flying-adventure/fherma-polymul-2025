@@ -1,0 +1,167 @@
+{
+  "run": {
+    "id": "6b02c3c8539d634995927025",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011074858,
+          "median": 0.0110769515,
+          "mean": 0.0110769515,
+          "max": 0.011079045
+        },
+        "memory_mb": {
+          "min": 19692.3,
+          "median": 19692.3,
+          "max": 19692.3
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 33165,
+            "max": 33165
+          },
+          "gpu_power_w": {
+            "min": 478.8,
+            "max": 478.8
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 33,
+            "max": 33
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 69,
+            "max": 69
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08184108600000001,
+            "total": 0.16368217200000001
+          },
+          "d2h_s": {
+            "median": 0.070065536,
+            "total": 0.140131072
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19692.3,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: U r=11157 i=11183 a=11192 a2=11193 i2=11208 r2=11153 n=78 c=0/0/0/0/0 G0 s64/64 u64/64 x0 o198/199",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011074858,
+            "memory_mb": 19692.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081942617,
+              "d2h_s": 0.07003248
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011079045,
+            "memory_mb": 19692.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081739555,
+              "d2h_s": 0.070098592
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T10:28:26.232Z",
+    "finished_at": "2026-11-22T10:34:22.903Z"
+  },
+  "analysis": {
+    "benchmark_commit": "c2178a49dcdec2e456b7f6873a6dd482bdcef962",
+    "reference_commit": "0dbd9897dfe3f225d5e6786c390338f3369ffb6d",
+    "noise_us": 25,
+    "threshold_us": 11128,
+    "i1_only_speed_gate": false,
+    "all_speed_gate": false,
+    "i1_only_gain_range_us": [
+      -55,
+      -26
+    ],
+    "all_gain_range_us": [
+      -40,
+      -35
+    ],
+    "normal_seeds_correct": true,
+    "five_full_output_comparisons_match": true,
+    "green_probe": {
+      "passed": true,
+      "allocated_SM": [
+        64,
+        64
+      ],
+      "observed_SM": [
+        64,
+        64
+      ],
+      "intersection": 0,
+      "all_blocks_overlap_us": {
+        "primary": 198,
+        "green": 199
+      },
+      "application_pipeline_speedup_verified": false,
+      "cross_context_dataflow_verified": false
+    },
+    "followup": "No carveout edge or scored6. Green feature works; concrete application dataflow and cost model required before new experiment.",
+    "adopted": false
+  }
+}

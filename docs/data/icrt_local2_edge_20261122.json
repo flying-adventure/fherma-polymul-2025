@@ -1,0 +1,150 @@
+{
+  "candidate": "3b1fee6d227b0eb01a50edc8ee706a437a54e9a4",
+  "bench_commit": "8b42087c73769df31b23c0a2ec1a09860c5c17b4",
+  "run": {
+    "id": "6b02cfbd539d63499595379f",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.014280057,
+          "median": 0.014284183,
+          "mean": 0.014284183,
+          "max": 0.014288309
+        },
+        "memory_mb": {
+          "min": 19648.3,
+          "median": 19648.3,
+          "max": 19648.3
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 11343,
+            "max": 11343
+          },
+          "gpu_power_w": {
+            "min": 592.7,
+            "max": 592.7
+          },
+          "gpu_util_pct": {
+            "min": 99,
+            "max": 99
+          },
+          "gpu_mem_util_pct": {
+            "min": 42,
+            "max": 42
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 57,
+            "max": 57
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.081682143,
+            "total": 0.163364286
+          },
+          "d2h_s": {
+            "median": 0.0711049315,
+            "total": 0.142209863
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19648.3,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: E p0=0/0/0 p1=0/0/0 p2=0/0/0 p3=0/0/0 p4=0 p5=0 T r=57/41/16/29 h=58/45/0/65",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.014288309,
+            "memory_mb": 19648.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081423149,
+              "d2h_s": 0.071923196
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.014280057,
+            "memory_mb": 19648.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081941137,
+              "d2h_s": 0.070286667
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T11:19:27.692Z",
+    "finished_at": "2026-11-22T11:22:48.923Z"
+  },
+  "all_extreme_patterns_match": true,
+  "normal_case_SHA_matches_GPU_reference": true,
+  "standalone_stage_us": {
+    "reference": [
+      57,
+      41,
+      16,
+      29
+    ],
+    "candidate": [
+      58,
+      45,
+      0,
+      65
+    ]
+  },
+  "decision": "Reject local2 fused operating candidate: 14.284183ms; no burst or six-seed follow-up. Prepare independent warp4 edge instead.",
+  "timing_scope": "cache-hot standalone fake product, no PFA, median31; not a 128-product PDL decomposition",
+  "adopted": false
+}

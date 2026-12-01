@@ -1,0 +1,232 @@
+{
+  "run": {
+    "id": "6b028b64539d6349958cec3b",
+    "status": "finished",
+    "cases": 6,
+    "passed": 6,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 6,
+        "passed": 6,
+        "unjudged": 0,
+        "lost": 0,
+        "seconds": {
+          "min": 0.011000185,
+          "median": 0.0110629,
+          "mean": 0.011053035666666667,
+          "max": 0.011096636
+        },
+        "memory_mb": {
+          "min": 26892.3,
+          "median": 26892.3,
+          "max": 26892.3
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 6299,
+            "max": 6299
+          },
+          "gpu_power_w": {
+            "min": 602,
+            "max": 602
+          },
+          "gpu_util_pct": {
+            "min": 99,
+            "max": 99
+          },
+          "gpu_mem_util_pct": {
+            "min": 54,
+            "max": 54
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 59,
+            "max": 59
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.081996396,
+            "total": 0.49207151899999996
+          },
+          "d2h_s": {
+            "median": 0.070052741,
+            "total": 0.41961547600000004
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "ok",
+            "seconds": 0.011075476,
+            "memory_mb": 26892.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082456208,
+              "d2h_s": 0.069571375
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "6ed75ff80e0681caa08c7db1fd5328df01c7a3904e1249a45fadb002192b1984"
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011063392,
+            "memory_mb": 26892.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080905704,
+              "d2h_s": 0.07007101
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011062408,
+            "memory_mb": 26892.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081102053,
+              "d2h_s": 0.070049954
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          },
+          {
+            "seed": 3,
+            "status": "ok",
+            "seconds": 0.011096636,
+            "memory_mb": 26892.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081697956,
+              "d2h_s": 0.070055528
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0ef6a38d1ca057cc6ada482cdb5df1295780bf669ff2d98df92147ad7a044f6e"
+          },
+          {
+            "seed": 4,
+            "status": "ok",
+            "seconds": 0.011020117,
+            "memory_mb": 26892.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082294836,
+              "d2h_s": 0.069357256
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "112a605bf95186d68f419fa6850268ae86d65e8da51c3f3a9a36921bc3dff7de"
+          },
+          {
+            "seed": 5,
+            "status": "ok",
+            "seconds": 0.011000185,
+            "memory_mb": 26892.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.083614762,
+              "d2h_s": 0.070510353
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "af070b54835da0a2534d09e09bf8e4ad830821607678712641c6250e5d645678"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T06:27:49.537Z",
+    "finished_at": "2026-11-22T06:33:07.882Z"
+  },
+  "prior_run": "6b02782c539d6349958a3d23",
+  "comparison": [
+    {
+      "seed": 0,
+      "candidate_ms": 11.075476,
+      "prior_ms": 11.090992,
+      "sha_equal": true
+    },
+    {
+      "seed": 1,
+      "candidate_ms": 11.063392,
+      "prior_ms": 11.116749,
+      "sha_equal": true
+    },
+    {
+      "seed": 2,
+      "candidate_ms": 11.062408,
+      "prior_ms": 11.122304,
+      "sha_equal": true
+    },
+    {
+      "seed": 3,
+      "candidate_ms": 11.096636,
+      "prior_ms": 11.138274000000001,
+      "sha_equal": true
+    },
+    {
+      "seed": 4,
+      "candidate_ms": 11.020116999999999,
+      "prior_ms": 11.14818,
+      "sha_equal": true
+    },
+    {
+      "seed": 5,
+      "candidate_ms": 11.000185,
+      "prior_ms": 11.112497000000001,
+      "sha_equal": true
+    }
+  ],
+  "caution": "시간대와 분산 차이 때문에 중앙값 차이를 단독 변경 효과로 확정하지 않는다. 후속 동일 실행 내 비교를 함께 본다."
+}

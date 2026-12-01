@@ -1,0 +1,39 @@
+{
+  "source_sha256": "747d3c4593ca2a5317ebfbaad91c7f327d04688c1388df698cb414a9190ecae6",
+  "actual_CPP_indices_and_addresses": true,
+  "ASan_UBSan": true,
+  "source_pair_matches_independent_model": true,
+  "i1_reads_and_writes_same_whole_columns": true,
+  "log": "0 31 8 23 1 30 9 22 2 29 10 21 3 28 11 20 4 27 12 19 5 26 13 18 6 25 14 17 7 24 15 16 \nsector_sets 0 16 16\nsector_sets 1 16 16\nsector_sets 2 16 32\nsector_sets 3 16 32\ncpp_twiddle_indices=192 loads=393216 stores=393216 cols=1/2/4/8/16/32 pass\n",
+  "single_column_sector_address_sets": {
+    "rows_load0_load1_store0_store1": [
+      [
+        0,
+        16,
+        16
+      ],
+      [
+        1,
+        16,
+        16
+      ],
+      [
+        2,
+        16,
+        32
+      ],
+      [
+        3,
+        16,
+        32
+      ]
+    ],
+    "columns": [
+      "instruction",
+      "whole_warp_unique32B",
+      "sum_per8_lanes_unique32B"
+    ],
+    "scope": "address sets only;not measured request/sector/wavefront/cache miss counts"
+  },
+  "scope": "source address/index routing and independent arithmetic model;not device instruction or GPU correctness/speed"
+}

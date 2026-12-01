@@ -1,0 +1,733 @@
+{
+  "base_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "source_sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+  "script_sha256": "a2d78406bd764eec4241d869623192282e5f74cccdd0d4b5c938f739cc425de4",
+  "scope": "local integer/FP rounding/address/table contract only; no CUDA candidate, GPU run or speed claim",
+  "actual_host_dump_sha256": "6e5f10324269455ded6158c5fd91883c3263f554e068b42361a8b3f35ab64618",
+  "host_ASan_UBSan": "KP 31 crt8 1 (init check passed) tight 1 pairs 256 crt_load 68",
+  "primes": [
+    1073479681,
+    1071513601,
+    1070727169,
+    1068236801,
+    1065484289,
+    1064697857,
+    1062862849,
+    1062469633,
+    1060765697,
+    1056440321,
+    1056178177,
+    1055260673,
+    1054212097,
+    1053818881,
+    1052508161,
+    1051721729,
+    1049100289,
+    1048707073,
+    1045430273,
+    1043464193,
+    1042415617,
+    1040842753,
+    1040056321,
+    1038745601,
+    1037303809,
+    1036779521,
+    1034813441,
+    1032192001,
+    1031667713,
+    1030619137,
+    1029308417
+  ],
+  "omitted_prime_index": 30,
+  "omitted_prime": 1029308417,
+  "M30_bits": 899.0737784038594,
+  "M31_bits": 929.0128065870242,
+  "exact_digit_widths": [
+    437,
+    437,
+    437,
+    436
+  ],
+  "H_over_basis": [
+    6.994821013143405e-05,
+    3.497410777008797e-05,
+    8.7435314498069e-06,
+    0.00556726355240538
+  ],
+  "old_d3_byte_window_32H_exceeds_M30": true,
+  "C3_equals1_without_rescaling": {
+    "naive_rank": 18,
+    "naive_centered_integer": "-529093937125782038235090839385886709255878316324122921254938653813387563980896395565259450045614511258458352296339663103815720200832790587251960395528324721310211930983826625848531248733312576499233685764216782775633391985430783801532245719793508869932868705891609227912",
+    "p0": 1073479681,
+    "actual_mod_p0": 156084607,
+    "expected_mod_p0": 1,
+    "p30_inverse_mod_p0": 156084607
+  },
+  "required_normalization": "y30_p = p30*y31_p mod p; with M30 cofactors and M30 quotient correction",
+  "scaled_i1": {
+    "extra_Shoup_per_product": 983040,
+    "extra_Shoup_per_batch128": 125829120,
+    "sum_range_before_Shoup": "[0,4p)",
+    "both_output_ranges_after_Shoup": "[0,2p)",
+    "extra_constants_convenient_uint4_bytes": 480,
+    "boundary_random_scale_outputs": 16860,
+    "FP32_rank_error_bound": 0.00014781960274493295,
+    "D3_half_integer_margin": 0.4942849168448497
+  },
+  "wide_rank": {
+    "formula": "round(p30*sum_{p<30}(y31_p/p))",
+    "extra_residue_Shoup": 0,
+    "FP64_FMA_per_product": 1966080,
+    "FP64_uint32_conversions_per_product": 1966080,
+    "FP64_final_add_and_round_to_u64_per_product": 65536,
+    "quotient_bits": 37,
+    "complement_max": 137438953471,
+    "quotient_storage": "low32 at d3/P30, high5 at d3/P31 byte0; optional mid-column copy at d1/P31 byte2",
+    "FP64_ratio_table_bytes": 240,
+    "FP64_error_bound": 0.00023312342841475008,
+    "D3_half_integer_margin": 0.49419961301917986,
+    "warp1_divergence_cost": "d1 FP32 chain remains; d3 FP64 chain adds a separate half-warp path, not whole-warp FP32 removal"
+  },
+  "wide_rank_FP32_pair": {
+    "same_37bit_quotient_and_CRT_table": true,
+    "arithmetic_contract": "RN-even, explicit noncontracted TwoSum/FastTwoSum adds and explicit fused FMA; no FP64",
+    "ratio_constant_bytes": 240,
+    "FMA_per_product": 7864320,
+    "MUL_per_product": 1966080,
+    "pair_add_FP32_add_sub_per_product": 22347776,
+    "per_residue_conversions": [
+      "u32_to_f32_RN",
+      "f32_to_u32_RZ",
+      "s32_to_f32_RN"
+    ],
+    "each_conversion_per_product": 1966080,
+    "integer_residual_subtractions_per_product": 1966080,
+    "final_round_per_coefficient": [
+      "float_to_u64_RZ",
+      "u64_to_float_RN",
+      "float_sub",
+      "float_add",
+      "float_to_s32_RN",
+      "signed64_add"
+    ],
+    "ratio_pair_error_bound": 4.473704615473292e-05,
+    "product_error_bound": 0.00274658203125,
+    "pair_add_error_bound": 0.037841797777218744,
+    "final_tail_error_bound": 0.0002442002296447754,
+    "total_absolute_error_bound": 0.040877317084268255,
+    "D3_half_integer_margin": 0.4535554193633264,
+    "minimum_nonzero_dyadic_exponent": -52,
+    "source_operation_counts_not_native_SASS": true,
+    "minimum_accumulator_state_u32": 4,
+    "register_allocation_not_compiled": true,
+    "valid_coefficient_checks": 256,
+    "additional_arithmetic_boundary_vectors": 37,
+    "maximum_observed_sum_error": 0.0003451829108074571
+  },
+  "wide_rank_integer96": {
+    "same_37bit_quotient_and_CRT_table": true,
+    "fraction_bits": 48,
+    "constant": "T_p=RN_even(p30*2^48/p), stored uint64",
+    "ratio_constant_bytes": 240,
+    "accumulator_bits": 96,
+    "proved_accumulator_used_bits": 85,
+    "proved_accumulator_upper_bound": "34766947524519663880372269",
+    "wide_u32_multiplications_per_product": 3932160,
+    "u32_add_carry_per_product": 9830400,
+    "fused_PTX_arithmetic_per_residue": 5,
+    "fused_PTX_arithmetic_per_product": 9830400,
+    "fused_PTX_sequence": [
+      "mad.lo.cc.u32 a0,y,clo,a0",
+      "madc.hi.cc.u32 a1,y,clo,a1",
+      "addc.u32 a2,a2,0",
+      "mad.lo.cc.u32 a1,y,chi,a1",
+      "madc.hi.u32 a2,y,chi,a2"
+    ],
+    "fused_PTX_model_vectors": 4501,
+    "dropped_carry_mutants_detected_vectors": [
+      2115,
+      1036,
+      2137
+    ],
+    "dropped_carry_counterexamples": [
+      {
+        "accumulator": [
+          1,
+          0,
+          0
+        ],
+        "y": 1,
+        "Q48_constant": 4294967295,
+        "wanted": "4294967296",
+        "mutant": "0"
+      },
+      {
+        "accumulator": [
+          0,
+          4294967295,
+          0
+        ],
+        "y": 4294967295,
+        "Q48_constant": 4294967295,
+        "wanted": "36893488134534201345",
+        "mutant": "18446744060824649729"
+      },
+      {
+        "accumulator": [
+          0,
+          0,
+          0
+        ],
+        "y": 4294967295,
+        "Q48_constant": 281474976710655,
+        "wanted": "1208925819333149903028225",
+        "mutant": "1208907372589076193476609"
+      }
+    ],
+    "final_round_per_coefficient": "add 2^47 with two limb adds, shift/pack by 48 into 37 bits",
+    "total_absolute_error_bound": 0.00022405199722541624,
+    "D3_half_integer_margin": 0.4942086844503692,
+    "source_operation_counts_not_native_SASS": true,
+    "minimum_accumulator_state_u32": 3,
+    "register_allocation_not_compiled": true,
+    "valid_coefficient_checks": 256,
+    "additional_arithmetic_boundary_vectors": 37,
+    "maximum_observed_sum_error": 3.704082823618892e-05,
+    "Q64_96bit_counterexample_bound": "120*p30*2^64 needs up to 101 bits; Q64 cannot use the same 96-bit accumulator"
+  },
+  "Q48_arithmetic_compile_probe": {
+    "scope": "arithmetic compile probe only, no fherma solution or GPU execution",
+    "source_sha256": "480fa9934705722bd99d757ccd790e48ba1517da206eb133c332e38e6076c3e6",
+    "native_sm120a_and_compute120_PTX_compiled": true,
+    "resource_text": "Resource usage:\n Common:\n  GLOBAL:0\n Function q48_loop30:\n  REG:20 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:920 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function q48_step:\n  REG:28 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:928 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+    "entries": {
+      "q48_loop30": {
+        "opcode_counts": {
+          "BRA": 2,
+          "CS2R": 1,
+          "EXIT": 1,
+          "HFMA2": 1,
+          "IADD.64": 1,
+          "IADD3": 4,
+          "IADD3.X": 2,
+          "IMAD": 2,
+          "IMAD.WIDE.U32": 4,
+          "ISETP.NE.AND": 1,
+          "LDC": 2,
+          "LDC.64": 2,
+          "LDCU.64": 2,
+          "LDG.E": 1,
+          "LDG.E.64": 1,
+          "MOV": 4,
+          "MOV.64": 1,
+          "NOP": 10,
+          "S2R": 1,
+          "S2UR": 1,
+          "SHF.L.U32.HI": 1,
+          "SHF.R.U32.HI": 1,
+          "STG.E": 2
+        },
+        "integer_math_lines": [
+          "IMAD R0, R0, UR6, R3                     &req={1}         ?trans1",
+          "IMAD R13, R0, 0x1e, RZ                   &req={3,0}       ?WAIT7_END_GROUP",
+          "IMAD.WIDE.U32 R4, R13.reuse, 0x4, R10    &req={4}         ?trans1",
+          "IADD3 R12, PT, PT, R12, 0x1, RZ                           ?trans2",
+          "IADD3 R13, PT, PT, R13, 0x1, RZ                           ?trans1",
+          "IMAD.WIDE.U32 R6, P0, R14, R17, R4       &req={2}         ?WAIT5_END_GROUP",
+          "IADD3.X R9, PT, PT, RZ, R9, RZ, P0, !PT                   ?trans1",
+          "IMAD.WIDE.U32 R8, R15, R17, R8                            ?WAIT7_END_GROUP",
+          "IADD3 R8, P0, PT, R8, 0x8000, RZ                          ?trans2",
+          "IADD3 R5, PT, PT, R0, R0, RZ                              ?trans2",
+          "IADD3.X R9, PT, PT, RZ, R9, RZ, P0, !PT                   ?WAIT3_END_GROUP",
+          "IMAD.WIDE.U32 R2, R5, 0x4, R2            &req={0}         ?trans1"
+        ],
+        "all_non_NOP_instructions": 38,
+        "identified_update_math_lines": [
+          "IMAD.WIDE.U32 R6, P0, R14, R17, R4       &req={2}         ?WAIT5_END_GROUP",
+          "IADD3.X R9, PT, PT, RZ, R9, RZ, P0, !PT                   ?trans1",
+          "IMAD.WIDE.U32 R8, R15, R17, R8                            ?WAIT7_END_GROUP"
+        ],
+        "identified_register_pair_moves": [
+          "MOV R4, R6                               &req={1}         ?trans1",
+          "MOV R5, R8                                                ?WAIT4_END_GROUP",
+          "MOV R8, R7                                                ?WAIT5_END_GROUP"
+        ],
+        "update_math_plus_moves": 6,
+        "loop_including_loads_address_control": 14
+      },
+      "q48_step": {
+        "opcode_counts": {
+          "BRA": 1,
+          "EXIT": 1,
+          "IADD3": 2,
+          "IADD3.X": 1,
+          "IMAD": 1,
+          "IMAD.WIDE.U32": 10,
+          "LDC": 2,
+          "LDC.64": 4,
+          "LDCU.64": 1,
+          "LDG.E": 4,
+          "LDG.E.64": 1,
+          "LEA": 1,
+          "MOV": 1,
+          "NOP": 13,
+          "S2R": 1,
+          "S2UR": 1,
+          "STG.E": 3
+        },
+        "integer_math_lines": [
+          "IMAD R13, R13, UR6, R0                   &req={0}         ?WAIT5_END_GROUP",
+          "IMAD.WIDE.U32 R10, R13, 0x4, R10         &req={2}         ?trans1",
+          "IADD3 R23, PT, PT, R15.reuse, 0x1, RZ                     ?trans2",
+          "IADD3 R25, PT, PT, R15, 0x2, RZ                           ?trans1",
+          "IMAD.WIDE.U32 R8, R13, 0x8, R8           &req={3}         ?WAIT6_END_GROUP",
+          "IMAD.WIDE.U32 R2, R15, 0x4, R6           &req={4}         ?WAIT4_END_GROUP",
+          "IMAD.WIDE.U32 R4, R23, 0x4, R6.reuse                      ?trans1",
+          "IMAD.WIDE.U32 R6, R25.reuse, 0x4, R6                      ?trans1",
+          "IMAD.WIDE.U32 R2, R25, 0x4, R20          &req={0}         ?WAIT4_END_GROUP",
+          "IMAD.WIDE.U32 R16, P0, R8, R11, R12      &req={2}         ?WAIT5_END_GROUP",
+          "IADD3.X R19, PT, PT, RZ, R6, RZ, P0, !PT &req={3}         ?trans1",
+          "IMAD.WIDE.U32 R12, R15, 0x4, R20                          ?WAIT4_END_GROUP",
+          "IMAD.WIDE.U32 R14, R23, 0x4, R20                          ?WAIT4_END_GROUP",
+          "IMAD.WIDE.U32 R18, R9, R11, R18                           ?trans1"
+        ],
+        "all_non_NOP_instructions": 35
+      }
+    },
+    "GPU_correctness_verified": false,
+    "GPU_speed_verified": false,
+    "PTX_update_arithmetic_instructions": 5,
+    "PTX_to_SASS_not_one_to_one": true,
+    "cubin_sha256": "46277cdf7bd2ea84b395a55c64f63961ee8228b6e46e323d7d753ec906d92668"
+  },
+  "physical_omit": {
+    "conv_forward_primes": 31,
+    "conv_CTAs_removed": 0,
+    "f2_CTAs_removed": 0,
+    "i1_CTAs_removed": 0,
+    "f2_mask": "P==30 && output k==3; keep all forward digits, all shared barriers and PDL triggers",
+    "i1_mask": "P==30 && (warp==3 || warp==7), after common PDL trigger; warp-local exchanges only",
+    "f2_output_words_omitted_per_product": 65536,
+    "i1_output_words_omitted_per_product": 65536,
+    "i1_warps_omitted_per_product": 32,
+    "inverse_GS_butterflies_omitted": 524288,
+    "f2_inverse_GS_omitted": 262144,
+    "i1_inverse_GS_omitted": 262144,
+    "pointwise_wide_products_omitted": 262144,
+    "pointwise_REDC_omitted": 65536,
+    "pointwise_b3_csub_omitted": 65536,
+    "CRT_old_rank_residue_terms_omitted": 65536,
+    "work_planes_and_CTA_static_resource_allocation_unchanged": true
+  },
+  "input_extraction": {
+    "cases": 3799,
+    "source_first_words": [
+      0,
+      13,
+      27,
+      40
+    ],
+    "right_shifts": [
+      0,
+      21,
+      10,
+      31
+    ],
+    "producer_paths": [
+      "two loader warps",
+      "CV_FILL0 first-segment compute warps"
+    ],
+    "fixed_16lane_row_contract": "one width16 neighbor shuffle, one funnel-right and one precomputed mask AND per lane/row",
+    "extra_global_loads_in_this_contract": 0,
+    "row_bytes": 64,
+    "input_GEMM_K": 64,
+    "each_extra_intrinsic_warp_calls_per_product": 262144,
+    "each_extra_intrinsic_active_lane_calls_per_product": 8388608,
+    "extra_intrinsics": [
+      "SHFL next word within16 lanes",
+      "SHF right by digit shift",
+      "AND per-lane mask"
+    ],
+    "runtime_unit_setup_and_register_cost_not_compiled": true
+  },
+  "CRT_tables": {
+    "baseline": {
+      "masks_hex": [
+        "0xfff",
+        "0xfff",
+        "0xf0f",
+        "0xf0f",
+        "0xf0f",
+        "0xf0f",
+        "0xff0f",
+        "0xff0f",
+        "0xf00f",
+        "0xf00f",
+        "0xf00f",
+        "0xf00f",
+        "0xf00f",
+        "0xf0ff",
+        "0xf0ff",
+        "0xf0f0",
+        "0xf0f0",
+        "0xf0f0",
+        "0xf0f0",
+        "0xf0f0",
+        "0xfff0",
+        "0xfff0",
+        "0xff0",
+        "0xff0",
+        "0xff0",
+        "0xff0",
+        "0xff0",
+        "0xff0"
+      ],
+      "MMA": 256,
+      "warps": [
+        {
+          "warp": 0,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 1,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 2,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 3,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 4,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        },
+        {
+          "warp": 5,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        },
+        {
+          "warp": 6,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        },
+        {
+          "warp": 7,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        }
+      ],
+      "max_B_u32": 64,
+      "LDS64": 160,
+      "missing_bits_if_old_c8_ntm_kept": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      "bcrt_sha256": "7632599b28613b5fcf78ad656549f802d88d9ad88c718bf6347409f337374c1c",
+      "S_upper_bound_bits": 1784,
+      "fold_k_delta_upper_bits": 61,
+      "universal_byte_accumulator_bound": 33292800,
+      "universal_u64_word_sum_bound": 560750930035200
+    },
+    "scaled_i1": {
+      "masks_hex": [
+        "0xfff",
+        "0xfff",
+        "0xf0f",
+        "0xf0f",
+        "0xf0f",
+        "0xf0f",
+        "0xff0f",
+        "0xff0f",
+        "0xf00f",
+        "0xf00f",
+        "0xf00f",
+        "0xf00f",
+        "0xf00f",
+        "0xf0ff",
+        "0xf0ff",
+        "0xf0f0",
+        "0xf0f0",
+        "0xf0f0",
+        "0xf0f0",
+        "0xf0f0",
+        "0xfff0",
+        "0xfff0",
+        "0xff0",
+        "0xff0",
+        "0xff0",
+        "0xff0",
+        "0xff0",
+        "0xff0"
+      ],
+      "MMA": 256,
+      "warps": [
+        {
+          "warp": 0,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 1,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 2,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 3,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 4,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        },
+        {
+          "warp": 5,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        },
+        {
+          "warp": 6,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        },
+        {
+          "warp": 7,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        }
+      ],
+      "max_B_u32": 64,
+      "LDS64": 160,
+      "missing_bits_if_old_c8_ntm_kept": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      "bcrt_sha256": "06afc2309040301ecff8aff605a4e18140d9efa1503ae7457efbc8969db381ce",
+      "S_upper_bound_bits": 1784,
+      "fold_k_delta_upper_bits": 60,
+      "universal_byte_accumulator_bound": 33292800,
+      "universal_u64_word_sum_bound": 560750930035200
+    },
+    "wide_rank": {
+      "masks_hex": [
+        "0xfff",
+        "0xfff",
+        "0xf0f",
+        "0xf0f",
+        "0xf0f",
+        "0xf0f",
+        "0xff0f",
+        "0xff0f",
+        "0xf00f",
+        "0xf00f",
+        "0xf00f",
+        "0xf00f",
+        "0xf00f",
+        "0xf0ff",
+        "0xf0ff",
+        "0xf0f0",
+        "0xf0f0",
+        "0xf0f0",
+        "0xf0f0",
+        "0xf0f0",
+        "0xfff0",
+        "0xfff0",
+        "0xff0",
+        "0xff0",
+        "0xff0",
+        "0xff0",
+        "0xff0",
+        "0xff0"
+      ],
+      "MMA": 256,
+      "warps": [
+        {
+          "warp": 0,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 1,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 2,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 3,
+          "MMA": 32,
+          "LDS64": 16,
+          "B_u32": 64
+        },
+        {
+          "warp": 4,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        },
+        {
+          "warp": 5,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        },
+        {
+          "warp": 6,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        },
+        {
+          "warp": 7,
+          "MMA": 32,
+          "LDS64": 24,
+          "B_u32": 64
+        }
+      ],
+      "max_B_u32": 64,
+      "LDS64": 160,
+      "missing_bits_if_old_c8_ntm_kept": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      "bcrt_sha256": "bb5f2e44c9e87c342e6e58d52fded76c072a9a703dd7c6be9b1f6fc5674f37fe",
+      "S_upper_bound_bits": 1785,
+      "fold_k_delta_upper_bits": 62,
+      "universal_byte_accumulator_bound": 33292800,
+      "universal_u64_word_sum_bound": 560750930035200
+    }
+  },
+  "actual_mixed_table_exact_bigint_outputs": 40,
+  "maximum_observed_byte_accumulator": 6346909,
+  "wrong_wide_rank_mutants": 20,
+  "unchanged_actual_carry_helper": {
+    "source_sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+    "helper_sha256": "c035784002ec455f65cf747c08a197f47b1707d6987850db9397f5133a4be9cb",
+    "existing_exact_vectors": 4194,
+    "existing_tested_word_bits": 50,
+    "new_word_sum_plus_fold_below_2_pow50": true,
+    "proof_reference": "docs/data/crt_carry_source_20261123.json",
+    "existing_GPU_claim": false
+  },
+  "input_scaling_impossibility_witness": "A0B0=A1B0=A0B2=1 forces A1B2=1, inconsistent with desired output3 multiplier p30!=1",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "CUDA_candidate_created": false,
+  "queued": false,
+  "adopted": false
+}

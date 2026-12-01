@@ -1,0 +1,168 @@
+{
+  "label": "bench-hybrid-guide",
+  "commit": "cf7a9c4fe00060bc86130d23eca9c76cb16fc724",
+  "job_id": "6b03fa14539d634995bd6377",
+  "run": {
+    "id": "6b03fb88539d634995bd882e",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011055601,
+          "median": 0.011066655,
+          "mean": 0.011066655,
+          "max": 0.011077709
+        },
+        "memory_mb": {
+          "min": 19626.7,
+          "median": 19626.7,
+          "max": 19626.7
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 6301,
+            "max": 6301
+          },
+          "gpu_power_w": {
+            "min": 464.3,
+            "max": 464.3
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 58,
+            "max": 58
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 66,
+            "max": 66
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08163798,
+            "total": 0.16327596
+          },
+          "d2h_s": {
+            "median": 0.0702950805,
+            "total": 0.140590161
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19626.7,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: HG e=0/0/0/0 U r=11090 q=10984 raw=5098 den=2086 r2=11095 q2=10983 raw2=5096 den2=2084 n=32",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011077709,
+            "memory_mb": 19626.7,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081850391,
+              "d2h_s": 0.070779259
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011055601,
+            "memory_mb": 19626.7,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081425569,
+              "d2h_s": 0.069810902
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T08:38:32.884Z",
+    "finished_at": "2026-11-23T08:42:27.136Z"
+  },
+  "diagnostic_note": "fherma_d2h: HG e=0/0/0/0 U r=11090 q=10984 raw=5098 den=2086 r2=11095 q2=10983 raw2=5096 den2=2084 n=32",
+  "GPU_guide_fixture_outputs_compared": 2097152,
+  "GPU_guide_raw_and_packed_match_CPU_fixture": true,
+  "GPU_twiddle_upload_bit_identity_checked": true,
+  "medians_us": {
+    "r": 11090,
+    "q": 10984,
+    "raw": 5098,
+    "den": 2086,
+    "r2": 11095,
+    "q2": 10983,
+    "raw2": 5096,
+    "den2": 2084,
+    "n": 32
+  },
+  "duplicate_noise_us": 5,
+  "f2_i1_one_prime_knockout_saving_us_range": [
+    106,
+    112
+  ],
+  "raw_standalone_guide_us_range": [
+    5096,
+    5098
+  ],
+  "prepacked_hot_input_standalone_guide_us_range": [
+    2084,
+    2086
+  ],
+  "normal_cases_are_original_baseline": true,
+  "diagnostic_exception_intentional": true,
+  "knockout_is_not_correct_polynomial_output": true,
+  "decision": "reject separate three-kernel guide implementation for full candidate; no unchanged rescoring; co-located arithmetic needs separate implementation and measurement",
+  "new_complete_30_prime_CRT_candidate_verified": false,
+  "world_first_claim": false,
+  "adopted": false,
+  "normal_output_shas_match_reference": true
+}

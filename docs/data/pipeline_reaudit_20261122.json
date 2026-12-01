@@ -1,0 +1,940 @@
+{
+  "scope": "source-derived byte inventory and phase ownership; not a hardware cache or time simulation",
+  "host_dump_sha256": "6e5f10324269455ded6158c5fd91883c3263f554e068b42361a8b3f35ab64618",
+  "parameters": {
+    "batch": 128,
+    "N": 65536,
+    "coefficient_bits": 1747,
+    "digits": 4,
+    "primes": 31,
+    "digit_window_bits": [
+      440,
+      443,
+      438,
+      436
+    ],
+    "digit_shifts": [
+      0,
+      3,
+      6,
+      1
+    ],
+    "fold_constant": 19398654
+  },
+  "arithmetic_range": {
+    "coefficient_bound_log2": [
+      920.2969161281336,
+      915.2094912942772,
+      912.2106807065778,
+      898.0443941193585
+    ],
+    "required_product_log2_with_5_margin_bits": 925.2969161281336,
+    "current_prime_product_log2": 929.0128065870242,
+    "sparse_family": "p=1+sum(sign*2^exponent), distinct exponent 17..31, <=4 terms, p<2^30",
+    "sparse": {
+      "1": {
+        "count_all": 0,
+        "best31_log2_without_minimum_prime": 0,
+        "count_passing_cv_mod_minimum": 0,
+        "selected": [],
+        "selected_product_log2": 0,
+        "enough_for_current_margin": false,
+        "representations": []
+      },
+      "2": {
+        "count_all": 20,
+        "best31_log2_without_minimum_prime": 512.8050697447749,
+        "count_passing_cv_mod_minimum": 1,
+        "selected": [
+          1073479681
+        ],
+        "selected_product_log2": 29.999647737872312,
+        "enough_for_current_margin": false,
+        "representations": [
+          [
+            [
+              -1,
+              18
+            ],
+            [
+              1,
+              30
+            ]
+          ]
+        ]
+      },
+      "3": {
+        "count_all": 107,
+        "best31_log2_without_minimum_prime": 909.7878775611895,
+        "count_passing_cv_mod_minimum": 14,
+        "selected": [
+          1073479681,
+          1071513601,
+          1065484289,
+          1056440321,
+          1040056321,
+          1007681537,
+          1006108673,
+          1004535809,
+          998244353,
+          943718401,
+          940572673,
+          939655169,
+          938475521,
+          935329793
+        ],
+        "selected_product_log2": 418.5662681170247,
+        "enough_for_current_margin": false,
+        "representations": [
+          [
+            [
+              -1,
+              18
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              17
+            ],
+            [
+              -1,
+              21
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              17
+            ],
+            [
+              -1,
+              23
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              19
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              17
+            ],
+            [
+              -1,
+              25
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              20
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              19
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              21
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              23
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              22
+            ],
+            [
+              -1,
+              27
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              20
+            ],
+            [
+              -1,
+              27
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              17
+            ],
+            [
+              -1,
+              27
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              20
+            ],
+            [
+              -1,
+              27
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              22
+            ],
+            [
+              -1,
+              27
+            ],
+            [
+              1,
+              30
+            ]
+          ]
+        ]
+      },
+      "4": {
+        "count_all": 326,
+        "best31_log2_without_minimum_prime": 928.2042594535544,
+        "count_passing_cv_mod_minimum": 59,
+        "selected": [
+          1073479681,
+          1071513601,
+          1070727169,
+          1068236801,
+          1065484289,
+          1064697857,
+          1056440321,
+          1056178177,
+          1053818881,
+          1052508161,
+          1051721729,
+          1049100289,
+          1048707073,
+          1045430273,
+          1042415617,
+          1040842753,
+          1040056321,
+          1031667713,
+          1023148033,
+          1015283713,
+          1012924417,
+          1010565121,
+          1007681537,
+          1006108673,
+          1005060097,
+          1004535809,
+          998244353,
+          989986817,
+          985661441,
+          975175681,
+          972029953
+        ],
+        "selected_product_log2": 928.2042594535544,
+        "enough_for_current_margin": true,
+        "representations": [
+          [
+            [
+              -1,
+              18
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              17
+            ],
+            [
+              -1,
+              21
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              17
+            ],
+            [
+              -1,
+              20
+            ],
+            [
+              -1,
+              21
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              18
+            ],
+            [
+              -1,
+              20
+            ],
+            [
+              -1,
+              22
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              17
+            ],
+            [
+              -1,
+              23
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              17
+            ],
+            [
+              -1,
+              19
+            ],
+            [
+              -1,
+              23
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              19
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              18
+            ],
+            [
+              -1,
+              19
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              20
+            ],
+            [
+              -1,
+              21
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              18
+            ],
+            [
+              -1,
+              22
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              20
+            ],
+            [
+              -1,
+              22
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              19
+            ],
+            [
+              -1,
+              23
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              17
+            ],
+            [
+              -1,
+              23
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              22
+            ],
+            [
+              -1,
+              25
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              17
+            ],
+            [
+              1,
+              21
+            ],
+            [
+              -1,
+              25
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              17
+            ],
+            [
+              1,
+              19
+            ],
+            [
+              -1,
+              25
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              17
+            ],
+            [
+              -1,
+              25
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              17
+            ],
+            [
+              -1,
+              23
+            ],
+            [
+              -1,
+              25
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              18
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              -1,
+              25
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              18
+            ],
+            [
+              1,
+              23
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              21
+            ],
+            [
+              1,
+              22
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              18
+            ],
+            [
+              1,
+              22
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              20
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              19
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              19
+            ],
+            [
+              -1,
+              20
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              21
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              23
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              17
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              22
+            ],
+            [
+              -1,
+              24
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              1,
+              21
+            ],
+            [
+              -1,
+              25
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ],
+          [
+            [
+              -1,
+              20
+            ],
+            [
+              -1,
+              25
+            ],
+            [
+              -1,
+              26
+            ],
+            [
+              1,
+              30
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "bytes": {
+    "one_input_product": 14417920,
+    "batch_input_pair": 3690987520,
+    "batch_output": 1845493760,
+    "one_allocated_intermediate_plane": 35651584,
+    "one_active_intermediate_plane": 32505856,
+    "constants_allocated": {
+      "twc": 141440,
+      "tw1i": 67584,
+      "Rf": 270336,
+      "Ri": 270336,
+      "Gf": 67584,
+      "Gi": 67584,
+      "bfA": 32768,
+      "bfB": 32768,
+      "bcrt": 114688
+    },
+    "constants_total_allocated": 1065088,
+    "three_active_planes": 97517568,
+    "four_active_planes": 130023424,
+    "four_plus_all_constants": 131088512,
+    "four_plus_all_constants_and_A_prefetch": 145506432,
+    "reference_128_MiB": 134217728,
+    "useful_global_bytes_per_product_excluding_tables": 303300608,
+    "useful_intermediate_bytes_per_product": 260046848,
+    "not_measured_DRAM_or_cache_traffic": true
+  },
+  "buffer_phase_models": {
+    "current_three_planes": {
+      "planes": 3,
+      "full_f2_edge": false,
+      "batch": 128,
+      "phase_nodes": 768,
+      "unordered_conflicts": 0,
+      "first_counterexample": null
+    },
+    "four_planes_missing_f2_edge": {
+      "planes": 4,
+      "full_f2_edge": false,
+      "batch": 128,
+      "phase_nodes": 768,
+      "unordered_conflicts": 254,
+      "first_counterexample": {
+        "first": [
+          0,
+          "f_tail"
+        ],
+        "second": [
+          1,
+          "f_write"
+        ],
+        "resource": "B0/digits23"
+      },
+      "dependency_permitted_counterexample_prefix": [
+        [
+          0,
+          "conv"
+        ],
+        [
+          0,
+          "f_front"
+        ],
+        [
+          1,
+          "conv"
+        ],
+        [
+          1,
+          "f_front"
+        ],
+        [
+          1,
+          "f_tail"
+        ],
+        [
+          1,
+          "f_write"
+        ],
+        [
+          0,
+          "f_tail"
+        ]
+      ]
+    },
+    "four_planes_with_full_f2_edge": {
+      "planes": 4,
+      "full_f2_edge": true,
+      "batch": 128,
+      "phase_nodes": 768,
+      "unordered_conflicts": 0,
+      "first_counterexample": null
+    }
+  },
+  "four_plane_intra_f2_non_alias": "f2 input B[j%3], output B[(j+2)%3], common input A are distinct allocations; intra-kernel input/output distinct but next f2 must wait for previous f2 completion; actual CUDA implementation pending",
+  "performance_verified": false
+}

@@ -1,0 +1,130 @@
+{
+  "source_sha256": "a5c5c75b5d0ba7442abb4575db3ef95c339362bfa931f256d710064028659788",
+  "review_script_sha256": "07ff9729026726b9c415214b1df7f4fd02641d07b4d165bf19fa97c97c15e212",
+  "independent_cpp_sha256": "6807033fec98662855005ae186af6ffeba2e3899564f5a5295ac622df6d96f20",
+  "verdict": "no blocking finding in source-bound independent local review; GPU execution remains unverified",
+  "shared_helpers_identical_to_reviewed_M": 13,
+  "global_A_per_prime_digit_words_bijective": 65536,
+  "global_A_store_and_same_thread_reread_addresses_identical": true,
+  "pure_p30_modular_helpers_and_f2_prefix_suffix_identical_to_M": true,
+  "actual_primes_checked": [
+    1071513601,
+    1070727169,
+    1065484289,
+    1062862849,
+    1060765697,
+    1048707073,
+    1043464193,
+    1042415617,
+    1038745601,
+    1036779521,
+    1034813441,
+    1032192001,
+    1026162689,
+    1016463361,
+    1015283713,
+    1010565121
+  ],
+  "all_primes_between_R_over5_and_R_over4": true,
+  "four_quadratic_factors_equal_Y8_minus_CY": true,
+  "actual_normalization_B_R_over4N_and_CRT_inverse": true,
+  "CRT_kernels_and_warp_assignment_identical_to_M": true,
+  "actual_DFT_order_and_inverse_lambda_constants_checked": 160,
+  "H_over_M": 0.32054691098964566,
+  "rank_error_direct_bound": 4.577638196679175e-05,
+  "rank_error_reserved_bound": 7.629398851351378e-05,
+  "half_integer_margin": 0.1793767950218408,
+  "independent_actual_helper_ASan_UBSan": "pass",
+  "independent_actual_helper_results": "basis_product_outputs=65536 reachable_plus4p_mutants=16 unsigned_wrap_restored=16",
+  "implementer_repeated_actual_helper_tests": {
+    "source_sha256": "a5c5c75b5d0ba7442abb4575db3ef95c339362bfa931f256d710064028659788",
+    "host_cpp_sha256": "3dd9b5581dcd1bd778b929b0d3aa0f6be6062bceebc745d8eb7abbc8395f5b87",
+    "ASan_UBSan": "pass",
+    "extracted_CUDA_arithmetic": "pointwise=262144 quadratic_boundary_outputs=839808 dft4_outputs=65536 cv=3200000 final=36864 overflow_mutants=16",
+    "decoded_input_weights": 8192,
+    "decoded_CRT_bytes": 121856,
+    "decoded_roots_and_Shoup_companions": 96,
+    "cv_quotient_error_bound": 0.024967954515993786,
+    "cv_output_over_p_range": [
+      0.47503204548400624,
+      1.5249679545159938
+    ],
+    "actual_unsigned_scope": "A<p,B<2p; sumA<2p,sumB reduced<2p; t0,t1,t2<2p; both output coordinates<4p; spatial inverse inputs reduced<2p",
+    "GPU_correctness_verified": false,
+    "GPU_speed_verified": false
+  },
+  "shared_normal": {
+    "unordered_conflicting_event_pairs": 0,
+    "first": null
+  },
+  "shared_barrier_removed_mutants": {
+    "A0_forward_exchange": {
+      "unordered_conflicting_event_pairs": 168,
+      "first": [
+        "A0_forward_L1_store:warp0",
+        "A0_forward_L2_read:warp1",
+        "256"
+      ]
+    },
+    "A0_forward_reuse": {
+      "unordered_conflicting_event_pairs": 168,
+      "first": [
+        "A0_forward_L2_read:warp0",
+        "A1_forward_L1_store:warp1",
+        "4"
+      ]
+    },
+    "B0_forward_reuse": {
+      "unordered_conflicting_event_pairs": 168,
+      "first": [
+        "B0_forward_L2_read:warp0",
+        "B1_forward_L1_store:warp1",
+        "4"
+      ]
+    },
+    "I0_inverse_exchange": {
+      "unordered_conflicting_event_pairs": 112,
+      "first": [
+        "I0_inverse_L3_store:warp0",
+        "I0_inverse_L1_read:warp1",
+        "4"
+      ]
+    },
+    "I0_inverse_reuse": {
+      "unordered_conflicting_event_pairs": 112,
+      "first": [
+        "I0_inverse_L1_read:warp0",
+        "I1_inverse_L3_store:warp1",
+        "256"
+      ]
+    }
+  },
+  "graph_128_products_three_replays": {
+    "unordered_conflicting_event_pairs": 0,
+    "first": null
+  },
+  "early_trigger_mutant": {
+    "unordered_conflicting_event_pairs": 28,
+    "first": [
+      "run0/j0/A_reread",
+      "run0/j1/conv_done",
+      "A"
+    ]
+  },
+  "native_before_trigger_A_stores": 64,
+  "native_after_trigger_B_stores": 64,
+  "native_after_trigger_global_loads": 0,
+  "native_u64_spill_store_load_pairs": 4,
+  "f2_resource_line": "REG:128 STACK:32 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0",
+  "total_f2_shared_bytes": 50240,
+  "additional_logical_spill_bytes_per128products": 1073741824,
+  "resolved_nonblocking_finding": "redc64(0)=p, not 0: previous zero-t0/t1 example replaced with reachable t0=t1=1, fold=2; actual CUDA unchanged and both verifier suites pass",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued_by_review": false,
+  "limitations": [
+    "CPU extraction replaces the global A load with an array load",
+    "symbolic memory models omit GPU scheduling, caches and driver semantics",
+    "source/native resource proofs do not establish two-block achieved occupancy or speed"
+  ]
+}

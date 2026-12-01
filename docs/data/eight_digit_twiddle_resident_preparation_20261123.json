@@ -1,0 +1,11 @@
+{
+  "candidate_commit": "6e58dcf40266cd4c5ab6af06f33ba222aff255b2",
+  "branch": "mine/eight-quartic-input-crt-twiddle",
+  "source_sha256": "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64",
+  "remote_branch_verified": true,
+  "local_review": "PASS_LOCAL_ADDRESS_LIFETIME_REVIEW_GPU_GATE_REQUIRED",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued": false,
+  "adopted": false
+}

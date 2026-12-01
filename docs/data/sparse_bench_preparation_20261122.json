@@ -1,0 +1,64 @@
+{
+  "baseline": "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc",
+  "native_ptx_cmake_link": true,
+  "base_all_5_compute_kernels_exact": true,
+  "all_stack_local_zero": true,
+  "conv_registers": 96,
+  "baseline_sass": {
+    "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+    "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+    "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+    "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+    "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+  },
+  "probe_registers": {
+    "mode2_chains4": 40,
+    "mode2_chains1": 23,
+    "mode1_chains4": 39,
+    "mode1_chains1": 24,
+    "mode0_chains4": 24,
+    "mode0_chains1": 14
+  },
+  "model": {
+    "arithmetic_source_sha256": "d53107476029bd0f49c4cf8482b7382e1334e9aaaef97b50fda1228aba537dcf",
+    "actual_kernel_cpp_output_checks": 7440,
+    "multiplications_per_chain": 1024,
+    "primes": 31,
+    "chains": [
+      1,
+      4
+    ],
+    "schedule": {
+      "rounds": 36,
+      "each_label_at_each_position": 6,
+      "forward_reverse_rounds": [
+        18,
+        18
+      ]
+    },
+    "ASan_UBSan": true,
+    "scope": "CPU models of CUDA intrinsics and selected threads of actual kernel C++; not inline PTX execution, CUDA resource allocation, event timing, or GPU runtime",
+    "GPU_runtime_verified": false
+  },
+  "source_sha256": {
+    "CMakeLists.txt": "796327f871ebf317d27e6d801605c32efb139daa1c4d6ce7fac497616ed3907c",
+    "arithmetic.cu": "d53107476029bd0f49c4cf8482b7382e1334e9aaaef97b50fda1228aba537dcf",
+    "base.cu": "92172c6282cef86ed2f27a7eb56584fc3b9d4507acf139511a715bbb91e6990d",
+    "base.inc": "fc0764eb947f55f7c4ef7dd5848ef4b7505f0360fb986bee2bd73e0750143fdf",
+    "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+    "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457",
+    "solve.cu": "e10850df9403263a44edb35b0c130997782c7564d525c0594d633980bdc71196"
+  },
+  "GPU_runtime_verified": false,
+  "queued": true,
+  "benchmark_branch": "bench-sparse-reduction",
+  "benchmark_commit": "cc5f1076f510f53ef455067b14d55a27fb6095cd",
+  "queued_at_kst": "2026-11-22 20:37:11",
+  "generator_reproduces_final_sources": true,
+  "planned_GPU_output_checks": 3809280,
+  "normal_input_compute": "GPU table2 unchanged; fake-input arithmetic in init",
+  "timing": "dependent chain1 and independent chains4, 1024 multiplications, dynamic shared48KiB, grid32x31x256, 36 balanced rounds, 8 launches per event, duplicated labels",
+  "scope": "synthetic arithmetic only; not NTT or full application speedup; GPU execution unverified",
+  "queue_backup": "queue.tsv.before-sparse-priority-20261122-203711",
+  "adopted": false
+}

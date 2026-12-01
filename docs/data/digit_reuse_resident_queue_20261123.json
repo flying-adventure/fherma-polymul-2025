@@ -1,0 +1,10 @@
+{
+  "label": "bench-digit-reuse-resident",
+  "commit": "392e614f87be1fed554eed2807f7da7579612f5f",
+  "seeds": 3,
+  "enqueued_at": "2026-11-23T13:49:31.532380+09:00",
+  "remote_commit_verified": true,
+  "first_reuse_GPU_correctness_passed": true,
+  "existing_runner_used": true,
+  "adopted": false
+}

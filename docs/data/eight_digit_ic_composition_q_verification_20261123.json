@@ -1,0 +1,175 @@
+{
+  "variant": "Q",
+  "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+  "generator_sha256": "a2a48da37d9ba85ce6aced243266afc6ba3b836051d697cab9958221be91cf00",
+  "actual_input_helper": {
+    "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+    "actual_helper_Cpp_ASan_UBSan": "cases=5847 packed_words=374208 load_words=374208 all_pass",
+    "all1747_input_basis_bits": true,
+    "independent_bit_layout_oracle": true,
+    "old_and_new_helper_word_exact": true,
+    "allowed_input_indices": "0..54",
+    "new_raw_loads_per_coefficient": 64,
+    "old_raw_loads_plus_top_sign": 65,
+    "GPU_correctness_verified": false,
+    "GPU_speed_verified": false,
+    "scope": "actual helper scalar/warp-emulated word equality and independent bit positions; no GPU scheduling validation"
+  },
+  "actual_arithmetic_and_initialization": {
+    "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+    "host_cpp_sha256": "19f2ebad07d7b7fd8edb3a6811e6dd3ab0ae5921113aa011e13d3dbe08f589c1",
+    "ASan_UBSan": "pass",
+    "extracted_CUDA_arithmetic": "pointwise=262144 quadratic_boundary_outputs=839808 dft4_outputs=65536 cv=3200000 final=36864 overflow_mutants=16",
+    "decoded_input_weights": 8192,
+    "decoded_CRT_bytes": 121856,
+    "decoded_roots_and_Shoup_companions": 96,
+    "cv_quotient_error_bound": 0.024967954515993786,
+    "cv_output_over_p_range": [
+      0.47503204548400624,
+      1.5249679545159938
+    ],
+    "actual_unsigned_scope": "A<p,B<2p; sumA<2p,sumB reduced<2p; t0,t1,t2<2p; both output coordinates<4p; spatial inverse inputs reduced<2p",
+    "GPU_correctness_verified": false,
+    "GPU_speed_verified": false
+  },
+  "actual_CRT_lane_model": {
+    "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+    "prior_lane_model_commit": "07df798",
+    "actual_table_CRT_lane_outputs": 192,
+    "ring_reuses": 9,
+    "nonzero_MMA_per_tile": 166,
+    "max_observed_s32_accumulator": 3245235,
+    "omitted_Cfix_mutants_detected": 192,
+    "reduction_branches": {
+      "amb": 48,
+      "serial": 0,
+      "fix": 32
+    },
+    "GPU_correctness_verified": false,
+    "scope": "actual host B fragments, exact FP32 two-chain FMA model, byte stores, MMA lane mapping and integer reduction semantics"
+  },
+  "all_host_tables_byte_identical_to_base": true,
+  "tables_sha256": "9cd5ca88268477533264b44176c6ae4e0572801e758815f3e2fa7c0489d77d40",
+  "actual_CRT_schedule": {
+    "warps": [
+      {
+        "warp": 0,
+        "ntiles": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mma": 24,
+        "A_LDS64": 18,
+        "B_fragment_u32_registers": 48,
+        "accumulator_u32_registers": 16
+      },
+      {
+        "warp": 1,
+        "ntiles": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "mma": 22,
+        "A_LDS64": 14,
+        "B_fragment_u32_registers": 44,
+        "accumulator_u32_registers": 16
+      },
+      {
+        "warp": 2,
+        "ntiles": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "mma": 26,
+        "A_LDS64": 18,
+        "B_fragment_u32_registers": 52,
+        "accumulator_u32_registers": 16
+      },
+      {
+        "warp": 3,
+        "ntiles": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "mma": 26,
+        "A_LDS64": 18,
+        "B_fragment_u32_registers": 52,
+        "accumulator_u32_registers": 16
+      },
+      {
+        "warp": 4,
+        "ntiles": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "mma": 22,
+        "A_LDS64": 14,
+        "B_fragment_u32_registers": 44,
+        "accumulator_u32_registers": 16
+      },
+      {
+        "warp": 5,
+        "ntiles": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "mma": 24,
+        "A_LDS64": 14,
+        "B_fragment_u32_registers": 48,
+        "accumulator_u32_registers": 16
+      },
+      {
+        "warp": 6,
+        "ntiles": [
+          24,
+          25
+        ],
+        "mma": 12,
+        "A_LDS64": 14,
+        "B_fragment_u32_registers": 24,
+        "accumulator_u32_registers": 8
+      },
+      {
+        "warp": 7,
+        "ntiles": [
+          26,
+          27
+        ],
+        "mma": 10,
+        "A_LDS64": 10,
+        "B_fragment_u32_registers": 20,
+        "accumulator_u32_registers": 8
+      }
+    ],
+    "mma_total": 166,
+    "A_LDS64_total": 120,
+    "mma_per_subpartition": [
+      46,
+      46,
+      38,
+      36
+    ],
+    "unique_output_u64_words": 896
+  },
+  "reduction_ring_buffers_and_carry_source_identical": true,
+  "unchanged_f2_i1_source_scope": "I changes onlyconv input helper/schedule;C changes onlyc8_nt;existing factor/stash arithmetic and PDL source preserved",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "limitations": [
+    "scalar emulation replaces GPU memory/intrinsics",
+    "unchanged graph is a source proof, not new GPU race testing",
+    "source-host/table identity does not establish speed or occupancy"
+  ]
+}

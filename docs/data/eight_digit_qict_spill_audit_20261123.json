@@ -1,0 +1,311 @@
+{
+  "scope": "read-only audit of existing QIC/QICT f2 source, PTX and native; no CUDA variant or build",
+  "source_sha256": {
+    "QIC": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+    "QICT": "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64"
+  },
+  "f2_source_body_sha256": "327ead57c5b453c4301b9c640eae452d096f7b9f3d38b52079d8be22a782b00e",
+  "f2_raw_machine_code_sha256": "b422205c0b22012b8fd7f27fe75d2f49e802927ecdfe94e84701e9b7f910aa84",
+  "QIC_QICT_f2_native_and_source_identical": true,
+  "resource_line": "REG:128 STACK:32 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0",
+  "compute120_PTX_has_explicit_local_load_store": false,
+  "spill_created_by_native_register_allocation": true,
+  "actual_spill_pairs": [
+    {
+      "stack_offset": 24,
+      "bytes": 8,
+      "registers": [
+        106,
+        107
+      ],
+      "value": "B1 = byte(resB + P*N + f2o) + dsb",
+      "virtual_registers": [
+        "%rd286"
+      ],
+      "definitions": [
+        {
+          "pc": "0x8a30",
+          "sass": "IADD.64 R106, R110, R108",
+          "ptx_line": 9398,
+          "ptx": "add.s64 \t%rd286, %rd278, %rd335;"
+        }
+      ],
+      "store": {
+        "pc": "0x10dc0",
+        "sass": "STL.64 [R1+0x18], R106",
+        "ptx_line": 14694,
+        "ptx": "add.s32 \t%r6690, %r6675, %r6669;"
+      },
+      "reload": {
+        "pc": "0x12d00",
+        "sass": "LDL.LU.64 R106, [R1+0x18]",
+        "ptx_line": 15947,
+        "ptx": "mad.lo.s32 \t%r7322, %r7311, %r6595, %r7305;"
+      },
+      "first_reuses": [
+        {
+          "pc": "0x1e930",
+          "sass": "STG.E desc[UR14][R106.64], R29",
+          "ptx_line": 22039,
+          "ptx": "st.global.u32 [%rd286+0], %r1563;"
+        }
+      ],
+      "store_to_reload_instruction_address_steps": 500,
+      "reload_to_first_reuse_instruction_address_steps": 3011
+    },
+    {
+      "stack_offset": 16,
+      "bytes": 8,
+      "registers": [
+        104,
+        105
+      ],
+      "value": "B2 = byte(resB + P*N + f2o) + 2*dsb",
+      "virtual_registers": [
+        "%rd294"
+      ],
+      "definitions": [
+        {
+          "pc": "0x8ad0",
+          "sass": "IMAD.WIDE.U32 R104, R110, 0x2, R108",
+          "ptx_line": 9440,
+          "ptx": "add.s64 \t%rd294, %rd278, %rd339;"
+        }
+      ],
+      "store": {
+        "pc": "0x10de0",
+        "sass": "STL.64 [R1+0x10], R104",
+        "ptx_line": 14697,
+        "ptx": "sub.s32 \t%r6691, %r6690, %r2022;"
+      },
+      "reload": {
+        "pc": "0x151d0",
+        "sass": "LDL.LU.64 R104, [R1+0x10]",
+        "ptx_line": 17293,
+        "ptx": "mad.lo.s32 \t%r8038, %r8027, %r6595, %r8021;"
+      },
+      "first_reuses": [
+        {
+          "pc": "0x1eb00",
+          "sass": "STG.E desc[UR14][R104.64+0x2000], R33",
+          "ptx_line": 22099,
+          "ptx": "st.global.u32 [%rd294+8192], %r1575;"
+        }
+      ],
+      "store_to_reload_instruction_address_steps": 1087,
+      "reload_to_first_reuse_instruction_address_steps": 2451
+    },
+    {
+      "stack_offset": 8,
+      "bytes": 8,
+      "registers": [
+        102,
+        103
+      ],
+      "value": "B3 = byte(resB + P*N + f2o) + 3*dsb",
+      "virtual_registers": [
+        "%rd302"
+      ],
+      "definitions": [
+        {
+          "pc": "0x8b70",
+          "sass": "IMAD.WIDE.U32 R102, R110, 0x3, R108",
+          "ptx_line": 9482,
+          "ptx": "add.s64 \t%rd302, %rd278, %rd340;"
+        }
+      ],
+      "store": {
+        "pc": "0x12c70",
+        "sass": "STL.64 [R1+0x8], R102",
+        "ptx_line": 15951,
+        "ptx": "add.s32 \t%r7324, %r7311, %r7305;"
+      },
+      "reload": {
+        "pc": "0x15600",
+        "sass": "LDL.LU.64 R102, [R1+0x8]",
+        "ptx_line": 17443,
+        "ptx": "mad.lo.s32 \t%r8122, %r8111, %r6684, %r8105;"
+      },
+      "first_reuses": [
+        {
+          "pc": "0x1ebb0",
+          "sass": "STG.E desc[UR14][R102.64], R23",
+          "ptx_line": 22119,
+          "ptx": "st.global.u32 [%rd302+0], %r1579;"
+        }
+      ],
+      "store_to_reload_instruction_address_steps": 665,
+      "reload_to_first_reuse_instruction_address_steps": 2395
+    },
+    {
+      "stack_offset": 0,
+      "bytes": 8,
+      "registers": [
+        60,
+        61
+      ],
+      "value": "shared32(sx) + 4*(256*w+f2_sw(8*sl+4,r)); shared32(sx) + 4*(256*w+f2_sw(8*sl,r))",
+      "virtual_registers": [
+        "%r2545",
+        "%r2535"
+      ],
+      "definitions": [
+        {
+          "pc": "0x29b0",
+          "sass": "IMAD R60, R56, 0x4, R71",
+          "ptx_line": 5852,
+          "ptx": "add.s32 \t%r2545, %r2123, %r2544;"
+        },
+        {
+          "pc": "0x29a0",
+          "sass": "IMAD R61, R58, 0x4, R71.reuse",
+          "ptx_line": 5841,
+          "ptx": "add.s32 \t%r2535, %r2123, %r2534;"
+        }
+      ],
+      "store": {
+        "pc": "0x12ca0",
+        "sass": "STL.64 [R1], R60",
+        "ptx_line": 15953,
+        "ptx": "sub.s32 \t%r7325, %r7324, %r2022;"
+      },
+      "reload": {
+        "pc": "0x16560",
+        "sass": "LDL.LU.64 R60, [R1]",
+        "ptx_line": 18488,
+        "ptx": "sub.s32 \t%r8666, %r6414, %r2022;"
+      },
+      "first_reuses": [
+        {
+          "pc": "0x1b3f0",
+          "sass": "STS.128 [R60], R16",
+          "ptx_line": 20236,
+          "ptx": "st.shared.v4.u32 \t[%r2545], {%r9542, %r9578, %r9548, %r9584};"
+        },
+        {
+          "pc": "0x1b3b0",
+          "sass": "STS.128 [R61], R12",
+          "ptx_line": 20234,
+          "ptx": "st.shared.v4.u32 \t[%r2535], {%r1286, %r9505, %r9475, %r9511};"
+        }
+      ],
+      "store_to_reload_instruction_address_steps": 908,
+      "reload_to_first_reuse_instruction_address_steps": 1253
+    }
+  ],
+  "reachable_control_flow": [
+    {
+      "pc": "0x290",
+      "sass": "@!P0 BRA `(.L_x_168)",
+      "ptx_line": 4416,
+      "ptx": "@%p1 bra \t$L__BB1_2;"
+    },
+    {
+      "pc": "0x1a7f0",
+      "sass": "PREEXIT",
+      "ptx_line": 19686,
+      "ptx": "griddepcontrol.launch_dependents;"
+    },
+    {
+      "pc": "0x22500",
+      "sass": "EXIT",
+      "ptx_line": 24495,
+      "ptx": "ret;"
+    }
+  ],
+  "spills_unpredicated": true,
+  "native_body_no_loop_backedge": true,
+  "source_unrolled_u_iterations": 8,
+  "stores_and_loads_per_thread_total_over_all8_u": {
+    "STL64": 4,
+    "LDL64": 4
+  },
+  "logical_bytes": {
+    "products": 128,
+    "primes": 16,
+    "row_groups": 32,
+    "threads_per_block": 256,
+    "threads_per_product": 131072,
+    "write_bytes_per_thread": 32,
+    "read_bytes_per_thread": 32,
+    "write_bytes_per_product": 4194304,
+    "read_bytes_per_product": 4194304,
+    "write_bytes_per128products": 536870912,
+    "read_bytes_per128products": 536870912,
+    "roundtrip_bytes_per128products": 1073741824,
+    "global_pointer_pairs_roundtrip_bytes_per128products": 805306368,
+    "shared_pointer_pair_roundtrip_bytes_per128products": 268435456,
+    "distinct_explicit_A_stash_roundtrip_bytes_per128products": 8589934592,
+    "not_measured_DRAM_traffic": true
+  },
+  "late_rematerialization_evidence": {
+    "B0_last_definition": {
+      "pc": "0x89a0",
+      "sass": "IMAD.WIDE.U32 R108, R8, 0x4, R108",
+      "ptx_line": 9347,
+      "ptx": "add.s64 \t%rd278, %rd348, %rd338;"
+    },
+    "B0_registers_108_109_not_reassigned_until_exit": true,
+    "dsb_original": {
+      "pc": "0x8a0",
+      "sass": "IMAD.SHL.U32 R110, R110, 0x20000, RZ",
+      "ptx_line": 4371,
+      "ptx": "shl.b32 \t%r15, %r30, 17;"
+    },
+    "dsb_overwritten_by_B7_pointer": {
+      "pc": "0xa1e0",
+      "sass": "IMAD.WIDE.U32 R110, R110, 0x7, R108",
+      "ptx_line": 9650,
+      "ptx": "add.s64 \t%rd334, %rd278, %rd347;"
+    },
+    "dsb_formula": "gridDim.x * 131072 bytes; current launch x=32 so 4194304 bytes",
+    "QICT_source_lines": {
+      "stride_and_dsbs": [
+        1281,
+        1284
+      ],
+      "B_input_load": 1365,
+      "quartic_unrolled_pointwise": [
+        1376,
+        1393
+      ],
+      "late_PDL": 1396,
+      "output_pointer_and_store": [
+        1404,
+        1405
+      ],
+      "shared_first_definition_source": [
+        1095,
+        1096
+      ],
+      "shared_inverse_reuse": [
+        1241,
+        1242
+      ]
+    },
+    "hypotheses": [
+      "Recreate B1/B2/B3 from already-live B0 near final output stores; three logical u64 adds plus stride rematerialization, native cost and allocation untested.",
+      "Recreate two L3 shared addresses near inverse L3->L2 stores; tid-derived w/sl/r and dynamic shared base must be recovered with the exact swizzle.",
+      "The existing source already repeats output address expressions; merely moving C++ declarations may be CSE-hoisted again. A future dependency must constrain address lifetime without changing PDL or collective memory order."
+    ],
+    "no_claim_new_register_count_or_zero_spill": true
+  },
+  "evidence_files": {
+    "solve.sm_120a.cubin": "8461419563531724dfa39491ac21da39211b1223cbb5b46f23e79c437a81325f",
+    "native.ptx": "5c6fc90d51782aaa80660be9b577ceaa4be89291585347a20e5ea8caeef04955",
+    "native.txt": "2d446d5725f0d8501f874168fff4063132871059eabb82088d3b4031bf84cf11",
+    "sass-inline-f2.txt": "084efa0ffb64bc84fea0d32da13a60bc5342ae3c4756a747452d4dca45451141",
+    "sass-ptx-f2.txt": "bd32ae14afcf162ee04698c11f4085d73825ac3fd1a88e25e804484d863dbef0",
+    "sass-live-f2.txt": "f6ded425b0a0e355a89dbb2597ad811cf6d302015f7673b27affd6ad69f65103"
+  },
+  "new_CUDA_written": false,
+  "new_build_executed": false,
+  "GPU_run": false,
+  "queued": false,
+  "adopted": false,
+  "limitations": [
+    "Source/PTX/native metadata establish address identity and static occurrence, not cache hit rates or hardware time.",
+    "Native instruction-address gaps include all instructions and are not cycle or latency estimates.",
+    "Changing address lifetime can move spills to other values; no removal or performance benefit is claimed without a future compile and GPU measurement."
+  ]
+}

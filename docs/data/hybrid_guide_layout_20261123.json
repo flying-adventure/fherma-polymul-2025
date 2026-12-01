@@ -1,0 +1,11 @@
+{
+  "source_sha256": "71dd4e16af5864eb92aad6d4350632c32d7756779d996b0933551fc2e33f41e2",
+  "forward_input_points_and_transposed_output_points": 262144,
+  "inverse_real_output_points": 262144,
+  "butterfly_partner_and_phase_cases": 2944,
+  "high_bit_extraction_cases": 16384,
+  "shared_float2_store_max_bank_pair_multiplicity_per128B_wave": 1,
+  "boundary_barriers_checked": "middle reads before inverse reuse; inverse all reads before transpose stores",
+  "all_threads_reach_block_barriers": true,
+  "GPU_verified": false
+}

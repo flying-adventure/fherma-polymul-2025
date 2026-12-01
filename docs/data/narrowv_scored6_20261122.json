@@ -1,0 +1,232 @@
+{
+  "run": {
+    "id": "6b02a312539d6349958f481c",
+    "status": "finished",
+    "cases": 6,
+    "passed": 6,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 6,
+        "passed": 6,
+        "unjudged": 0,
+        "lost": 0,
+        "seconds": {
+          "min": 0.010985876,
+          "median": 0.011004363999999999,
+          "mean": 0.011006899666666667,
+          "max": 0.011030966
+        },
+        "memory_mb": {
+          "min": 26885,
+          "median": 26885,
+          "max": 26885
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 6299,
+            "max": 6299
+          },
+          "gpu_power_w": {
+            "min": 602.6,
+            "max": 602.6
+          },
+          "gpu_util_pct": {
+            "min": 99,
+            "max": 99
+          },
+          "gpu_mem_util_pct": {
+            "min": 34,
+            "max": 34
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 59,
+            "max": 59
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0855540335,
+            "total": 0.513681149
+          },
+          "d2h_s": {
+            "median": 0.07253103250000001,
+            "total": 0.43304232300000006
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "ok",
+            "seconds": 0.010985876,
+            "memory_mb": 26885,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.084052511,
+              "d2h_s": 0.072888675
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "6ed75ff80e0681caa08c7db1fd5328df01c7a3904e1249a45fadb002192b1984"
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011021037,
+            "memory_mb": 26885,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.087053159,
+              "d2h_s": 0.070764609
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.010994791,
+            "memory_mb": 26885,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.084025293,
+              "d2h_s": 0.070442598
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          },
+          {
+            "seed": 3,
+            "status": "ok",
+            "seconds": 0.011006281,
+            "memory_mb": 26885,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.086939929,
+              "d2h_s": 0.07217339
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0ef6a38d1ca057cc6ada482cdb5df1295780bf669ff2d98df92147ad7a044f6e"
+          },
+          {
+            "seed": 4,
+            "status": "ok",
+            "seconds": 0.011002447,
+            "memory_mb": 26885,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.084168138,
+              "d2h_s": 0.073580676
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "112a605bf95186d68f419fa6850268ae86d65e8da51c3f3a9a36921bc3dff7de"
+          },
+          {
+            "seed": 5,
+            "status": "ok",
+            "seconds": 0.011030966,
+            "memory_mb": 26885,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.087442119,
+              "d2h_s": 0.073192375
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "af070b54835da0a2534d09e09bf8e4ad830821607678712641c6250e5d645678"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T08:08:50.944Z",
+    "finished_at": "2026-11-22T08:13:47.090Z"
+  },
+  "prior_run": "6b028b64539d6349958cec3b",
+  "comparison": [
+    {
+      "seed": 0,
+      "candidate_ms": 10.985876000000001,
+      "prior_ms": 11.075476,
+      "sha_equal": true
+    },
+    {
+      "seed": 1,
+      "candidate_ms": 11.021037,
+      "prior_ms": 11.063392,
+      "sha_equal": true
+    },
+    {
+      "seed": 2,
+      "candidate_ms": 10.994791000000001,
+      "prior_ms": 11.062408,
+      "sha_equal": true
+    },
+    {
+      "seed": 3,
+      "candidate_ms": 11.006281,
+      "prior_ms": 11.096636,
+      "sha_equal": true
+    },
+    {
+      "seed": 4,
+      "candidate_ms": 11.002447,
+      "prior_ms": 11.020116999999999,
+      "sha_equal": true
+    },
+    {
+      "seed": 5,
+      "candidate_ms": 11.030966,
+      "prior_ms": 11.000185,
+      "sha_equal": true
+    }
+  ],
+  "caution": "운영 실행의 중앙값 차이는 시간대 효과를 포함한다. 같은 실행에서 확인한 D1a 대비 68~75 us 개선과 함께 해석한다."
+}

@@ -1,0 +1,34 @@
+{
+  "source_sha256": "93f810c0892971fa9391e82c1c1a7895b993de01253159efa6166666dac6cc63",
+  "ASan_UBSan": "pass",
+  "actual_many_helper_against_original_T_arrays": "butterfly_lane_outputs=8388608",
+  "address_bijection_per_prime_digit": 65536,
+  "translated_disjoint_prime_digit_slots": 128,
+  "covered_plane_words": 8388608,
+  "late_trigger_audit": {
+    "early_trigger_mutant": false,
+    "batch": 8,
+    "unordered_conflicts": 0,
+    "first_counterexample": null
+  },
+  "early_trigger_mutant": {
+    "early_trigger_mutant": true,
+    "batch": 8,
+    "unordered_conflicts": 14,
+    "first_counterexample": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      "A"
+    ]
+  },
+  "unchanged_shared_address_helpers": true,
+  "scope": "actual butterfly helper vs original table loading; global address ownership and phase DAG; not full CUDA execution or hardware race sanitizer",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

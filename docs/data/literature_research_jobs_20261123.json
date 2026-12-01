@@ -1,0 +1,39 @@
+{
+  "started_on": "2026-11-23",
+  "status": "review_completed",
+  "purpose": "User requested a broad GPU optimization literature review with concrete applications to the current FHERMA implementation.",
+  "sessions": {
+    "arithmetic": "atXRRodxYYvVPSD8",
+    "tensor": "83yuy147OUA0cThU",
+    "systems": "Gm3htR2gcapn8PIv",
+    "library": "EtQSYqLejLcoHxkS"
+  },
+  "institutional_access_authorized_by_user": "university library session in Aside; read entitled full text. No purchases, contacts, or account changes.",
+  "access_state_last_observed": "Five library IEEE PDFs plus four public PDFs verified from actual local bytes; WAIFI chapter body unavailable through checked route.",
+  "inventory": {
+    "documents": 11,
+    "canonical_sources": 212,
+    "is_paper_or_fulltext_count": false
+  },
+  "deliverable": "Korean Markdown review with bibliographic identities, body sections actually read, source URLs, architecture/parameter constraints, previous experiment mapping, concrete changes, costs and validation gates.",
+  "known_best_gpu_ms": 10.9816225,
+  "current_leader_ms_last_checked": 10.63679,
+  "leader_checked_on": "2026-11-23",
+  "goal_under10ms_achieved": false,
+  "adopted": false,
+  "queued_measurement": {
+    "label": "bench-digit-cooperative",
+    "commit": "8cb1a80f1c39e625b1159d2fe3340535f24c9c36",
+    "job": "6b03d516539d634995b8b209",
+    "accepted_at_kst": "2026-11-23 14:54:30",
+    "status": "finished",
+    "run": "6b03d89b539d634995b9920e",
+    "gain_gate_passed": false
+  },
+  "delivered_documents": [
+    "docs/gpu_literature_review_20261123.md",
+    "docs/gpu_literature_catalog_20261123.md"
+  ],
+  "research_text_count": 46,
+  "official_document_groups": 4
+}

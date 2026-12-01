@@ -1,0 +1,22 @@
+{
+  "source_sha256": "a33eb774d837a90c58769bb6dbe455c70c57f69ee926c2f0e19a4008785a3cab",
+  "actual_CUDA_helper_allocation_and_graph_compiled_with_ASan_UBSan": true,
+  "graph_argument_and_direct_launch_bindings_checked": true,
+  "device_kernel_bodies_unchanged_from_four_plane": true,
+  "wrong_slot_mutant_detected": true,
+  "variants": {
+    "1": {
+      "addressed_products": 128,
+      "graph_edges": 764,
+      "actual_edges_match_phase_model": true
+    },
+    "2": {
+      "addressed_products": 128,
+      "graph_edges": 637,
+      "actual_edges_match_phase_model": true
+    }
+  },
+  "scope": "actual host pointer selection and graph edges bound to abstract phase model;GPU execution pending",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

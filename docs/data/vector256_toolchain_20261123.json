@@ -1,0 +1,35 @@
+{
+  "source_sha256": "03c64ead9b6824a6db9f5371bedf41c6eb408320c893e111c1c522c720ccd721",
+  "toolchain": "CUDA12.8.1 nvcc/ptxas,sm_120a,PTX8.7",
+  "compile_command": "nvcc -O3 -arch=sm_120a -DVECTOR_MODE=<0|1|2> -cubin probe.cu",
+  "variants": {
+    "0": {
+      "name": "two128bit_u32",
+      "compiled": true,
+      "compiler_log": "",
+      "sass_sha256": "7a7616f99ae828eb5d94d10cb42cdbd5bd74ebe7057fa57438f45b42881561b0",
+      "LDG_E_128": 2,
+      "STG_E_128": 2
+    },
+    "1": {
+      "name": "256bit_u32",
+      "compiled": false,
+      "compiler_log": "ptxas /tmp/tmpxft_00000015_00000000-6_probe.ptx, line 33; error   : Illegal vector size: 8\nptxas /tmp/tmpxft_00000015_00000000-6_probe.ptx, line 33; error   : Vector type too large, exceeds 128 bit limit\nptxas /tmp/tmpxft_00000015_00000000-6_probe.ptx, line 37; error   : Illegal vector size: 8\nptxas /tmp/tmpxft_00000015_00000000-6_probe.ptx, line 37; error   : Vector type too large, exceeds 128 bit limit\nptxas fatal   : Ptx assembly aborted due to errors\n"
+    },
+    "2": {
+      "name": "256bit_u64",
+      "compiled": false,
+      "compiler_log": "ptxas /tmp/tmpxft_0000001f_00000000-6_probe.ptx, line 33; error   : Vector type too large, exceeds 128 bit limit\nptxas /tmp/tmpxft_0000001f_00000000-6_probe.ptx, line 37; error   : Vector type too large, exceeds 128 bit limit\nptxas fatal   : Ptx assembly aborted due to errors\n"
+    }
+  },
+  "scope": "local compiler acceptance and emitted SASS only;no GPU test,no hardware-impossibility claim",
+  "official_research_session": "3dukaKS2bSxdJ2Dm",
+  "official_research_status": "idle,completed",
+  "sources": [
+    "https://docs.nvidia.com/cuda/archive/12.8.1/parallel-thread-execution/index.html#vectors",
+    "https://docs.nvidia.com/cuda/archive/12.9.0/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-ld",
+    "https://docs.nvidia.com/cuda/archive/12.9.0/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-st",
+    "https://docs.nvidia.com/nsight-compute/2025.1/ProfilingGuide/index.html#metrics-quantities",
+    "https://docs.nvidia.com/nsight-compute/2025.1/ProfilingGuide/index.html#memory-tables-l1"
+  ]
+}

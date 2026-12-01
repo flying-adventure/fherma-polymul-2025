@@ -1,0 +1,25 @@
+{
+  "candidate_commit": "91f2a01ca715f06199e93a90aabf86c207d61461",
+  "candidate_branch": "candidate-eight-factor-stash",
+  "candidate_worktree": "/tmp/fherma-wt-candidate-eight-factor-stash-20261123",
+  "source_sha256": "93f810c0892971fa9391e82c1c1a7895b993de01253159efa6166666dac6cc63",
+  "generator_reproduced": true,
+  "candidate_CMake_equals_compiled_CMake": true,
+  "candidate_solve_equals_compiled_solve": true,
+  "local_checks": [
+    "native sm120a + compute120 PTX final link",
+    "ASan/UBSan extracted arithmetic",
+    "mixed-prime batched-helper comparison",
+    "A address bijection and phase DAG",
+    "actual CRT lane model"
+  ],
+  "review_status": "independent review pending",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued": false,
+  "adopted": false,
+  "factor_comparison_commit": "7dd6bc1933276fa1f2a2b17d62430dcd06e4fbd0",
+  "factor_comparison_source_sha256": "1adf0db2f8417c918144a8825d0d9daf3e9c2a01b172f69e9a5dc407090fc92b",
+  "factor_comparison_worktree": "/tmp/fherma-wt-candidate-eight-factor-20261123",
+  "candidate_remote_verified": true
+}

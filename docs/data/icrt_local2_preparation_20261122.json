@@ -1,0 +1,148 @@
+{
+  "parent": "0fb6197dc865ff590837b679e25510772498562e",
+  "model": {
+    "source_sha256": "20fe3154c0d98ae94a2c8f966db66138ee02fdb523e250e2556938d2b0ab37c9",
+    "exact_residue_outputs": 2126848,
+    "shared_words": 16384,
+    "unique_writers": true,
+    "vector_alignment_and_semantics": true,
+    "sectors_per_vector_instruction": 32,
+    "bytes_useful_per_warp_vector_instruction": 256,
+    "bytes_sector_request": 1024,
+    "scalar_pair_requested_sectors": 64,
+    "vector_pair_requested_sectors": 32,
+    "bad_exchange_mutant_detected": true,
+    "shoup_groups_per_qpart": 6,
+    "shuffle_groups_per_qpart": 5,
+    "gpu_runtime_verified": false
+  },
+  "base": {
+    "k_crt8": {
+      "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+      "instructions": 3520,
+      "shfl": 60,
+      "imad_hi": 2,
+      "ldg64": 0
+    },
+    "k_crt": {
+      "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "instructions": 5672,
+      "shfl": 194,
+      "imad_hi": 6,
+      "ldg64": 32
+    },
+    "k_i1": {
+      "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+      "instructions": 336,
+      "shfl": 0,
+      "imad_hi": 24,
+      "ldg64": 14
+    },
+    "k_f2": {
+      "sha256": "4c8a5a39890f5e9802f5a47a1a47d04410a120b8d95decebebbb34c6fbf36dfe",
+      "instructions": 4280,
+      "shfl": 64,
+      "imad_hi": 520,
+      "ldg64": 9
+    },
+    "k_conv": {
+      "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+      "instructions": 1536,
+      "shfl": 0,
+      "imad_hi": 70,
+      "ldg64": 2
+    },
+    "k_icrt64": {
+      "sha256": "750b8865b221922aae4f17c9c1f5a515219f111ad15067b3e8ff377d9154ef09",
+      "instructions": 7992,
+      "shfl": 384,
+      "imad_hi": 328,
+      "ldg64": 176
+    }
+  },
+  "on": {
+    "k_crt8": {
+      "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+      "instructions": 3520,
+      "shfl": 60,
+      "imad_hi": 2,
+      "ldg64": 0
+    },
+    "k_crt": {
+      "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "instructions": 5672,
+      "shfl": 194,
+      "imad_hi": 6,
+      "ldg64": 32
+    },
+    "k_i1": {
+      "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+      "instructions": 336,
+      "shfl": 0,
+      "imad_hi": 24,
+      "ldg64": 14
+    },
+    "k_f2": {
+      "sha256": "4c8a5a39890f5e9802f5a47a1a47d04410a120b8d95decebebbb34c6fbf36dfe",
+      "instructions": 4280,
+      "shfl": 64,
+      "imad_hi": 520,
+      "ldg64": 9
+    },
+    "k_conv": {
+      "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+      "instructions": 1536,
+      "shfl": 0,
+      "imad_hi": 70,
+      "ldg64": 2
+    },
+    "k_icrt64": {
+      "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+      "instructions": 6176,
+      "shfl": 224,
+      "imad_hi": 168,
+      "ldg64": 96
+    }
+  },
+  "off_exact": true,
+  "other5_exact": [
+    "k_crt8",
+    "k_crt",
+    "k_i1",
+    "k_f2",
+    "k_conv"
+  ],
+  "resources_on": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:72 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:122 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e38k_icrt64EPKjPjPK5uint2S5_iS1_:\n  REG:120 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/solve.cu\nptxasOptions =  --generate-line-info \n",
+  "all_stack_local_zero": true,
+  "gpu_verified": false,
+  "measured_predecessor": "0551365d5ed26612fa3c9ad09add9c52dbc305ed",
+  "measured_predecessor_ms": 17.332877,
+  "candidate_commit": "3b1fee6d227b0eb01a50edc8ee706a437a54e9a4",
+  "edge_commit": "58bdce61864414dbb8e8ec20c865204499c51763",
+  "edge_build": {
+    "candidate": "3b1fee6d227b0eb01a50edc8ee706a437a54e9a4",
+    "all_11_compute_kernels_match_standalone": true,
+    "all_stack_local_zero": true,
+    "kernels": {
+      "3b1fee6d227b0eb01a50edc8ee706a437a54e9a4": {
+        "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "k_i1": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+        "k_f2": "4c8a5a39890f5e9802f5a47a1a47d04410a120b8d95decebebbb34c6fbf36dfe",
+        "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "k_icrt64": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137"
+      },
+      "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc": {
+        "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+        "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+        "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+      }
+    },
+    "resources": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _ZN5bench10k_edge_cmpEPKjS1_mPy:\n  REG:18 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:928 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN5bench11k_edge_fillEPjS0_miPKjj:\n  REG:24 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:16 CONSTANT[0]:940 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN9benchfill6k_fillEPjyj:\n  REG:12 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:916 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/solve.cu\nptxasOptions =  --generate-line-info \n\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae6k_crt8ILi0EEEvPKjPjPK5uint2iS3_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae5k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae4k_i1ILi0EEEvPjPK5uint2:\n  REG:72 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae4k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_:\n  REG:122 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae6k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae8k_icrt64EPKjPjPK5uint2S6_iS2_:\n  REG:120 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4.cu\nptxasOptions =  --generate-line-info \n\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf6k_crt8ILi0EEEvPKjPjPK5uint2iS3_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf5k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf4k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf4k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf6k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc.cu\nptxasOptions =  --generate-line-info \n",
+    "gpu_validated": false
+  },
+  "queue_order": "after bench-carveout, before bench-narrowv-grid",
+  "queue_backup": "queue.tsv.before-local2-edge-priority-20261122-175724"
+}

@@ -1,0 +1,169 @@
+{
+  "run": {
+    "id": "6b031596539d6349959eed3e",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.020679746,
+          "median": 0.020695402,
+          "mean": 0.020695402,
+          "max": 0.020711058
+        },
+        "memory_mb": {
+          "min": 19675.1,
+          "median": 19675.1,
+          "max": 19675.1
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 44219,
+            "max": 44219
+          },
+          "gpu_power_w": {
+            "min": 469.2,
+            "max": 469.2
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 91,
+            "max": 91
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 67,
+            "max": 67
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.081944361,
+            "total": 0.163888722
+          },
+          "d2h_s": {
+            "median": 0.0701736305,
+            "total": 0.140347261
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19675.1,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: E5 e=0/0/0/0/0 o=0/0/0/0/0/0 p6 U r=11080 p=11657 b=18690 d=19483 u=19640 v=20951 r2=11082 v2=21644 n=48 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.020711058,
+            "memory_mb": 19675.1,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082984811,
+              "d2h_s": 0.070212307
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.020679746,
+            "memory_mb": 19675.1,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080903911,
+              "d2h_s": 0.070134954
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T16:17:27.204Z",
+    "finished_at": "2026-11-22T16:23:30.587Z"
+  },
+  "job": "6b031013539d6349959e0107",
+  "candidate_commit": "47ea6e6538bf963f254ba938f4a0a0504bf36c50",
+  "benchmark_commit": "00d5d016a0d55ece2bdd882fe482d57b9f55597f",
+  "label": "bench-f5",
+  "normal_case_SHA_matches_GPU_reference": true,
+  "reference_run": "6b02a312539d6349958f481c",
+  "same_burst_us": {
+    "r": 11080,
+    "p": 11657,
+    "b": 18690,
+    "d": 19483,
+    "u": 19640,
+    "v": 20951,
+    "r2": 11082,
+    "v2": 21644
+  },
+  "duplicate_noise_us": 693,
+  "reference_duplicate_difference_us": 2,
+  "candidate_duplicate_difference_us": 693,
+  "row1_twoT_minus_oneT_us": 950,
+  "col4_twoT_minus_oneT_us": [
+    1468,
+    2161
+  ],
+  "row1_twoT_minus_parent_us": 7983,
+  "col4_minus_row1_twoT_us": [
+    1311,
+    2004
+  ],
+  "col4_twoT_penalty_vs_reference_range_us": [
+    9869,
+    10564
+  ],
+  "all_extreme_and_oracle_checks_pass": true,
+  "all8_instance_outputs_match_via7_comparisons": true,
+  "measurements_per_label": 48,
+  "decision": "reject tested alternating-T row1/col4 combinations;no scored6, hybrid, or parameter sweep without new evidence",
+  "interpretation_limit": "extra buffer and removed graph edges changed together;candidate duplicate noise 693us;cannot isolate dependency/cache/DRAM contributions or infer actual co-residency",
+  "family_scope": "not a proof against all buffer layouts or overlap algorithms",
+  "adopted": false
+}

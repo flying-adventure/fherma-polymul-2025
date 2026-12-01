@@ -1,0 +1,168 @@
+{
+  "label": "bench-eight-stash",
+  "commit": "1baf8543d774caed161ba132f63ef5b91233011e",
+  "candidate_commit": "a6a16f9cb52d120080c56628b251a94169d4eecc",
+  "job_id": "6b042b8f539d634995c67068",
+  "run": {
+    "id": "6b0433ad539d634995c81ee5",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.016401037,
+          "median": 0.0164047035,
+          "mean": 0.0164047035,
+          "max": 0.01640837
+        },
+        "memory_mb": {
+          "min": 19622.4,
+          "median": 19622.4,
+          "max": 19622.4
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 33139,
+            "max": 33139
+          },
+          "gpu_power_w": {
+            "min": 440.4,
+            "max": 440.4
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 46,
+            "max": 46
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 68,
+            "max": 68
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08173892199999999,
+            "total": 0.16347784399999998
+          },
+          "d2h_s": {
+            "median": 0.0704712515,
+            "total": 0.140942503
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19622.4,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11156 e=16781 s=16413 r2=11213 e2=16808 s2=16465 n=48 c=0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.016401037,
+            "memory_mb": 19622.4,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081956866,
+              "d2h_s": 0.070509538
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.01640837,
+            "memory_mb": 19622.4,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081520978,
+              "d2h_s": 0.070432965
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T12:38:07.350Z",
+    "finished_at": "2026-11-23T12:43:05.572Z",
+    "failure": null
+  },
+  "diagnostic_note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11156 e=16781 s=16413 r2=11213 e2=16808 s2=16465 n=48 c=0/0/0/0/0",
+  "measurements_us": {
+    "R": [
+      11156,
+      11213
+    ],
+    "S": [
+      16781,
+      16808
+    ],
+    "M": [
+      16413,
+      16465
+    ]
+  },
+  "eta_us": 57,
+  "difference_ranges_us": {
+    "M_minus_S": [
+      -395,
+      -316
+    ],
+    "M_minus_R": [
+      5200,
+      5309
+    ]
+  },
+  "edge_patterns": 6,
+  "independent_oracle_checks": 3,
+  "whole_output_comparisons": 5,
+  "all_diagnostic_correctness_differences_zero": true,
+  "normal_case_SHA_matches_verified_baseline": true,
+  "normal_cases_are": "M stash candidate; median16.4047035ms, not a new fastest record",
+  "interpretation": "M significantly improves S in this balanced comparison, but remains slower than R. Do not score M alone again. Keep the already queued S/M/F/FM factorial comparison; interactions are unmeasured. Logical memory volume and resource occupancy are not measured traffic or residency.",
+  "adopted": false
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "certified host constants for all2N unit phases; GPU table upload and actual instruction graph not verified",
+  "method": "Machin pi from directed-rounding atan series; directed80-digit interval Taylor sin/cos; strict containment in a binary32 rounding cell; exact octant symmetries",
+  "decimal_precision": 80,
+  "atan_terms": 70,
+  "trig_terms": 24,
+  "pi_interval": [
+    "3.1415926535897932384626433832795028841971693993751058209749445923078164062862036",
+    "3.1415926535897932384626433832795028841971693993751058209749445923078164062862148"
+  ],
+  "positive_component_rounding_cells_checked": 32768,
+  "full_complex_table_entries": 131072,
+  "smallest_cell_margin_lower_bound": "5.11553345221151361743870950219245574161372975118896061236134464612584E-14",
+  "table_path": "/tmp/fherma-hybrid-twiddles-20261123.bin",
+  "table_bytes": 1048576,
+  "table_sha256": "f1f76ba5cc613e8fd6819996caf9e53db0cc88de492dc2194a08e0ec8712d545",
+  "complex_twiddle_error_bound": "<=u=2^-24, by correctly rounded normal components; zeros and unit components exact",
+  "source_sha256": "4b9a04b1d8e64bf9142e1036623b5fb7eaedeac9cab37dbe1e3ea9247f686cb8",
+  "GPU_table_loaded_and_checked": false,
+  "GPU_speed_verified": false
+}

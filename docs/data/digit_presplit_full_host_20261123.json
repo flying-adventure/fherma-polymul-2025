@@ -1,0 +1,16 @@
+{
+  "source_sha256": "b4e94e9b709b2f90607e60dc1a1a8d87036154567fa1cfb4ed177d38dcd4bff3",
+  "host_cpp_sha256": "8558ccf4892605135d0411b9be7fed6f216bf87ed3f5aa56580d53e3272acaa8",
+  "ASan_UBSan": "pass",
+  "exact_prime_selection_matches": true,
+  "prime_count": 31,
+  "prime_product_bits": 927,
+  "need_bits": 925.2969161281336,
+  "have_bits": 926.7328296071848,
+  "exact_CRT_margin_condition": "32*max_abs_digit_product < product_of_primes",
+  "max_abs_digit_product": "10888716024112090632842410528996579735074449260234733502692278992964028071109499786501629310423513337400325990253767826299439181335058512470440676543628419603219871207517436721827521638620420377324918599569163356678529551127670469097260212154840680422780257490850762953236480000",
+  "mirror_inverse_weight_entries_checked": 23808,
+  "decoded_conversion_weights_checked": 24576,
+  "scope": "actual host initialization; independent primes/weights/tables; GPU execution not checked",
+  "GPU_correctness_verified": false
+}

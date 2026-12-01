@@ -1,0 +1,546 @@
+{
+  "artifact": "/tmp/fherma-eight-sign-bench-20261124",
+  "generator_sha256": "e55d51547c8e05a25df96d6cc6935dd14d50dfefeef55db6640fce5f53b594b2",
+  "template_commit": "18ebc033adbec220a542ee8a4c08c369dfd0e194",
+  "variants": [
+    {
+      "label": "r",
+      "key": "07df798f15e4f64431f964e65b5b5a370c061d68",
+      "commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+      "artifact": "/tmp/fherma-asymmetric-masked-input-20261123/baseline",
+      "sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+      "sass": "sass.txt",
+      "resources": "resources.txt",
+      "head": 1,
+      "slots": 136,
+      "table_bytes": 1065088,
+      "kp": 31,
+      "conv_smem": 98304,
+      "f2_stack": 0,
+      "original_solution_files_sha256": {
+        "CMakeLists.txt": "5c624479adec8a2cfe9a9ff93fdc0c649ce2d2051b1d8ad7ef7249ba3cec33e2",
+        "README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+        "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+        "fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+        "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457",
+        "mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "solve.cu": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10"
+      },
+      "actual_source_memory": {
+        "slots": 136,
+        "tables": {
+          "twc": 141440,
+          "tw1i": 67584,
+          "Rf": 270336,
+          "Ri": 270336,
+          "Gf": 67584,
+          "Gi": 67584,
+          "bfA": 32768,
+          "bfB": 32768,
+          "bcrt": 114688
+        },
+        "table_bytes": 1065088,
+        "constexpr_values": {
+          "KPM": 33,
+          "CV_TWS": 272,
+          "CV_NQ": 8,
+          "CV_T4Q": 4096,
+          "CV_T0Q": 256,
+          "ND": 4,
+          "CV_BFQ": 2048,
+          "CRT_NT": 28,
+          "CRT_ROWS": 128,
+          "CRT_KSTEP": 16,
+          "PS": 34,
+          "NSLOT": 136
+        }
+      }
+    },
+    {
+      "label": "t",
+      "key": "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64",
+      "commit": "6e58dcf40266cd4c5ab6af06f33ba222aff255b2",
+      "artifact": "/tmp/fherma-eight-qict-20261123",
+      "sha256": "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64",
+      "sass": "sass.txt",
+      "resources": "resources.txt",
+      "head": 0,
+      "slots": 128,
+      "table_bytes": 617472,
+      "kp": 16,
+      "conv_smem": 100352,
+      "f2_stack": 32,
+      "original_solution_files_sha256": {
+        "CMakeLists.txt": "5c624479adec8a2cfe9a9ff93fdc0c649ce2d2051b1d8ad7ef7249ba3cec33e2",
+        "README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+        "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+        "fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+        "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457",
+        "mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "solve.cu": "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64"
+      },
+      "actual_source_memory": {
+        "slots": 128,
+        "tables": {
+          "twc": 102400,
+          "tw1i": 32768,
+          "Rf": 131072,
+          "Ri": 131072,
+          "Gf": 32768,
+          "Gi": 32768,
+          "bfA": 16384,
+          "bfB": 16384,
+          "bcrt": 121856
+        },
+        "table_bytes": 617472,
+        "constexpr_values": {
+          "KPM": 16,
+          "CV_TWS": 272,
+          "CV_W": 16,
+          "CV_T4Q": 4096,
+          "CV_NQ": 4,
+          "CV_T0Q": 128,
+          "ND": 8,
+          "CV_BFQ": 1024,
+          "CRT_NT": 28,
+          "CRT_ROWS": 136,
+          "CRT_KSTEP": 17,
+          "PS": 16,
+          "NSLOT": 128
+        }
+      }
+    },
+    {
+      "label": "s",
+      "key": "74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad",
+      "commit": "df45f452a71b95655da8edb6989f7a6fbce73ce1",
+      "artifact": "/tmp/fherma-eight-qict-sign-20261123",
+      "sha256": "74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad",
+      "sass": "sass.txt",
+      "resources": "resources.txt",
+      "head": 0,
+      "slots": 128,
+      "table_bytes": 617472,
+      "kp": 16,
+      "conv_smem": 100352,
+      "f2_stack": 32,
+      "original_solution_files_sha256": {
+        "CMakeLists.txt": "5c624479adec8a2cfe9a9ff93fdc0c649ce2d2051b1d8ad7ef7249ba3cec33e2",
+        "README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+        "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+        "fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+        "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457",
+        "mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "solve.cu": "74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad"
+      },
+      "actual_source_memory": {
+        "slots": 128,
+        "tables": {
+          "twc": 102400,
+          "tw1i": 32768,
+          "Rf": 131072,
+          "Ri": 131072,
+          "Gf": 32768,
+          "Gi": 32768,
+          "bfA": 16384,
+          "bfB": 16384,
+          "bcrt": 121856
+        },
+        "table_bytes": 617472,
+        "constexpr_values": {
+          "KPM": 16,
+          "CV_TWS": 272,
+          "CV_W": 16,
+          "CV_T4Q": 4096,
+          "CV_NQ": 4,
+          "CV_T0Q": 128,
+          "ND": 8,
+          "CV_BFQ": 1024,
+          "CRT_NT": 28,
+          "CRT_ROWS": 136,
+          "CRT_KSTEP": 17,
+          "PS": 16,
+          "NSLOT": 128
+        }
+      }
+    }
+  ],
+  "source_hashes": {
+    "CMakeLists.txt": "0c302d13975a27c7e94434ad85d0e5c42967d3cceafe4bc41328831b28e5c5c9",
+    "README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+    "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+    "fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+    "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457",
+    "mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "solve.cu": "551d51297744ac8180c29247f4841f2dacb20d3ddc6d721674d3fc6f13ae4792",
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.cu": "3988acb2a3c5ce349b02822db67aab2a26afba7b3112f3a30dd59f18ff3dde33",
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.inc": "59a8fbb7d9162e6e7e9ea9d5a2ef8f7bcdb1127778bbd29c7c37199a46021060",
+    "v_74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad.cu": "f7723def7809fcfe93ea79563bb81e354f49130975eba616f74161fa3f3c2093",
+    "v_74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad.inc": "e883f746e2664f73a9eccc20668746fe7d8a11dfa755d07e806acd92c8757972",
+    "v_bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64.cu": "229dad50859dfeec632169b4013e6eb4f153e36de0f7caac2e2c12f1e1bd612f",
+    "v_bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64.inc": "99c25ef2a807e965aaf25c7d3ca594172219972ab9503567ce83e6b61319f2c7"
+  },
+  "generator_reproduces": true,
+  "native_sm120a_compute120_PTX_final_link": true,
+  "all_compute_kernel_count": 15,
+  "all_compute_kernels_match_standalone": true,
+  "resources": {
+    "07df798f15e4f64431f964e65b5b5a370c061d68": {
+      "k_crt8": {
+        "REG": 124,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_crt": {
+        "REG": 122,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_i1": {
+        "REG": 80,
+        "STACK": 0,
+        "SHARED": 9216,
+        "LOCAL": 0
+      },
+      "k_f2": {
+        "REG": 123,
+        "STACK": 0,
+        "SHARED": 17472,
+        "LOCAL": 0
+      },
+      "k_conv": {
+        "REG": 96,
+        "STACK": 0,
+        "SHARED": 1056,
+        "LOCAL": 0
+      }
+    },
+    "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64": {
+      "k_crt8": {
+        "REG": 106,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_crt": {
+        "REG": 122,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_i1": {
+        "REG": 80,
+        "STACK": 0,
+        "SHARED": 9216,
+        "LOCAL": 0
+      },
+      "k_f2": {
+        "REG": 128,
+        "STACK": 32,
+        "SHARED": 17472,
+        "LOCAL": 0
+      },
+      "k_conv": {
+        "REG": 96,
+        "STACK": 0,
+        "SHARED": 1056,
+        "LOCAL": 0
+      }
+    },
+    "74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad": {
+      "k_crt8": {
+        "REG": 106,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_crt": {
+        "REG": 122,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_i1": {
+        "REG": 80,
+        "STACK": 0,
+        "SHARED": 9216,
+        "LOCAL": 0
+      },
+      "k_f2": {
+        "REG": 128,
+        "STACK": 32,
+        "SHARED": 17472,
+        "LOCAL": 0
+      },
+      "k_conv": {
+        "REG": 96,
+        "STACK": 0,
+        "SHARED": 1056,
+        "LOCAL": 0
+      }
+    }
+  },
+  "kernel_sha256": {
+    "07df798f15e4f64431f964e65b5b5a370c061d68": {
+      "k_crt8": "fd49b13dc0a9bda23bf6d002ea6a499e5d3dc3a1f07484d1e2385e9f9169ea4c",
+      "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+      "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+      "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+    },
+    "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64": {
+      "k_crt8": "382ac9e5b0fb2baa05934c5f993e4d82d589cf15991d3f800c603c6d9e001f17",
+      "k_crt": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d",
+      "k_i1": "520cf6d2060202e388834bd1302ebfa2e4927c9a145f34fe5650078f8d67464c",
+      "k_f2": "b422205c0b22012b8fd7f27fe75d2f49e802927ecdfe94e84701e9b7f910aa84",
+      "k_conv": "caf0c93e018b4f8d52c87e0ac0df9678234ccb6fa360b5c684e2f8041b89939f"
+    },
+    "74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad": {
+      "k_crt8": "382ac9e5b0fb2baa05934c5f993e4d82d589cf15991d3f800c603c6d9e001f17",
+      "k_crt": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d",
+      "k_i1": "520cf6d2060202e388834bd1302ebfa2e4927c9a145f34fe5650078f8d67464c",
+      "k_f2": "b422205c0b22012b8fd7f27fe75d2f49e802927ecdfe94e84701e9b7f910aa84",
+      "k_conv": "fbb3139ed634af7ca0dbb4534b6eb4fd60fe6d94fb52958e6288ba6971ce9fcd"
+    }
+  },
+  "static_kernel_counts_UP_and_P_predicates_included": {
+    "07df798f15e4f64431f964e65b5b5a370c061d68": {
+      "k_crt8": {
+        "static_non_NOP": 3200,
+        "UP_predicated": 0
+      },
+      "k_crt": {
+        "static_non_NOP": 5223,
+        "UP_predicated": 0
+      },
+      "k_i1": {
+        "static_non_NOP": 371,
+        "UP_predicated": 0
+      },
+      "k_f2": {
+        "static_non_NOP": 3671,
+        "UP_predicated": 0
+      },
+      "k_conv": {
+        "static_non_NOP": 1498,
+        "UP_predicated": 25
+      }
+    },
+    "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64": {
+      "k_crt8": {
+        "static_non_NOP": 2761,
+        "UP_predicated": 0
+      },
+      "k_crt": {
+        "static_non_NOP": 5337,
+        "UP_predicated": 0
+      },
+      "k_i1": {
+        "static_non_NOP": 390,
+        "UP_predicated": 0
+      },
+      "k_f2": {
+        "static_non_NOP": 8762,
+        "UP_predicated": 0
+      },
+      "k_conv": {
+        "static_non_NOP": 3513,
+        "UP_predicated": 11
+      }
+    },
+    "74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad": {
+      "k_crt8": {
+        "static_non_NOP": 2761,
+        "UP_predicated": 0
+      },
+      "k_crt": {
+        "static_non_NOP": 5337,
+        "UP_predicated": 0
+      },
+      "k_i1": {
+        "static_non_NOP": 390,
+        "UP_predicated": 0
+      },
+      "k_f2": {
+        "static_non_NOP": 8762,
+        "UP_predicated": 0
+      },
+      "k_conv": {
+        "static_non_NOP": 2883,
+        "UP_predicated": 11
+      }
+    }
+  },
+  "solution_sha256": "4f6ca7fb2f67b3f4d46f76ce9827e7cb5489a5faca23895580c4d3c597a40780",
+  "operational_settings": {
+    "by_variant": {
+      "r": {
+        "HEAD": 1,
+        "TAIL": 1,
+        "conv_main_grid": 128,
+        "conv_first_grid": 188,
+        "CRT8_grid": 272,
+        "CRT8_tail_grid": 376,
+        "KP": 31,
+        "NSLOT": 136,
+        "conv_dynamic_shared_bytes": 98304,
+        "SM": 188
+      },
+      "t": {
+        "HEAD": 0,
+        "TAIL": 1,
+        "conv_main_grid": 128,
+        "conv_first_grid": 128,
+        "CRT8_grid": 272,
+        "CRT8_tail_grid": 376,
+        "KP": 16,
+        "NSLOT": 128,
+        "conv_dynamic_shared_bytes": 100352,
+        "SM": 188
+      },
+      "s": {
+        "HEAD": 0,
+        "TAIL": 1,
+        "conv_main_grid": 128,
+        "conv_first_grid": 128,
+        "CRT8_grid": 272,
+        "CRT8_tail_grid": 376,
+        "KP": 16,
+        "NSLOT": 128,
+        "conv_dynamic_shared_bytes": 100352,
+        "SM": 188
+      }
+    },
+    "CRT8": 1,
+    "PFA": 1,
+    "each_state_runtime_checked": true,
+    "graph_and_warm_worker_source_unchanged": true,
+    "original_host_graph_warm_and_execution_functions_preserved": 24
+  },
+  "edge_patterns": 6,
+  "edge_configurations": [
+    "r",
+    "t",
+    "s"
+  ],
+  "independent_oracle_patterns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "independent_oracle_products": [
+    0,
+    1,
+    64,
+    127
+  ],
+  "full_output_comparisons": 5,
+  "nonzero_edge_or_whole_output_throws_ERR": true,
+  "burst": {
+    "rounds": 48,
+    "labels": [
+      "r",
+      "t",
+      "s",
+      "r2",
+      "t2",
+      "s2"
+    ],
+    "position_counts": [
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    ],
+    "forward_rounds": 24,
+    "backward_rounds": 24,
+    "warm_batches": 8,
+    "idle_ms": 82,
+    "total_budget_seconds": 180,
+    "budget_scope": "all instance initialization,edge,burst,whole-output fromoneclock",
+    "timeout_does_not_return_partial_statistics": true,
+    "rough_burst_seconds_at_R11ms_and_TS15ms": 59.04
+  },
+  "memory": {
+    "known_per_instance_device_bytes": {
+      "r": 5644501888,
+      "t": 5637762816,
+      "s": 5637762816
+    },
+    "known_peak_device_bytes_including_probe_and_aux": 34108494592,
+    "known_peak_device_GiB": 31.766010999679565,
+    "required_free_bytes_with1GiB_guard": 35182236416,
+    "probe_host_pinned_bytes": 268435456,
+    "oracle_host_vectors_bytes": 28835840,
+    "benchmark_fullsize_host_and_spare_disabled": true,
+    "all_bench_states_freed_before_normal_init": true,
+    "probe_edge_and_final_counter_exception_cleanup": true,
+    "partial_init_before_State_return_not_recoverable_by_outer_harness": true,
+    "latest_observed_server_host_cap": {
+      "run": "6b04282f539d634995c548a3",
+      "declared_GB": 37,
+      "capped_GB": 41,
+      "scope": "previous server log observation; this benchmark does not declare a new cap"
+    },
+    "scope": "known explicit allocations plus1GiB guard; not measured full process peak"
+  },
+  "build_source_and_binary_provenance_verified": true,
+  "sample_9digit_note_with_prefix_characters": 127,
+  "normal_cases_variant": "QICT-sign",
+  "comparisons": {
+    "sign_effect": "sign minus QICT",
+    "parent_gap": "QICT minus R",
+    "final_gate": "sign minus R"
+  },
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued": false,
+  "adopted": false
+}

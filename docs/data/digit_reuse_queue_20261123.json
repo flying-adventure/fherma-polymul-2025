@@ -1,0 +1,15 @@
+{
+  "label": "bench-digit-reuse",
+  "commits": {
+    "candidate-digit-reuse": "9e9a13c1e1ffcf544044979a65480dca5079e13f",
+    "candidate-digit-reuse-volatile": "b40638ea7c94259fb6037abbbae6f12f227cf868",
+    "bench-digit-reuse": "c11cd6464271d047af890c05e91a8434153a2ec8"
+  },
+  "remote_hashes_verified": true,
+  "queued_at": "2026-11-23T13:16:42.036715+09:00",
+  "runner_started_after_absence_check": true,
+  "launcher_pid": 28328,
+  "adopted": false,
+  "job_id": "6b03be30539d634995b42137",
+  "started_at_kst": "2026-11-23 13:16:50"
+}

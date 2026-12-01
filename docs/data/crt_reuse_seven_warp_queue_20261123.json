@@ -1,0 +1,18 @@
+{
+  "enqueued_at": "2026-11-23T22:13:07.542630+09:00",
+  "label": "bench-crt-seven",
+  "bench_commit": "3b0fb4f6c7f756f3bc6c206b77d63738847379cd",
+  "bench_branch": "mine/bench-crt-seven",
+  "remote_commit_verified": "3b0fb4f6c7f756f3bc6c206b77d63738847379cd",
+  "candidate_commit": "3a2b9773aafb0193922e63b65d0ad13fd4b59c48",
+  "source_sha256": "514d927257c089e6577a18474eab998addb9299ca62905886da06865ca64febb",
+  "seeds": 3,
+  "position": "after existing bench-eight-input-crt and bench-eight-factor-stash",
+  "local_candidate_and_bench_independent_reviews_passed": true,
+  "expected_note": "ED e=0 o=0/0 p6 U r=... p=... r2=... p2=... n=48 c=0/0/0",
+  "acceptance": "All e/o/c fields zero, no ERR, n=48, both normal seed output SHA match; speed benefit must exceed max duplicate difference against both baseline instances.",
+  "server_job_id": null,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "adopted": false
+}

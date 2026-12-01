@@ -1,0 +1,157 @@
+{
+  "id": "6b02b6a6539d6349959108de",
+  "status": "finished",
+  "cases": 3,
+  "passed": 2,
+  "points": [
+    {
+      "point": "B128-N65536-W1747",
+      "seeds": 3,
+      "passed": 2,
+      "unjudged": 0,
+      "lost": 1,
+      "seconds": {
+        "min": 0.011068921,
+        "median": 0.0110777715,
+        "mean": 0.0110777715,
+        "max": 0.011086622
+      },
+      "memory_mb": {
+        "min": 20250,
+        "median": 20250,
+        "max": 20250
+      },
+      "metrics": {
+        "gpu_mem_mb": {
+          "min": 6299,
+          "max": 6299
+        },
+        "gpu_power_w": {
+          "min": 611.3,
+          "max": 611.3
+        },
+        "gpu_util_pct": {
+          "min": 99,
+          "max": 99
+        },
+        "gpu_mem_util_pct": {
+          "min": 36,
+          "max": 36
+        },
+        "gpu_sm_clock_mhz": {
+          "min": 2422,
+          "max": 2422
+        },
+        "gpu_mem_clock_mhz": {
+          "min": 12481,
+          "max": 12481
+        },
+        "gpu_temp_c": {
+          "min": 60,
+          "max": 60
+        }
+      },
+      "stages": {
+        "h2d_s": {
+          "median": 0.082058257,
+          "total": 0.164116514
+        },
+        "d2h_s": {
+          "median": 0.06995190600000001,
+          "total": 0.13990381200000002
+        }
+      },
+      "cases": [
+        {
+          "seed": 0,
+          "status": "crashed",
+          "seconds": null,
+          "memory_mb": 20250,
+          "passed": false,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": null,
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": "fherma_d2h: A1 r1=6216 a1=7813 r2=12368 a2=15501 b2=12599 s2=13989 r3=18668 a3=22309 c0 g0 T24/12/1/g0 n7",
+          "output_sha": null
+        },
+        {
+          "seed": 1,
+          "status": "ok",
+          "seconds": 0.011068921,
+          "memory_mb": 20250,
+          "passed": true,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": {
+            "h2d_s": 0.082593419,
+            "d2h_s": 0.070275107
+          },
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": null,
+          "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+        },
+        {
+          "seed": 2,
+          "status": "ok",
+          "seconds": 0.011086622,
+          "memory_mb": 20250,
+          "passed": true,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": {
+            "h2d_s": 0.081523095,
+            "d2h_s": 0.069628705
+          },
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": null,
+          "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-22T09:32:24.671Z",
+  "finished_at": "2026-11-22T09:35:43.832Z",
+  "analysis": {
+    "AMX_native_enabled": true,
+    "CPU_mismatch_mask": 0,
+    "GPU_mismatch": 0,
+    "topology": {
+      "logical_affinity_cpus": 24,
+      "physical_cores": 12,
+      "NUMA_nodes": 1,
+      "GPU_node": 0
+    },
+    "reference_us": [
+      6216,
+      12368,
+      18668
+    ],
+    "amx_us": [
+      7813,
+      15501,
+      22309
+    ],
+    "duplicate_k2_amx_us": 12599,
+    "duplicate_k2_reference_us": 13989,
+    "k2_noise_us": 2902,
+    "k2_threshold_us": 9466,
+    "k2_speed_gate_passed": false,
+    "k2_absolute_10500_gate_passed": false,
+    "comparison_gpu_base": "0dbd9897dfe3f225d5e6786c390338f3369ffb6d",
+    "normal_case_times_are_gpu_only": true,
+    "no_followup_AMX_conv_runs": true
+  }
+}

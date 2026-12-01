@@ -1,0 +1,65 @@
+{
+  "reference_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "kernel": "k_f2",
+  "SASS_hash": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+  "scope": "A literal straight-line SASS example of four interleaved independent high-product chains. No runtime stall or global optimality claim; broad first-use statistics discarded because the scanner does not model wide writes/control flow.",
+  "source_path": "/tmp/fherma-digit-cooperative-bench-20261123/sass.txt",
+  "example_sequence": [
+    {
+      "pc": "ae50",
+      "instruction": "IMAD.HI.U32 R29, R76, R21, RZ"
+    },
+    {
+      "pc": "ae60",
+      "instruction": "VIMNMX.U32 R11, R11, R0, PT"
+    },
+    {
+      "pc": "ae70",
+      "instruction": "VIMNMX.U32 R34, R28, R5, PT"
+    },
+    {
+      "pc": "ae80",
+      "instruction": "IMAD.HI.U32 R30, R71, R19, RZ"
+    },
+    {
+      "pc": "ae90",
+      "instruction": "IMAD.HI.U32 R0, R68, R25, RZ"
+    },
+    {
+      "pc": "aea0",
+      "instruction": "IMAD.HI.U32 R28, R69, R23, RZ"
+    },
+    {
+      "pc": "aeb0",
+      "instruction": "IMAD R29, R29, UR15, RZ"
+    },
+    {
+      "pc": "aec0",
+      "instruction": "IMAD R30, R30, UR15, RZ"
+    },
+    {
+      "pc": "aed0",
+      "instruction": "IMAD R5, R0, UR15, RZ"
+    },
+    {
+      "pc": "aee0",
+      "instruction": "IMAD R28, R28, UR15, RZ"
+    },
+    {
+      "pc": "aef0",
+      "instruction": "IMAD R35, R20, R76, -R29"
+    },
+    {
+      "pc": "af00",
+      "instruction": "IMAD R30, R18, R71, -R30"
+    },
+    {
+      "pc": "af10",
+      "instruction": "IMAD R5, R24, R68, -R5"
+    },
+    {
+      "pc": "af20",
+      "instruction": "IMAD R28, R22, R69, -R28"
+    }
+  ]
+}

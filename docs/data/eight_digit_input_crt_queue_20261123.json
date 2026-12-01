@@ -1,0 +1,25 @@
+{
+  "label": "bench-eight-input-crt",
+  "commit": "42ea3076abfcecae11d7dbbe6f147f2acce9a3b3",
+  "candidates": {
+    "S": "f25fad608edb6922bee28e6e810952e5d40559f5",
+    "I": "0662f3db0663bdda921e644f02c96a2fae119dcd",
+    "C": "091419a70975476e17be8974d7614f1515e35804",
+    "IC": "ef054de48f019788aaa99529eca9e27696bf7a9f"
+  },
+  "seeds": 3,
+  "local_queue_verified_at": "2026-11-23T21:22:36+09:00",
+  "status": "local_queue_waiting_for_existing_runner",
+  "job_id": null,
+  "native_PTX_build": true,
+  "compute_kernels_match_standalone": 20,
+  "independent_review_blocking_findings": 0,
+  "extreme_patterns": 6,
+  "independent_oracle_configurations": 4,
+  "balanced_rounds": 48,
+  "instances": 8,
+  "full_output_comparisons": 7,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "adopted": false
+}

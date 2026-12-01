@@ -1,0 +1,193 @@
+{
+  "source": "~/.fherma-queue/results.tsv and notes.tsv",
+  "captured_at": "2026-11-22T09:24:00+09:00",
+  "results": [
+    {
+      "label": "bench-tune7",
+      "commit_key": "d52c50502e9f1cc22712d3f0c02e2dce2db3fd65",
+      "status": "finished",
+      "passed_cases": "2/3",
+      "median_ms": "11.192",
+      "min_ms": "11.186",
+      "max_ms": "11.197",
+      "max_sm_clock_mhz": "2430",
+      "h2d_median_s": "0.081",
+      "finished_at_utc_minute": "2026-11-21T20:07"
+    },
+    {
+      "label": "gate-kb0",
+      "commit_key": "6c8e26d45cb826124904d7e239a0b09b717eb459",
+      "status": "finished",
+      "passed_cases": "0/3",
+      "median_ms": "-",
+      "min_ms": "-",
+      "max_ms": "-",
+      "max_sm_clock_mhz": "-",
+      "h2d_median_s": "-",
+      "finished_at_utc_minute": "2026-11-21T20:24"
+    },
+    {
+      "label": "bench-sk",
+      "commit_key": "15aeded3b403e40e589f39caf8f8392918c27ed3",
+      "status": "finished",
+      "passed_cases": "2/3",
+      "median_ms": "11.238",
+      "min_ms": "11.237",
+      "max_ms": "11.240",
+      "max_sm_clock_mhz": "2430",
+      "h2d_median_s": "0.082",
+      "finished_at_utc_minute": "2026-11-21T20:48"
+    },
+    {
+      "label": "bench-tune8",
+      "commit_key": "c8085dd212b9316672d4d96fa615cb39174e9610",
+      "status": "finished",
+      "passed_cases": "2/3",
+      "median_ms": "11.211",
+      "min_ms": "11.196",
+      "max_ms": "11.227",
+      "max_sm_clock_mhz": "2430",
+      "h2d_median_s": "0.081",
+      "finished_at_utc_minute": "2026-11-21T21:17"
+    },
+    {
+      "label": "bench-edge-kb0",
+      "commit_key": "f90cb9ba963a876a0dc5f17b15ee7927fcc7bb83",
+      "status": "finished",
+      "passed_cases": "2/3",
+      "median_ms": "11.386",
+      "min_ms": "11.369",
+      "max_ms": "11.402",
+      "max_sm_clock_mhz": "2430",
+      "h2d_median_s": "0.083",
+      "finished_at_utc_minute": "2026-11-21T21:39"
+    },
+    {
+      "label": "gate-crt1",
+      "commit_key": "d3c6012eba206691da75ead8354170cc1c9691b7",
+      "status": "finished",
+      "passed_cases": "0/3",
+      "median_ms": "-",
+      "min_ms": "-",
+      "max_ms": "-",
+      "max_sm_clock_mhz": "-",
+      "h2d_median_s": "-",
+      "finished_at_utc_minute": "2026-11-21T22:01"
+    },
+    {
+      "label": "bench-tune6",
+      "commit_key": "8a58e7752f2a4a682ee4c3836c0cc9c7f3585f71",
+      "status": "finished",
+      "passed_cases": "2/3",
+      "median_ms": "11.201",
+      "min_ms": "11.199",
+      "max_ms": "11.203",
+      "max_sm_clock_mhz": "2430",
+      "h2d_median_s": "0.082",
+      "finished_at_utc_minute": "2026-11-21T22:25"
+    },
+    {
+      "label": "bench-edge-kx3",
+      "commit_key": "0d90767baebef120051599c72677700e864e9bd1",
+      "status": "finished",
+      "passed_cases": "2/3",
+      "median_ms": "11.560",
+      "min_ms": "11.558",
+      "max_ms": "11.562",
+      "max_sm_clock_mhz": "2430",
+      "h2d_median_s": "0.081",
+      "finished_at_utc_minute": "2026-11-21T23:01"
+    },
+    {
+      "label": "kx3-s6",
+      "commit_key": "933406ed36429f30931f9086159ad9531a0b6f26#6",
+      "status": "finished",
+      "passed_cases": "6/6",
+      "median_ms": "11.490",
+      "min_ms": "11.471",
+      "max_ms": "11.498",
+      "max_sm_clock_mhz": "2430",
+      "h2d_median_s": "0.081",
+      "finished_at_utc_minute": "2026-11-21T23:32"
+    },
+    {
+      "label": "bench-edge-kx2",
+      "commit_key": "bfd9a1a96a462e37abdb9cb0bedc6923255b82b2",
+      "status": "finished",
+      "passed_cases": "2/3",
+      "median_ms": "11.762",
+      "min_ms": "11.752",
+      "max_ms": "11.772",
+      "max_sm_clock_mhz": "2430",
+      "h2d_median_s": "0.081",
+      "finished_at_utc_minute": "2026-11-21T23:51"
+    }
+  ],
+  "notes": [
+    {
+      "label": "bench-tune7",
+      "commit_key": "d52c50502e9f1cc22712d3f0c02e2dce2db3fd65",
+      "note": "fherma_d2h: U d=11283 g276=11243 g280=11254 g284=11268 g288=11306 g290=11294 g292=11293 g294=11285 g304=11303 d2=11311 n=35"
+    },
+    {
+      "label": "gate-kb0",
+      "commit_key": "6c8e26d45cb826124904d7e239a0b09b717eb459",
+      "note": "CL p97.22|cv d51.5 W0.25 w32 s3.9 n0.0 E2.58 g0.77|f2 w0.08|sm cv 6628 f2 5715 i1 1677 cr 3872 id 385|x0.2 m3"
+    },
+    {
+      "label": "gate-kb0",
+      "commit_key": "6c8e26d45cb826124904d7e239a0b09b717eb459",
+      "note": "CL p97.17|cv d51.5 W0.24 w31 s3.9 n0.0 E2.61 g0.79|f2 w0.08|sm cv 6618 f2 5715 i1 1675 cr 3876 id 383|x0.2 m3"
+    },
+    {
+      "label": "gate-kb0",
+      "commit_key": "6c8e26d45cb826124904d7e239a0b09b717eb459",
+      "note": "CL p97.03|cv d51.4 W0.25 w32 s3.9 n0.0 E2.59 g0.77|f2 w0.08|sm cv 6609 f2 5710 i1 1674 cr 3867 id 382|x0.4 m3"
+    },
+    {
+      "label": "bench-sk",
+      "commit_key": "15aeded3b403e40e589f39caf8f8392918c27ed3",
+      "note": "fherma_d2h: U r=11283 kb0=11434 r2=11315 n=119"
+    },
+    {
+      "label": "bench-tune8",
+      "commit_key": "c8085dd212b9316672d4d96fa615cb39174e9610",
+      "note": "fherma_d2h: U d=11273 z2=11230 z2g272=11217 z2g276=11235 z2g280=11254 z2g284=11228 z2g288=11235 z2g292=11217 g280=11218 d2=11301 n=35"
+    },
+    {
+      "label": "bench-edge-kb0",
+      "commit_key": "f90cb9ba963a876a0dc5f17b15ee7927fcc7bb83",
+      "note": "fherma_d2h: E p0=0/0/0 p1=0/0/0 p2=0/0/0 p3=0/0/0 p4=0 p5=0"
+    },
+    {
+      "label": "gate-crt1",
+      "commit_key": "d3c6012eba206691da75ead8354170cc1c9691b7",
+      "note": "C8 p 93.84>92.47 e0.77|it 3248>3052|bar v488 l593 g525 r528>v581 l1030 g1105 r264|tcw 1026>728|ld 20|cc 94|cp 100 a25|W 0.82|n6"
+    },
+    {
+      "label": "gate-crt1",
+      "commit_key": "d3c6012eba206691da75ead8354170cc1c9691b7",
+      "note": "C8 p 92.62>91.96 e0.25|it 3248>3051|bar v488 l594 g525 r528>v578 l1033 g1108 r262|tcw 1026>729|ld 20|cc 94|cp 100 a25|W 0.84|n6"
+    },
+    {
+      "label": "gate-crt1",
+      "commit_key": "d3c6012eba206691da75ead8354170cc1c9691b7",
+      "note": "C8 p 92.56>91.92 e0.23|it 3248>3051|bar v487 l593 g525 r527>v578 l1033 g1107 r262|tcw 1026>729|ld 20|cc 94|cp 100 a25|W 0.83|n6"
+    },
+    {
+      "label": "bench-tune6",
+      "commit_key": "8a58e7752f2a4a682ee4c3836c0cc9c7f3585f71",
+      "note": "fherma_d2h: U d=11269 h0=11276 t0=11282 pf0=11324 s750=11304 s1500=11315 s3000=11344 d2=11274 n=44"
+    },
+    {
+      "label": "bench-edge-kx3",
+      "commit_key": "0d90767baebef120051599c72677700e864e9bd1",
+      "note": "fherma_d2h: E p0=0/0/0 p1=0/0/0 p2=0/0/0 p3=0/0/0 p4=0 p5=0"
+    },
+    {
+      "label": "bench-edge-kx2",
+      "commit_key": "bfd9a1a96a462e37abdb9cb0bedc6923255b82b2",
+      "note": "fherma_d2h: E p0=0/0/0 p1=0/0/0 p2=0/0/0 p3=0/0/0 p4=0 p5=0"
+    }
+  ]
+}

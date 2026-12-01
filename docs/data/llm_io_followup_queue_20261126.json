@@ -1,0 +1,52 @@
+{
+  "recorded_at_utc": "2026-11-26T14:05:40.761309+00:00",
+  "seeds_each": 3,
+  "adopted": false,
+  "experiments": {
+    "input_mask_repeat": {
+      "commit": "252419e693b22e7b6d34ee94fa977f0b9e196cce",
+      "branch": "bench-llm-input-repeat",
+      "job_id": "6b083a9ab63eb7cba0069de0",
+      "status": "finished",
+      "allocation_order": [
+        "s2",
+        "c2",
+        "r2",
+        "s",
+        "c",
+        "r"
+      ],
+      "compute_and_timing_order_unchanged": true,
+      "run_id": "6b084469b63eb7cba007bc93",
+      "finished_at": "2026-11-26T14:43:30.046Z",
+      "GPU_correctness_verified": true,
+      "candidate_minus_references_us": {
+        "min": -31,
+        "max": 15
+      },
+      "decision": "no_clear_gain"
+    },
+    "twiddle_shared": {
+      "commit": "159b57372d3d4f1fc2c1154a63ec7810f1f629dd",
+      "branch": "bench-kq-shared",
+      "candidate_commit": "72068e59b341a9c0e37c4c187ce9c2cd1eb61739",
+      "status": "finished",
+      "native_compute_kernels_verified": 15,
+      "known_conv_stack_bytes": 24,
+      "submission_id": "6b0845a6b63eb7cba007dd78",
+      "job_id": "6b084806b63eb7cba00841a8",
+      "queued_at_kst": "2026-11-26T23:53:58+09:00",
+      "run_id": "6b08525bb63eb7cba00964fe",
+      "started_at": "2026-11-26T15:38:03.601Z",
+      "finished_at": "2026-11-26T15:43:00.503Z",
+      "GPU_correctness_verified": true,
+      "candidate_minus_references_us": {
+        "min": 79,
+        "max": 114
+      },
+      "decision": "slower_beyond_duplicate_spread"
+    }
+  },
+  "last_checked_at_utc": "2026-11-26T15:44:31.681942+00:00",
+  "requested_followups_completed": true
+}

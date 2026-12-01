@@ -1,0 +1,36 @@
+{
+  "source_sha256": "c2939d966620a89c3a48998ee67be83a2e63e3692667905e8d3c5818f9846856",
+  "only_c8_nt_assignment_changed": true,
+  "exact_once_shared_output_words": 896,
+  "per_output_K_accumulation_order_unchanged": true,
+  "reduction_and_carry_source_identical": true,
+  "host_tables_byte_identical": true,
+  "actual_initialization_checks": {
+    "source_sha256": "c2939d966620a89c3a48998ee67be83a2e63e3692667905e8d3c5818f9846856",
+    "host_cpp_sha256": "08895d92472a7df403d309c556794d85c65901136a67c73ef992dbaf4c752363",
+    "ASan_UBSan": "pass",
+    "decoded_conversion_weights": 8192,
+    "decoded_CRT_matrix_bytes": 121856,
+    "bounded_pointwise_outputs": 262144,
+    "actual_initialization_and_CRT_table_checks": "pass",
+    "GPU_correctness_verified": false
+  },
+  "lane_CRT_checks": {
+    "source_sha256": "c2939d966620a89c3a48998ee67be83a2e63e3692667905e8d3c5818f9846856",
+    "prior_lane_model_commit": "07df798",
+    "actual_table_CRT_lane_outputs": 192,
+    "ring_reuses": 9,
+    "nonzero_MMA_per_tile": 166,
+    "max_observed_s32_accumulator": 3247096,
+    "omitted_Cfix_mutants_detected": 192,
+    "reduction_branches": {
+      "amb": 48,
+      "serial": 0,
+      "fix": 32
+    },
+    "GPU_correctness_verified": false,
+    "scope": "actual host B fragments, exact FP32 two-chain FMA model, byte stores, MMA lane mapping and integer reduction semantics"
+  },
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

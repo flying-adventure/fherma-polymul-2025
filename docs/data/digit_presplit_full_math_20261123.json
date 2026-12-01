@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "pre": "b4e94e9b709b2f90607e60dc1a1a8d87036154567fa1cfb4ed177d38dcd4bff3",
+    "f2": "5cd828610ac0e193ed45b8dd12ec4805807f94209569fd663ae38150c220aff4"
+  },
+  "math_cpp_sha256": "a325fbb41f31346448406b26bccf91d63a4c424604538d6f94c6cd0b58b73e74",
+  "ASan_UBSan": "pass",
+  "prime_interval_proofs": 31,
+  "pointwise_vectors": 19840,
+  "weighted_GS_vectors": 744,
+  "small_full_N": 16,
+  "small_full_polynomial_pairs": 12,
+  "small_full_outputs_both_placements": 384,
+  "scope": "actual pointwise and GS arithmetic; small-N transform model and exact CRT; GPU mapping/synchronization not covered",
+  "GPU_correctness_verified": false
+}

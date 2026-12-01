@@ -1,0 +1,79 @@
+{
+  "baseline_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "candidate_commit": "f25fad608edb6922bee28e6e810952e5d40559f5",
+  "source_hashes": {
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.inc": "59a8fbb7d9162e6e7e9ea9d5a2ef8f7bcdb1127778bbd29c7c37199a46021060",
+    "v_f25fad608edb6922bee28e6e810952e5d40559f5.cu": "696253d42d1443affae42c02d3abe3e7aab60a09aabae85eb77f89501aa54725",
+    "v_f25fad608edb6922bee28e6e810952e5d40559f5.inc": "d5313404256aeb9ed6d1fa2e6827007e4c84a39c182e2efbe4ad9f76adcec220",
+    "CMakeLists.txt": "57581852256f41a2d0ead17102e6bfaf01583541bca886c9310d1e2136c1eaf7",
+    "fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+    "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+    "mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+    "solve.cu": "130887ddc7c9b26005d7b5473df7e64dad1cc6219486c281579ea769d09a339e",
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.cu": "445fdf307a95319306a7d4b3607917f4ef6b24a18cca34d5ed90ae87301edd1e",
+    "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457"
+  },
+  "generator_reproduces": true,
+  "kernel_hashes": {
+    "07df798f15e4f64431f964e65b5b5a370c061d68": {
+      "k_crt8": "fd49b13dc0a9bda23bf6d002ea6a499e5d3dc3a1f07484d1e2385e9f9169ea4c",
+      "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+      "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+      "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+    },
+    "f25fad608edb6922bee28e6e810952e5d40559f5": {
+      "k_crt8": "1f6f43621d026e0f6afec3447a9f3c59e72237bb41060681b915299f3b07be5e",
+      "k_crt": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d",
+      "k_i1": "4a91707ebeda3baf29659d46ebdbe75ac03ac7d510bd11d31265e3643ab940c3",
+      "k_f2": "9078bbec0f8dd88b843445ef7fb3f2082dc8796a6beb27f04fe14b3fcce33d30",
+      "k_conv": "cf73c1097ad36dca0ae4bc246ccb0a1db582a050fbd74572837c8464ef8994c6"
+    }
+  },
+  "all10_compute_kernels_match_standalone": true,
+  "native_stack_local_zero": true,
+  "PTX_no_local_declarations": true,
+  "rounds": 24,
+  "position_counts": [
+    [
+      6,
+      6,
+      6,
+      6
+    ],
+    [
+      6,
+      6,
+      6,
+      6
+    ],
+    [
+      6,
+      6,
+      6,
+      6
+    ],
+    [
+      6,
+      6,
+      6,
+      6
+    ]
+  ],
+  "serial_and_pipeline_first_counts": [
+    12,
+    12
+  ],
+  "warm_batches_each_kind": 8,
+  "idle_ms_each_kind": 82,
+  "per_instance_events": 513,
+  "per_instance_kernel_nodes": 512,
+  "per_instance_graph_nodes": 1025,
+  "full_output_comparisons_after_serial_graphs": 3,
+  "normal_cases_variant": "baseline",
+  "sample_note_characters": 181,
+  "GPU_stage_times_verified": false,
+  "queued": false,
+  "scope": "serialized graph with explicit event nodes; diagnostic stage sums are not a decomposition of overlapping production time"
+}

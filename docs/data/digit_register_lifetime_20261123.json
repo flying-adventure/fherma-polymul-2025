@@ -1,0 +1,22 @@
+{
+  "source_sha256": "b22326458a1cd812a0bedb1f7a0c1a7b310177d7e42ee8912bd7d96e3a9c5bc0",
+  "scope": "Private array initialization and preserved existing synchronization; not GPU lane emulation or a GPU race sanitizer.",
+  "loader_and_initial_fill_identical": true,
+  "transpose_and_output_body_identical_except_T4_load_lifetime": true,
+  "private_words_per_thread": 32,
+  "new_shared_aliases": 0,
+  "new_full_compute_barriers": 0,
+  "fixed_grid_units_once": 1024,
+  "dynamic_shared_bytes": 98304,
+  "T4_unique_vector_addresses": 4096,
+  "T4_calls_per_thread_per_block": 128,
+  "T4_call_count_is_not_DRAM_measurement": true,
+  "ordered_hazard_pairs_checked": 576,
+  "unordered_hazard_pairs": 0,
+  "removed_barrier_mutants_detected": {
+    "previous_tile": 224,
+    "between_outputs": 128,
+    "empty_wait": 96
+  },
+  "GPU_correctness_verified": false
+}

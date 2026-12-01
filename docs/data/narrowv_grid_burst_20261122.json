@@ -1,0 +1,150 @@
+{
+  "bench_commit": "c2f632bea7cfa75181c9ca0d8f5964704cda4927",
+  "reference_commit": "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc",
+  "run": {
+    "id": "6b02de27539d6349959727e0",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.010989524,
+          "median": 0.010994951,
+          "mean": 0.010994951,
+          "max": 0.011000378
+        },
+        "memory_mb": {
+          "min": 19671.4,
+          "median": 19671.4,
+          "max": 19671.4
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 54727,
+            "max": 54727
+          },
+          "gpu_power_w": {
+            "min": 472.4,
+            "max": 472.4
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 39,
+            "max": 39
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 64,
+            "max": 64
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.081516825,
+            "total": 0.16303365
+          },
+          "d2h_s": {
+            "median": 0.07002852400000001,
+            "total": 0.14005704800000002
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19671.4,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: U r=11072 g256=11084 g264=11078 g280=11089 g288=11139 g292=11109 g296=11091 g320=11110 g376=11223 r2=11121 n=52 c=0/0/0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011000378,
+            "memory_mb": 19671.4,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081186496,
+              "d2h_s": 0.070217315
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.010989524,
+            "memory_mb": 19671.4,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081847154,
+              "d2h_s": 0.069839733
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T12:20:56.754Z",
+    "finished_at": "2026-11-22T12:25:55.534Z"
+  },
+  "same_run_us": {
+    "r": 11072,
+    "g256": 11084,
+    "g264": 11078,
+    "g280": 11089,
+    "g288": 11139,
+    "g292": 11109,
+    "g296": 11091,
+    "g320": 11110,
+    "g376": 11223,
+    "r2": 11121
+  },
+  "duplicate_reference_noise_us": 49,
+  "strict_pass_below_us": 11023,
+  "candidates_passing": {},
+  "all9_full_output_comparisons_match": true,
+  "normal_SHA_matches_reference": true,
+  "decision": "keep272;no extra edge/scored6/dense sweep justified",
+  "adopted": false
+}

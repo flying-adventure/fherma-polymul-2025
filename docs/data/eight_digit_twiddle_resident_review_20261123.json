@@ -1,0 +1,148 @@
+{
+  "status": "PASS_LOCAL_ADDRESS_LIFETIME_REVIEW_GPU_GATE_REQUIRED",
+  "source_sha256": "14dc3f1394753e8ec7665c47fe59df0969371002041f0966e9ed01c5fe0d429d",
+  "cases": [
+    {
+      "parent": "IC",
+      "source_sha256": "dbd5856868a6fee6c5e901f33429863008a4d119e40b1c39d07cdcae90156556",
+      "parent_source_sha256": "0792eff7b163389f121c7f9e3c0de0b49d45345627345933f4ff2a2056b568a0",
+      "exact_same_transform_applied": true,
+      "parent_table_generation_unchanged": true,
+      "other_four_kernels_raw_identical": {
+        "k_crt8": true,
+        "k_crt": true,
+        "k_i1": true,
+        "k_f2": true
+      },
+      "conv_resources": {
+        "REG": 96,
+        "STACK": 0,
+        "SHARED": 1056,
+        "LOCAL": 0
+      },
+      "shared_total_before_rounding": 101408,
+      "shared_total_rounded128B": 101504,
+      "remaining_under_stated102400B": 896,
+      "GPU_launch_verified": false
+    },
+    {
+      "parent": "QIC",
+      "source_sha256": "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64",
+      "parent_source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+      "exact_same_transform_applied": true,
+      "parent_table_generation_unchanged": true,
+      "other_four_kernels_raw_identical": {
+        "k_crt8": true,
+        "k_crt": true,
+        "k_i1": true,
+        "k_f2": true
+      },
+      "conv_resources": {
+        "REG": 96,
+        "STACK": 0,
+        "SHARED": 1056,
+        "LOCAL": 0
+      },
+      "shared_total_before_rounding": 101408,
+      "shared_total_rounded128B": 101504,
+      "remaining_under_stated102400B": 896,
+      "GPU_launch_verified": false
+    }
+  ],
+  "address_proof": {
+    "initial_unique_uint4_writers": 128,
+    "vector_reads_checked": 3584,
+    "stage0_uint2_reads_checked": 512,
+    "cold_input_write_bytes": 32768,
+    "double_input_write_bytes": 65536,
+    "transpose_and_staging_write_bytes": 32768,
+    "T0_interval": [
+      98304,
+      100352
+    ],
+    "T0_overlapping_input_or_transpose_bytes": 0,
+    "T0_arbitrary_table_bits_preserved": true
+  },
+  "startup_full_CTA_barrier_before_any_loader_return": true,
+  "T0_written_only_at_kernel_start_then_read_only": true,
+  "table_values_not_shared_between_IC_and_QIC": "각 부모의 twc를 그대로 복사하며 두 부모 표의 값이 같다는 가정 없음",
+  "rounding_source": "기존 docs/data/register_partition_research_20261122.json의 CUDA12.8 128B shared 할당 모형",
+  "scope": "주소·값 동일성·source lifetime와 보존된 native 대조. 새 GPU 실행/속도/상주 미검증",
+  "date": "2026-11-23",
+  "conclusion_ko": "두 부모의 T0 상주판 주소·수명과 native 경계를 확인했다. 새 GPU 정답·launch·속도는 미검증이다.",
+  "files": [
+    {
+      "path": "work/eight_digit/twiddle_resident.py",
+      "sha256": "375490758158828a00ee0c4426835d1fd59ff3956ad82c5f0c59e4565b035aa3"
+    },
+    {
+      "path": "work/eight_digit/review_twiddle_resident.py",
+      "sha256": "14dc3f1394753e8ec7665c47fe59df0969371002041f0966e9ed01c5fe0d429d"
+    },
+    {
+      "path": "/tmp/fherma-eight-twiddle-resident-20261123/src/solve.cu",
+      "sha256": "dbd5856868a6fee6c5e901f33429863008a4d119e40b1c39d07cdcae90156556"
+    },
+    {
+      "path": "/tmp/fherma-eight-twiddle-resident-20261123/generation.json",
+      "sha256": "64aaa790d1a9ea3c362af05731b5fb39b04e320fc6d225c736b78a69349f19e7"
+    },
+    {
+      "path": "/tmp/fherma-eight-twiddle-resident-20261123/native.json",
+      "sha256": "bbfd420170b0547220b19966dcb902732a749497ea4fca1073d0eb74794d5f07"
+    },
+    {
+      "path": "/tmp/fherma-eight-twiddle-resident-20261123/sass.txt",
+      "sha256": "900d59ab73f6d2a4a897985ed4d9c53bf8ee96f13772f2670668184cfe6cc11b"
+    },
+    {
+      "path": "/tmp/fherma-eight-twiddle-resident-20261123/resources.txt",
+      "sha256": "ba092bc0e44d10dfdae2ac8570a6ea71a2599ef6968c3724bc52442d87b2877a"
+    },
+    {
+      "path": "/tmp/fherma-eight-twiddle-resident-20261123/ptx.txt",
+      "sha256": "a31aad69f1a888f6fd2d8e18349bd733b5ad2c48f1357543f09df202d4390578"
+    },
+    {
+      "path": "/tmp/fherma-eight-twiddle-resident-20261123/build/solution",
+      "sha256": "e777d346c559d0c58d94040b7a329bbec28f42a430c61cf304a22cfb90904cec"
+    },
+    {
+      "path": "/tmp/fherma-eight-qict-20261123/src/solve.cu",
+      "sha256": "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64"
+    },
+    {
+      "path": "/tmp/fherma-eight-qict-20261123/generation.json",
+      "sha256": "e33f10b2eaa1b36b8dbaae7580d7fe8aa53b9472c03da6d8fa05d5e1b311d7ff"
+    },
+    {
+      "path": "/tmp/fherma-eight-qict-20261123/native.json",
+      "sha256": "0eb864772d3f95b0bc3400a0f4fb27e6ec8c58a2a122a1e3f2cb0b17e6de06cd"
+    },
+    {
+      "path": "/tmp/fherma-eight-qict-20261123/sass.txt",
+      "sha256": "bb84dab640da344092af7873d348fa7054d96ed6dfc30c95d6f91b2e706553d6"
+    },
+    {
+      "path": "/tmp/fherma-eight-qict-20261123/resources.txt",
+      "sha256": "c97c557a4da2758f72bbd8ac871cd56d9a91386befca1c1c9b934707e311d15c"
+    },
+    {
+      "path": "/tmp/fherma-eight-qict-20261123/ptx.txt",
+      "sha256": "9255cd76278cc8e7c9193343edc3bebb058009106ecc9affbaa2e647290a8bb2"
+    },
+    {
+      "path": "/tmp/fherma-eight-qict-20261123/build/solution",
+      "sha256": "5057611dc0af9e5939fbadae0f21d3227b37ab276569b5927ff52fdada7271c8"
+    }
+  ],
+  "GPU_correctness_verified": false,
+  "GPU_launch_verified": false,
+  "GPU_speed_verified": false,
+  "new_submission": false,
+  "adopted": false,
+  "review_document": {
+    "path": "docs/eight_digit_twiddle_resident_review_20261123.md",
+    "sha256": "f5f16a7e98ae1290d35ff1e62dcfd46456832383739b91ac514acfabdb56a462"
+  }
+}

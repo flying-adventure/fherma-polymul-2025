@@ -1,0 +1,38 @@
+{
+  "source_commit": "01e50ca9970ea92d95744abe9e55d7c23ed8b79a",
+  "prior_master": "ec97240ca861cd57526aaaf4d371090c05384c8f",
+  "source_solution_tree": "3bc12e18883614aa2473ff9497fe20fb9fe594df",
+  "current_staged_solution_tree": "3bc12e18883614aa2473ff9497fe20fb9fe594df",
+  "files_sha256": {
+    "solution/CMakeLists.txt": "6a9c89ff42020283c45f8d3cac2d70fb8dc046c55036dda41ba69023e82a25ea",
+    "solution/README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+    "solution/cpu_mul.cpp": "b91bf7d8a59fbeef2cc6375fb4e7f0419c5b4d40fff161f529d25224277a9022",
+    "solution/cpu_mul.h": "e1d6f9305f1ea5b4462af3ddfdc3f55ed69ac43f9ea8bcbafb2827acef2bf970",
+    "solution/fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+    "solution/fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+    "solution/main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457",
+    "solution/mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "solution/simd.h": "e26e46b7998f3e7ca102c8f32a815ba6436ed416677bc6e1e0db86ae61c522dc",
+    "solution/solve.cu": "469d0b4dbff18abef9e25bb6992eb153daddb354feeb8cb4ca40a1a455413667",
+    "solution/warm.txt": "fd586daee8b76c6091b384c6434ce9af57da9a8cbf808a886a85c3d28097be58"
+  },
+  "file_count": 11,
+  "default_CPU_K": 1,
+  "original_validation_run": "6b02ca3b539d63499593fda4",
+  "original_validation_passed": "6/6",
+  "original_min_ms": 10.874135,
+  "original_median_ms": 10.8910665,
+  "build": {
+    "passed": true,
+    "source_manifest_sha256": "ffdd805236ff7bfb3a77d447cfcf9dff4d1682a210568d17d75e486f47b0dfa7",
+    "binary_sha256": "b84fd7be79f70551085833490200db1a1aee833563b1245931bb76e5feca193d",
+    "log_sha256": "5b70f97695990548ad27ee821a8fbc0e4b2bc921209a5198aa3e04c302aac12e",
+    "gpu_execution_performed": false
+  },
+  "build_environment": "fherma-cuda-cmake:12.8.1",
+  "build_image_id": "sha256:33f82f246fa824683164410c2078fa1ccce02e902f58f7aa228bf26be1fd2ca7",
+  "gpu_execution_rerun": false,
+  "adopted": false,
+  "gpu_only_branch_preserved": "candidate-crt8-carry / 07df798f15e4f64431f964e65b5b5a370c061d68",
+  "recorded_at_kst": "2026-11-24T01:23:35.263901+09:00"
+}

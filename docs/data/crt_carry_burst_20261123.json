@@ -1,0 +1,166 @@
+{
+  "run": {
+    "id": "6b031beb539d6349959fddca",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.010994164,
+          "median": 0.01100246,
+          "mean": 0.01100246,
+          "max": 0.011010756
+        },
+        "memory_mb": {
+          "min": 19668.9,
+          "median": 19668.9,
+          "max": 19668.9
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43947,
+            "max": 43947
+          },
+          "gpu_power_w": {
+            "min": 476.1,
+            "max": 476.1
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 55,
+            "max": 55
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 68,
+            "max": 68
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.081701315,
+            "total": 0.16340263
+          },
+          "d2h_s": {
+            "median": 0.0696785405,
+            "total": 0.139357081
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19668.9,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: EC e=0/0/0 o=0/0/0/0 p6 U r=11080 h=11062 t=11206 u=11203 r2=11095 h2=11058 t2=11207 u2=11196 n=48 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011010756,
+            "memory_mb": 19668.9,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082224012,
+              "d2h_s": 0.070089201
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.010994164,
+            "memory_mb": 19668.9,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081178618,
+              "d2h_s": 0.06926788
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T16:44:30.239Z",
+    "finished_at": "2026-11-22T16:49:30.925Z"
+  },
+  "job": "6b031970539d6349959f6369",
+  "candidate_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "benchmark_commit": "0e9f152a3aa8f9570c3358decac8bbc337565d19",
+  "label": "bench-crt-carry",
+  "reference_run": "6b02a312539d6349958f481c",
+  "normal_case_SHA_matches_GPU_reference": true,
+  "same_burst_us": {
+    "r": 11080,
+    "h": 11062,
+    "t": 11206,
+    "u": 11203,
+    "r2": 11095,
+    "h2": 11058,
+    "t2": 11207,
+    "u2": 11196
+  },
+  "duplicate_noise_us": 15,
+  "table2_carry_minus_original_us": [
+    -37,
+    -18
+  ],
+  "table1_carry_minus_original_us": [
+    -11,
+    -3
+  ],
+  "descriptive_difference_of_differences_us": [
+    7,
+    34
+  ],
+  "table2_worst_duplicate_gain_us": 18,
+  "threshold_margin_us": 3,
+  "all_extreme_and_oracle_checks_pass": true,
+  "all8_instance_outputs_match_via7_comparisons": true,
+  "measurements_per_label": 48,
+  "decision": "table2 carry passes predeclared burst gate narrowly;measure standalone6 and integrate into verified hybrid;table1 has no resolved carry gain",
+  "interpretation_limit": "duplicate ranges are not confidence intervals;table2 gain has only 3us margin over duplicate-noise threshold;no cross-run speed inference",
+  "adopted": false
+}

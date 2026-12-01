@@ -1,0 +1,309 @@
+{
+  "captured_kst": "2026-11-22T13:50:00+09:00",
+  "results_tsv_columns": [
+    "label",
+    "commit_and_seeds",
+    "status",
+    "passed/cases",
+    "median_ms",
+    "min_ms",
+    "max_ms",
+    "max_sampled_clock_mhz",
+    "median_h2d_s",
+    "finished_utc_or_error"
+  ],
+  "results": [
+    [
+      "ky2-s6",
+      "75a27e6a32a72bcd9e4bbf9790c3732805f8914d#6",
+      "finished",
+      "6/6",
+      "11.176",
+      "11.158",
+      "11.187",
+      "2430",
+      "0.081",
+      "2026-11-22T01:48"
+    ],
+    [
+      "ky2b-s6",
+      "5b92e7c8ca776d51439ae782eee79a792c2036c8#6",
+      "finished",
+      "6/6",
+      "11.174",
+      "11.166",
+      "11.180",
+      "2430",
+      "0.081",
+      "2026-11-22T02:03"
+    ],
+    [
+      "kx1a-s6",
+      "ebb0434c9654b60a6a3277dc2e48133a0fd852c1#6",
+      "finished",
+      "6/6",
+      "11.203",
+      "11.180",
+      "11.217",
+      "2430",
+      "0.082",
+      "2026-11-22T02:20"
+    ],
+    [
+      "bench-kxg",
+      "0e19691b46ff95afd839352324bdbd81229eba12",
+      "finished",
+      "2/3",
+      "11.206",
+      "11.201",
+      "11.211",
+      "2430",
+      "0.081",
+      "2026-11-22T02:34"
+    ],
+    [
+      "cpu-bench-ab",
+      "e8bbb2c568bf30e622aff0e2371e47acda7ef774",
+      "finished",
+      "0/3",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "2026-11-22T02:48"
+    ],
+    [
+      "hyb-ab-k2",
+      "78f351ae78be8a5cf49db3e0b52a60c230437825#6",
+      "finished",
+      "6/6",
+      "15.779",
+      "15.258",
+      "19.461",
+      "2430",
+      "0.081",
+      "2026-11-22T03:03"
+    ],
+    [
+      "cpu-bench-a",
+      "502fa8828d6cd8120f4a0ee280a04c60571aa526",
+      "finished",
+      "0/3",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "2026-11-22T03:17"
+    ],
+    [
+      "cpu-bench-b",
+      "3598572efd3f778baebde0742ac28cb55c299a82",
+      "finished",
+      "0/3",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "2026-11-22T03:31"
+    ],
+    [
+      "hyb-ab-k1",
+      "9646384d3c95c271f833c43391b7f01976769ffe#6",
+      "finished",
+      "6/6",
+      "11.101",
+      "11.066",
+      "11.107",
+      "2430",
+      "0.082",
+      "2026-11-22T03:56"
+    ],
+    [
+      "cpu-bench-a5",
+      "b975118192a211b3a333c0daaa67ba0af68bfafd",
+      "finished",
+      "0/3",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "2026-11-22T04:11"
+    ],
+    [
+      "hyb9-t12",
+      "32a02ed8e6305d5a65cac474f92115a28876087e#6",
+      "FAILED",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "the build failed with 2 |  | #if CPU_K > 0 04:26:00 OUT       |     ^~~~~ 04:26:00 OUT gmake[2]: *** [CMakeFiles/solution.dir/build.make:91: CMakeFiles/solution.dir/solve.cu.o] Error 1 04:26:00 OUT gmake[1]: *** [CMakeFiles/Makefile2:83: CMakeFiles/solution.dir/all] Error 2 04:26:00 OUT gmake: *** [Makefile:91: all] Error 2 04:26:00 FAIL last line: gmake: *** [Makefile:91: all] Error 2 04:26:00 FAIL the build failed with 2"
+    ],
+    [
+      "hyb9-k2",
+      "f27c5cfd09093a17a3e8ef23b8f254d665f4b3d2#6",
+      "FAILED",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "the build failed with 2 |  | #if CPU_K > 0 04:34:22 OUT       |     ^~~~~ 04:34:22 OUT gmake[2]: *** [CMakeFiles/solution.dir/build.make:91: CMakeFiles/solution.dir/solve.cu.o] Error 1 04:34:22 OUT gmake[1]: *** [CMakeFiles/Makefile2:83: CMakeFiles/solution.dir/all] Error 2 04:34:22 OUT gmake: *** [Makefile:91: all] Error 2 04:34:23 FAIL last line: gmake: *** [Makefile:91: all] Error 2 04:34:23 FAIL the build failed with 2"
+    ],
+    [
+      "ep-5",
+      "c135b4979787636bce465da0d9c314bab09eeb4a#5",
+      "finished",
+      "5/5",
+      "11.194",
+      "11.167",
+      "11.214",
+      "2430",
+      "0.082",
+      "2026-11-22T04:50"
+    ]
+  ],
+  "notes": [
+    "11:34:56 NOTE bench-kxg fherma_d2h: U r=11265 r264=11234 c2=11337 c2a=11397 c2b=11325 c2c=11367 r2=11284 n=51",
+    "11:48:14 NOTE cpu-bench-ab fherma_d2h: H t16 k1=8.81 k2=15.34 k3=23.60 bad0 P 39.6:0.00-6.42 30.3:0.51-6.65 8.7:1.78-7.26 14.6:2.14-7.51 17.8:7.53-8.81 || fherma_d2h: H t12 k1=7.88 k2=15.50 k3=25.47 bad0 P 30.6:0.12-6.18 23.3:0.69-6.34 6.8:3.18-6.47 11.1:3.60-6.65 12.8:6.67-7.88 || fherma_d2h: H t23 k1=8.71 k2=13.65 k3=22.60 bad0 P 55.5:0.05-6.77 43.3:1.12-6.97 14.0:2.73-7.23 20.7:3.47-7.50 23.7:7.52-8.71",
+    "12:17:58 NOTE cpu-bench-a fherma_d2h: H t16 k1=9.02 k2=17.22 k3=26.22 bad0 P 40.8:0.01-6.50 34.1:0.52-6.74 9.8:1.74-6.89 16.0:2.08-7.32 20.8:7.38-9.02 || fherma_d2h: H t12 k1=8.41 k2=17.39 k3=24.55 bad0 P 32.6:0.02-6.43 26.8:0.54-6.59 6.7:3.18-6.88 12.8:3.58-7.07 14.2:7.08-8.41 || fherma_d2h: H t23 k1=9.82 k2=15.70 k3=24.53 bad0 P 60.3:0.04-7.54 45.5:1.21-7.74 15.5:2.92-7.94 21.5:4.01-8.32 28.2:8.42-9.82",
+    "12:31:22 NOTE cpu-bench-b fherma_d2h: H t16 k1=6.99 k2=13.06 k3=18.63 bad0 P 14.4:0.04-1.11 33.6:1.13-4.88 11.7:1.53-5.07 15.3:1.70-5.57 19.3:5.59-6.99 || fherma_d2h: H t12 k1=6.58 k2=12.85 k3=19.03 bad0 P 17.7:0.01-1.56 22.9:1.58-4.94 7.2:1.86-5.08 12.0:2.02-5.25 14.1:5.26-6.58 || fherma_d2h: H t23 k1=5.85 k2=11.10 k3=16.49 bad0 P 17.8:0.04-0.92 43.4:0.94-4.21 14.2:1.32-4.33 19.6:1.63-4.62 24.0:4.63-5.85",
+    "13:11:34 NOTE cpu-bench-a5 fherma_d2h: H t16 k1=10.21 k2=19.76 k3=29.88 bad0 P 68.3:0.01-7.97 33.5:0.36-8.20 10.0:1.62-8.35 16.1:1.96-8.77 19.7:8.79-10.21 || fherma_d2h: H t12 k1=10.16 k2=21.97 k3=33.01 bad0 P 53.0:0.00-8.26 24.5:0.46-8.39 6.7:2.16-8.57 11.6:2.34-8.80 13.4:8.81-10.15 || fherma_d2h: H t23 k1=9.47 k2=18.73 k3=26.86 bad0 P 87.9:0.01-6.98 41.0:0.78-7.18 12.6:1.50-7.38 19.3:1.75-8.21 24.3:8.21-9.47"
+  ],
+  "d1a_build": {
+    "d1a": {
+      "registers": [
+        128,
+        122,
+        80,
+        123,
+        96
+      ],
+      "spill_zero": true,
+      "kernel_encoding_sha256": {
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_": "b8449f8b9509dd3768a158b61f648b07c70331c404fe31dc54fae6253e721c8a",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    },
+    "combo": {
+      "registers": [
+        128,
+        122,
+        80,
+        123,
+        96
+      ],
+      "spill_zero": true,
+      "kernel_encoding_sha256": {
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    },
+    "d1a-off": {
+      "registers": [
+        126,
+        122,
+        80,
+        123,
+        96
+      ],
+      "spill_zero": true,
+      "kernel_encoding_sha256": {
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_": "ce5f88485cebd307bb259277266ef1e74aa422c2e0c358f34d7644c8e4421935",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    },
+    "combo-off": {
+      "registers": [
+        126,
+        122,
+        80,
+        123,
+        96
+      ],
+      "spill_zero": true,
+      "kernel_encoding_sha256": {
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_": "a3c29e6133d0c060e5109897b2285ab043a312b77ae8951860a21404ba235066",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    },
+    "release": {
+      "registers": [
+        126,
+        122,
+        80,
+        123,
+        96
+      ],
+      "spill_zero": true,
+      "kernel_encoding_sha256": {
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_": "ce5f88485cebd307bb259277266ef1e74aa422c2e0c358f34d7644c8e4421935",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    },
+    "candidate": {
+      "registers": [
+        126,
+        122,
+        80,
+        123,
+        96
+      ],
+      "spill_zero": true,
+      "kernel_encoding_sha256": {
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_": "a3c29e6133d0c060e5109897b2285ab043a312b77ae8951860a21404ba235066",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "_ZN40_GLOBAL__N__HASH_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    }
+  },
+  "d1a_commits": {
+    "standalone": "7b96b85fa7f31db871c0eeffb78002ef00ae641e",
+    "combined": "0dbd9897dfe3f225d5e6786c390338f3369ffb6d",
+    "edge": "09e57daa28cb71325183c6d76ef770a908f2a674",
+    "burst": "b98c4e922115bcdf399adaf4d2c3cda584289bd6"
+  },
+  "queue_order_after_active_ep5": [
+    "kz2-g272-s12",
+    "bench-edge-zd1a",
+    "bench-d1a"
+  ],
+  "registration_performed": false,
+  "hyb9_failure_root_cause": {
+    "warm_txt_bad_lines": [
+      "CPU_K=1 CPU_THREADS=12",
+      "CPU_K=2 CPU_THREADS=23"
+    ],
+    "cause": "CMake file(STRINGS) passes one whole line as one macro: CPU_K expands to 1 CPU_THREADS=12 or 2 CPU_THREADS=23. CPU_THREADS remains default 23; #if CPU_K > 0 is invalid.",
+    "error": "missing binary operator before token \"23\"",
+    "run_ids": [
+      "6b026ed0539d6349958873d8",
+      "6b0270c9539d63499588f470"
+    ],
+    "action": "No repeat queued; separate NAME=VALUE lines before any future retry."
+  }
+}

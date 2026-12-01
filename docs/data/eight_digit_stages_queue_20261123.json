@@ -1,0 +1,13 @@
+{
+  "label": "bench-eight-stages",
+  "commit": "4ef4d66b4982abb44923a0a4f0d25f846bbe6cd9",
+  "seeds": 3,
+  "queued_at": "2026-11-23T20:27:45+09:00",
+  "mine_remote_verified": true,
+  "status": "finished",
+  "registered_on_leaderboard": false,
+  "job_id": "6b042340539d634995c435ee",
+  "run_id": "6b04282f539d634995c548a3",
+  "finished_at": "2026-11-23T11:53:12.303Z",
+  "result_path": "docs/data/eight_digit_stages_result_20261123.json"
+}

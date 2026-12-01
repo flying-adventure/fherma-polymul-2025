@@ -1,0 +1,14 @@
+{
+  "prepared_at": "2026-11-23 21:43 KST",
+  "candidate_branch": "eight-quartic-stash",
+  "candidate_commit": "631c6a1252ae5741d5f527ce2234cae987ae7afd",
+  "remote": "mine",
+  "remote_commit_verified": "631c6a1252ae5741d5f527ce2234cae987ae7afd",
+  "source_sha256": "a5c5c75b5d0ba7442abb4575db3ef95c339362bfa931f256d710064028659788",
+  "independent_review": "docs/data/eight_digit_quartic_stash_review_20261123.json",
+  "GPU_submitted": false,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "adopted": false,
+  "next_gate": "Use M/F/FM measurements and full resource cost before deciding a Q experiment."
+}

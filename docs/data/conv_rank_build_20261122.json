@@ -1,0 +1,526 @@
+{
+  "source_commit": "4d5ff96",
+  "edge_commit": "2001c6cc38e271f22487f3d484afbf3b29bff507",
+  "burst_commit": "50acbdb4c3babba8aca51463037f1dd06f55c6f6",
+  "operational": {
+    "baseline": "dec99526c10fa2d1d3d37480d68f3da74663dbdd",
+    "baseline_kernels": {
+      "k_crt8": {
+        "instructions": 3568,
+        "sha256": "a3c29e6133d0c060e5109897b2285ab043a312b77ae8951860a21404ba235066"
+      },
+      "k_crt": {
+        "instructions": 5640,
+        "sha256": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+      },
+      "k_i1": {
+        "instructions": 384,
+        "sha256": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+      },
+      "k_f2": {
+        "instructions": 3696,
+        "sha256": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+      },
+      "k_conv": {
+        "instructions": 1536,
+        "sha256": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    },
+    "variants": {
+      "final-prmt8": {
+        "defines": "",
+        "registers": [
+          126,
+          96,
+          122,
+          80,
+          123,
+          96
+        ],
+        "zero_stack_spills": true,
+        "kernels": {
+          "k_crt8": {
+            "instructions": 3568,
+            "sha256": "a3c29e6133d0c060e5109897b2285ab043a312b77ae8951860a21404ba235066"
+          },
+          "k_conv_ranked": {
+            "instructions": 1248,
+            "sha256": "a66cc5181a0bca25e3e6828b8f3cb9e5960b8ede374261095acaa784ed696829"
+          },
+          "k_crt": {
+            "instructions": 5640,
+            "sha256": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+          },
+          "k_i1": {
+            "instructions": 384,
+            "sha256": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+          },
+          "k_f2": {
+            "instructions": 3696,
+            "sha256": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+          },
+          "k_conv": {
+            "instructions": 1536,
+            "sha256": "e2d675a3c88e0b3d9143e8f895208738532a028d73c45603a95cc05c1e0860a5"
+          }
+        },
+        "baseline_encoding_equal": {
+          "k_crt8": true,
+          "k_crt": true,
+          "k_i1": true,
+          "k_f2": true,
+          "k_conv": false
+        }
+      },
+      "final-shf8": {
+        "defines": "-DCV_RANK_ADDR=2",
+        "registers": [
+          126,
+          96,
+          122,
+          80,
+          123,
+          96
+        ],
+        "zero_stack_spills": true,
+        "kernels": {
+          "k_crt8": {
+            "instructions": 3568,
+            "sha256": "a3c29e6133d0c060e5109897b2285ab043a312b77ae8951860a21404ba235066"
+          },
+          "k_conv_ranked": {
+            "instructions": 1248,
+            "sha256": "82b6c533bcd11f87fde6a8a55451b0e9cd5996a61aecbd77f426ca8ca480bc72"
+          },
+          "k_crt": {
+            "instructions": 5640,
+            "sha256": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+          },
+          "k_i1": {
+            "instructions": 384,
+            "sha256": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+          },
+          "k_f2": {
+            "instructions": 3696,
+            "sha256": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+          },
+          "k_conv": {
+            "instructions": 1536,
+            "sha256": "e2d675a3c88e0b3d9143e8f895208738532a028d73c45603a95cc05c1e0860a5"
+          }
+        },
+        "baseline_encoding_equal": {
+          "k_crt8": true,
+          "k_crt": true,
+          "k_i1": true,
+          "k_f2": true,
+          "k_conv": false
+        }
+      },
+      "final-prmt0": {
+        "defines": "-DCV_RANK_A=0",
+        "registers": [
+          126,
+          96,
+          122,
+          80,
+          123,
+          96
+        ],
+        "zero_stack_spills": true,
+        "kernels": {
+          "k_crt8": {
+            "instructions": 3568,
+            "sha256": "a3c29e6133d0c060e5109897b2285ab043a312b77ae8951860a21404ba235066"
+          },
+          "k_conv_ranked": {
+            "instructions": 1240,
+            "sha256": "67902ea85f3622942ae087e1721505e7478d265fecea536a1d096fb7f0768053"
+          },
+          "k_crt": {
+            "instructions": 5640,
+            "sha256": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+          },
+          "k_i1": {
+            "instructions": 384,
+            "sha256": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+          },
+          "k_f2": {
+            "instructions": 3696,
+            "sha256": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+          },
+          "k_conv": {
+            "instructions": 1536,
+            "sha256": "e2d675a3c88e0b3d9143e8f895208738532a028d73c45603a95cc05c1e0860a5"
+          }
+        },
+        "baseline_encoding_equal": {
+          "k_crt8": true,
+          "k_crt": true,
+          "k_i1": true,
+          "k_f2": true,
+          "k_conv": false
+        }
+      },
+      "final-prmt16": {
+        "defines": "-DCV_RANK_A=16",
+        "registers": [
+          126,
+          96,
+          122,
+          80,
+          123,
+          96
+        ],
+        "zero_stack_spills": true,
+        "kernels": {
+          "k_crt8": {
+            "instructions": 3568,
+            "sha256": "a3c29e6133d0c060e5109897b2285ab043a312b77ae8951860a21404ba235066"
+          },
+          "k_conv_ranked": {
+            "instructions": 1248,
+            "sha256": "1e54381d0cc7c69250e45b8c1ca781f65a463354a3b09c1e7f7cf19764f393d1"
+          },
+          "k_crt": {
+            "instructions": 5640,
+            "sha256": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+          },
+          "k_i1": {
+            "instructions": 384,
+            "sha256": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+          },
+          "k_f2": {
+            "instructions": 3696,
+            "sha256": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+          },
+          "k_conv": {
+            "instructions": 1536,
+            "sha256": "e2d675a3c88e0b3d9143e8f895208738532a028d73c45603a95cc05c1e0860a5"
+          }
+        },
+        "baseline_encoding_equal": {
+          "k_crt8": true,
+          "k_crt": true,
+          "k_i1": true,
+          "k_f2": true,
+          "k_conv": false
+        }
+      },
+      "final-off": {
+        "defines": "-DCV_RANK=0",
+        "registers": [
+          126,
+          122,
+          80,
+          123,
+          96
+        ],
+        "zero_stack_spills": true,
+        "kernels": {
+          "k_crt8": {
+            "instructions": 3568,
+            "sha256": "a3c29e6133d0c060e5109897b2285ab043a312b77ae8951860a21404ba235066"
+          },
+          "k_crt": {
+            "instructions": 5640,
+            "sha256": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+          },
+          "k_i1": {
+            "instructions": 384,
+            "sha256": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+          },
+          "k_f2": {
+            "instructions": 3696,
+            "sha256": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+          },
+          "k_conv": {
+            "instructions": 1536,
+            "sha256": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+          }
+        },
+        "baseline_encoding_equal": {
+          "k_crt8": true,
+          "k_crt": true,
+          "k_i1": true,
+          "k_f2": true,
+          "k_conv": true
+        }
+      }
+    },
+    "correctness": "CPU mapping and address checks only; actual GPU output not yet tested",
+    "rejected_scratch": {
+      "addr-prmt": "wrong stride 1024; corrected to original 4096 before any server run",
+      "addr-shf": "same stride error"
+    }
+  },
+  "bench": {
+    "edge": {
+      "zero_stack_spills": true,
+      "registers": [
+        18,
+        24,
+        12,
+        126,
+        96,
+        122,
+        80,
+        123,
+        96,
+        126,
+        122,
+        80,
+        123,
+        96
+      ],
+      "comparison": [
+        {
+          "namespace": "v_conv_rank",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank",
+          "kernel": "k_conv_ranked",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        }
+      ]
+    },
+    "burst": {
+      "zero_stack_spills": true,
+      "registers": [
+        18,
+        12,
+        126,
+        122,
+        80,
+        123,
+        96,
+        126,
+        96,
+        122,
+        80,
+        123,
+        96,
+        126,
+        96,
+        122,
+        80,
+        123,
+        96,
+        126,
+        96,
+        122,
+        80,
+        123,
+        96,
+        126,
+        96,
+        122,
+        80,
+        123,
+        96
+      ],
+      "comparison": [
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a0",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a0",
+          "kernel": "k_conv_ranked",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a0",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a0",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a0",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a0",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a8",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a8",
+          "kernel": "k_conv_ranked",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a8",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a8",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a8",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a8",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a16",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a16",
+          "kernel": "k_conv_ranked",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a16",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a16",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a16",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_a16",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_s8",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_s8",
+          "kernel": "k_conv_ranked",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_s8",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_s8",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_s8",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_conv_rank_s8",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        }
+      ]
+    }
+  },
+  "gpu_validation": "pending; no performance or correctness claim yet",
+  "queue_order": [
+    "bench-edge-zd1a",
+    "bench-d1a",
+    "bench-edge-convrank",
+    "bench-convrank",
+    "bench-lto"
+  ]
+}

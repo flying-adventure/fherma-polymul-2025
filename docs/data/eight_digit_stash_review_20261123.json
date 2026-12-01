@@ -1,0 +1,72 @@
+{
+  "source_sha256": "1d7e6e951abf42b66e511dae68ff9958da78ceab8309df788852fe1440b708a7",
+  "shared_2048_words_bijective_L1_L2_L3": true,
+  "shared_normal": {
+    "unordered_conflicting_event_pairs": 0,
+    "first": null
+  },
+  "shared_barrier_removed_mutants": {
+    "A0_forward_exchange": {
+      "unordered_conflicting_event_pairs": 168,
+      "first": [
+        "A0_forward_L1_store:warp0",
+        "A0_forward_L2_read:warp1",
+        "256"
+      ]
+    },
+    "A0_forward_reuse": {
+      "unordered_conflicting_event_pairs": 168,
+      "first": [
+        "A0_forward_L2_read:warp0",
+        "A1_forward_L1_store:warp1",
+        "4"
+      ]
+    },
+    "B0_forward_reuse": {
+      "unordered_conflicting_event_pairs": 168,
+      "first": [
+        "B0_forward_L2_read:warp0",
+        "B1_forward_L1_store:warp1",
+        "4"
+      ]
+    },
+    "I0_inverse_exchange": {
+      "unordered_conflicting_event_pairs": 112,
+      "first": [
+        "I0_inverse_L3_store:warp0",
+        "I0_inverse_L1_read:warp1",
+        "4"
+      ]
+    },
+    "I0_inverse_reuse": {
+      "unordered_conflicting_event_pairs": 112,
+      "first": [
+        "I0_inverse_L1_read:warp0",
+        "I1_inverse_L3_store:warp1",
+        "256"
+      ]
+    }
+  },
+  "graph_128_products_three_replays": {
+    "unordered_conflicting_event_pairs": 0,
+    "first": null
+  },
+  "graph_early_trigger_mutant": {
+    "unordered_conflicting_event_pairs": 28,
+    "first": [
+      "run0/j0/A_reread",
+      "run0/j1/conv_done",
+      "A"
+    ]
+  },
+  "native_before_trigger_A_stores": 64,
+  "native_after_trigger_B_stores": 64,
+  "native_after_trigger_global_loads": 0,
+  "native_u32_spill_store_load_pairs": 1,
+  "resource_two_f2_blocks": {
+    "registers": 65536,
+    "shared_bytes_including_driver": 100480
+  },
+  "scope": "source-bound symbolic shared-memory and graph audit plus native instruction-order inspection; not GPU execution or race sanitizer",
+  "GPU_correctness_verified": false
+}

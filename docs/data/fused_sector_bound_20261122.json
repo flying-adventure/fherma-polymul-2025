@@ -1,0 +1,95 @@
+{
+  "scope": "One full intermediate plane, fixed current warp instruction ownership; counts requested 32-byte sectors, not physical DRAM/L2 bytes or runtime. Changing warp work, vector width, extra data movement or redundant loads invalidates this fixed-layout bound.",
+  "producer_plane_words": 65536,
+  "parent_colmajor_commit": "130e89586f96bf31370b39f764cee639dc914269",
+  "single_candidate_commit": "5196e8ac51bac3540572c0ff28b8531ebf5e29e7",
+  "groups": {
+    "1": {
+      "max_words_per_producer_consumer_intersection": 1,
+      "sector_words": 8,
+      "minimum_sector_incidence_sum": 6,
+      "minimum_ratio_for_partially_filled_sector": {
+        "1": 16.0,
+        "2": 12.0,
+        "3": 10.666666666666666,
+        "4": 8.0,
+        "5": 8.0,
+        "6": 6.666666666666667,
+        "7": 6.857142857142857,
+        "8": 6.0
+      },
+      "minimizing_integer_pairs": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "layouts": {
+        "column_major": {
+          "producer_request_ratio": 2.0,
+          "consumer_request_ratio": 4.0,
+          "sum": 6.0,
+          "sector_incidence_histogram": {
+            "2,4": 8192
+          }
+        },
+        "previous_physical": {
+          "producer_request_ratio": 1.0,
+          "consumer_request_ratio": 8.0,
+          "sum": 9.0,
+          "sector_incidence_histogram": {
+            "1,8": 8192
+          }
+        }
+      }
+    },
+    "2": {
+      "max_words_per_producer_consumer_intersection": 2,
+      "sector_words": 8,
+      "minimum_sector_incidence_sum": 4,
+      "minimum_ratio_for_partially_filled_sector": {
+        "1": 16.0,
+        "2": 8.0,
+        "3": 8.0,
+        "4": 6.0,
+        "5": 6.4,
+        "6": 5.333333333333333,
+        "7": 4.571428571428571,
+        "8": 4.0
+      },
+      "minimizing_integer_pairs": [
+        [
+          2,
+          2
+        ]
+      ],
+      "layouts": {
+        "column_major": {
+          "producer_request_ratio": 2.0,
+          "consumer_request_ratio": 2.0,
+          "sum": 4.0,
+          "sector_incidence_histogram": {
+            "2,2": 8192
+          }
+        },
+        "previous_physical": {
+          "producer_request_ratio": 1.0,
+          "consumer_request_ratio": 4.0,
+          "sum": 5.0,
+          "sector_incidence_histogram": {
+            "1,4": 8192
+          }
+        }
+      }
+    }
+  },
+  "gpu_measurement": false
+}

@@ -1,0 +1,150 @@
+{
+  "candidate": "796ddcdf5022dda6fae4430873baf1bb25b66827",
+  "bench_commit": "f9638a2d963f0e7fa3f5ec5d06e1ab61edc79280",
+  "run": {
+    "id": "6b02da49539d63499596cae2",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011392395,
+          "median": 0.011395387,
+          "mean": 0.011395387,
+          "max": 0.011398379
+        },
+        "memory_mb": {
+          "min": 19649,
+          "median": 19649,
+          "max": 19649
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 11345,
+            "max": 11345
+          },
+          "gpu_power_w": {
+            "min": 611,
+            "max": 611
+          },
+          "gpu_util_pct": {
+            "min": 99,
+            "max": 99
+          },
+          "gpu_mem_util_pct": {
+            "min": 39,
+            "max": 39
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 58,
+            "max": 58
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08167466000000001,
+            "total": 0.16334932000000002
+          },
+          "d2h_s": {
+            "median": 0.0698837895,
+            "total": 0.139767579
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19649,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: E p0=0/0/0 p1=0/0/0 p2=0/0/0 p3=0/0/0 p4=0 p5=0 T r=59/41/16/31 h=60/45/18/29",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011398379,
+            "memory_mb": 19649,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082788103,
+              "d2h_s": 0.069727049
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011392395,
+            "memory_mb": 19649,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080561217,
+              "d2h_s": 0.07004053
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T12:04:28.254Z",
+    "finished_at": "2026-11-22T12:08:11.611Z"
+  },
+  "all_extreme_patterns_match": true,
+  "normal_case_SHA_matches_GPU_reference": true,
+  "standalone_stage_us": {
+    "reference": [
+      59,
+      41,
+      16,
+      31
+    ],
+    "candidate": [
+      60,
+      45,
+      18,
+      29
+    ]
+  },
+  "timing_scope": "5 warmup,31 sample medians,cache-hot fake single product,no prefetch; not 128-product PDL decomposition",
+  "decision": "reject48-register warp4 follow-up burst/scored6;32-register resource-threshold variant remains independent and unverified",
+  "adopted": false
+}

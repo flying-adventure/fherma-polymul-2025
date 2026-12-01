@@ -1,0 +1,153 @@
+{
+  "run": {
+    "id": "6b030ccc539d6349959d6224",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.01171304,
+          "median": 0.0117195975,
+          "mean": 0.0117195975,
+          "max": 0.011726155
+        },
+        "memory_mb": {
+          "min": 19649.2,
+          "median": 19649.2,
+          "max": 19649.2
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 11345,
+            "max": 11345
+          },
+          "gpu_power_w": {
+            "min": 601.1,
+            "max": 601.1
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 36,
+            "max": 36
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 58,
+            "max": 58
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.081047552,
+            "total": 0.162095104
+          },
+          "d2h_s": {
+            "median": 0.06947534250000001,
+            "total": 0.13895068500000002
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19649.2,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: E p0=0/0/0 p1=0/0/0 p2=0/0/0 p3=0/0/0 p4=0 p5=0 T r=58/41/16/31 h=59/43/18/29",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011726155,
+            "memory_mb": 19649.2,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081105793,
+              "d2h_s": 0.069526533
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.01171304,
+            "memory_mb": 19649.2,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080989311,
+              "d2h_s": 0.069424152
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T15:39:58.868Z",
+    "finished_at": "2026-11-22T15:43:29.273Z"
+  },
+  "job": "6b030a44539d6349959d274c",
+  "candidate_commit": "d3d6147f21a6191ec468acdcdc1815daa504dc42",
+  "benchmark_commit": "bd56946552600b847dc10cb3febb96f29e26438a",
+  "label": "bench-edge-i1-dense",
+  "all_six_extreme_patterns_pass": true,
+  "normal_case_SHA_matches_GPU_reference": true,
+  "standalone_stage_us": {
+    "reference": [
+      58,
+      41,
+      16,
+      31
+    ],
+    "dense": [
+      59,
+      43,
+      18,
+      29
+    ]
+  },
+  "diagnostic_scope": "cache-hot fake single product;5 warmup,31 samples,no prefetch;not128-product PDL decomposition or co-residency evidence",
+  "decision": "reject tested dense eight-column32-register inverse;no extra column sweep,burst,scored6 or hybrid of this implementation",
+  "family_scope": "not proof against all inverse mappings or later combinations with new evidence",
+  "adopted": false
+}

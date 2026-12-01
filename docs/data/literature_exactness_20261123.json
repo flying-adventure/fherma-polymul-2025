@@ -1,0 +1,129 @@
+{
+  "scope": "CPU exact-integer identities and conservative bounds only; no GPU implementation, FP16 hardware validation or performance claim.",
+  "seed": 20261123,
+  "balanced_fp16_local_dot": {
+    "k": 16,
+    "radix": 1024,
+    "limbs": 3,
+    "limb_abs_max": 512,
+    "max_group_abs_sum": 12582912,
+    "fp32_exact_integer_limit": 16777216,
+    "horner_abs_bound": 4620706420415791104,
+    "cases": 4096,
+    "k32_same_proof_fails": true,
+    "mma_issue_count_models_for_m16n8_k16": {
+      "fp16_three_limbs_k16": 9,
+      "u8_four_limbs_unpacked_k32": 16,
+      "u8_equal_weight_pairs_packed_k32": 10,
+      "u8_one_static_operand_folded_k64_four_planes": 8,
+      "scope": "Logical native instruction counts with feasible packing assumed; no claim of measured issue cost, layout cost or speed."
+    },
+    "static_folded_u8_identity_cases": 4096,
+    "comparison_gate": "Nine versus sixteen is not the best static-operand comparator: K32 grouping permits10, static byte-weight folding8. Compare complete current Shoup codelet and actual emitted instructions."
+  },
+  "auxiliary_rns_local_dot": {
+    "k": 16,
+    "moduli": [
+      256,
+      255,
+      253,
+      251,
+      247,
+      239,
+      233,
+      229
+    ],
+    "product": 13057518384392951040,
+    "product_bits": 63.50151453782059,
+    "max_abs_dot": 4611686018427387904,
+    "rank_fraction_bits": 16,
+    "rank_margin_numerator": 61295335629421768747,
+    "rank_margin_denominator": 417840588300574433280,
+    "rank_margin_approx": 0.1466955038492547,
+    "cases": 8199,
+    "outer_mod_checks": 24597,
+    "comparison_gate": "Charge all eight encodings and reductions, reconstruction and true-prime correction. No extra global plane."
+  },
+  "asymmetric_reconstruction": {
+    "scope": "New bit-exact extraction hypothesis, not valid for unchanged byte-window conversion. GPU implementation and physical work savings unverified.",
+    "coefficient_bits": [
+      437,
+      437,
+      437,
+      436
+    ],
+    "gamma": 19398654,
+    "prime_selection": "Largest31 primes p<2^30, p=1 mod131072, matching production selection rule.",
+    "primes": [
+      1073479681,
+      1071513601,
+      1070727169,
+      1068236801,
+      1065484289,
+      1064697857,
+      1062862849,
+      1062469633,
+      1060765697,
+      1056440321,
+      1056178177,
+      1055260673,
+      1054212097,
+      1053818881,
+      1052508161,
+      1051721729,
+      1049100289,
+      1048707073,
+      1045430273,
+      1043464193,
+      1042415617,
+      1040842753,
+      1040056321,
+      1038745601,
+      1037303809,
+      1036779521,
+      1034813441,
+      1032192001,
+      1031667713,
+      1030619137,
+      1029308417
+    ],
+    "prime_product30_bits": 899.0737784038594,
+    "prime_product31_bits": 929.0128065870242,
+    "old_required_bits_with_same_guard": [
+      925.2969161281336,
+      920.2094912942772,
+      917.2106807065778,
+      903.0443941193585
+    ],
+    "new_required_bits_with_same_guard": [
+      920.2094532540726,
+      919.209453365629,
+      917.2094541093376,
+      896.5849625007212
+    ],
+    "old_min_prime_counts": [
+      31,
+      31,
+      31,
+      31
+    ],
+    "new_min_prime_counts": [
+      31,
+      31,
+      31,
+      30
+    ],
+    "correct_fourth_bound": "N*(2*d*d+2*d*e), d=2^437-1,e=2^436-1; not N*4*d*e.",
+    "small_negacyclic_output_cases": 512,
+    "max_inverse_residue_work_fraction_saved": 0.008064516129032258,
+    "physical_mma_saving_established": false,
+    "forward_prime_count_stays": 31,
+    "new_required_costs": [
+      "Three split-byte boundaries",
+      "Digit-specific CRT basis and rounding constants",
+      "Proof of actual MMA/warp work removal",
+      "Extra masking and layout overhead"
+    ]
+  },
+  "script_sha256": "427de45a54bf294d7e46c13e3fc60b272a7e2df60f6b9c6358af2a469fab7d5a"
+}

@@ -1,0 +1,14 @@
+{
+  "source_sha256": "b22326458a1cd812a0bedb1f7a0c1a7b310177d7e42ee8912bd7d96e3a9c5bc0",
+  "extracted_cpp_sha256": "d3bef7ed4c6218ea08fc1582e8d54774ac4fb482c66eef080d2b8fae84054409",
+  "scope": "actual fragment generator, cv_mod and sum/difference expressions; not GPU MMA lane execution or whole pipeline",
+  "checked_outputs": 66960,
+  "range_boundary_pairs": 2232,
+  "ASan_UBSan": "pass",
+  "wrong_sign_mutant_detected": true,
+  "max_observed_output_over_p": 1.999995339670741,
+  "single_positive_accumulator_bound": 1069531200,
+  "combine_exclusive_bound": "4p < 2^32",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

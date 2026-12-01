@@ -1,0 +1,165 @@
+{
+  "id": "6b028420539d6349958c05e8",
+  "status": "finished",
+  "started_at": "2026-11-22T05:56:49.470Z",
+  "finished_at": "2026-11-22T06:01:58.045Z",
+  "points": [
+    {
+      "point": "B128-N65536-W1747",
+      "seeds": 3,
+      "passed": 2,
+      "unjudged": 0,
+      "lost": 1,
+      "seconds": {
+        "min": 0.011206788,
+        "median": 0.011207126500000001,
+        "mean": 0.011207126500000001,
+        "max": 0.011207465
+      },
+      "memory_mb": {
+        "min": 19674.4,
+        "median": 19674.4,
+        "max": 19674.4
+      },
+      "metrics": {
+        "gpu_mem_mb": {
+          "min": 49337,
+          "max": 49337
+        },
+        "gpu_power_w": {
+          "min": 482.2,
+          "max": 482.2
+        },
+        "gpu_util_pct": {
+          "min": 100,
+          "max": 100
+        },
+        "gpu_mem_util_pct": {
+          "min": 53,
+          "max": 53
+        },
+        "gpu_sm_clock_mhz": {
+          "min": 2430,
+          "max": 2430
+        },
+        "gpu_mem_clock_mhz": {
+          "min": 12481,
+          "max": 12481
+        },
+        "gpu_temp_c": {
+          "min": 66,
+          "max": 66
+        }
+      },
+      "stages": {
+        "h2d_s": {
+          "median": 0.0819924515,
+          "total": 0.163984903
+        },
+        "d2h_s": {
+          "median": 0.0711762155,
+          "total": 0.142352431
+        }
+      },
+      "cases": [
+        {
+          "seed": 0,
+          "status": "crashed",
+          "seconds": null,
+          "memory_mb": 19674.4,
+          "passed": false,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": null,
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": "fherma_d2h: U r=11276 a=11194 z=11234 a272=11171 a280=11187 a292=11172 a296=11170 z2=11234 r2=11313 n=48",
+          "output_sha": null
+        },
+        {
+          "seed": 1,
+          "status": "ok",
+          "seconds": 0.011207465,
+          "memory_mb": 19674.4,
+          "passed": true,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": {
+            "h2d_s": 0.081102632,
+            "d2h_s": 0.07216355
+          },
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": null,
+          "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+        },
+        {
+          "seed": 2,
+          "status": "ok",
+          "seconds": 0.011206788,
+          "memory_mb": 19674.4,
+          "passed": true,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": {
+            "h2d_s": 0.082882271,
+            "d2h_s": 0.070188881
+          },
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": null,
+          "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+        }
+      ]
+    }
+  ],
+  "analysis": {
+    "burst_us": {
+      "r": 11276,
+      "a": 11194,
+      "z": 11234,
+      "a272": 11171,
+      "a280": 11187,
+      "a292": 11172,
+      "a296": 11170,
+      "z2": 11234,
+      "r2": 11313,
+      "n": 48
+    },
+    "noise_us": 37,
+    "combo_comparison": {
+      "a272": {
+        "gain_over_z_us": 63,
+        "gain_over_z2_us": 63,
+        "passes_gate": true
+      },
+      "a280": {
+        "gain_over_z_us": 47,
+        "gain_over_z2_us": 47,
+        "passes_gate": true
+      },
+      "a292": {
+        "gain_over_z_us": 62,
+        "gain_over_z2_us": 62,
+        "passes_gate": true
+      },
+      "a296": {
+        "gain_over_z_us": 64,
+        "gain_over_z2_us": 64,
+        "passes_gate": true
+      }
+    },
+    "selected_grid": 272,
+    "grid_spread_272_292_296_us": 2,
+    "decision": "6-seed operational check of 0dbd989; narrow-v edge and burst now evidence-justified; no adopt"
+  }
+}

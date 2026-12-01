@@ -1,0 +1,610 @@
+{
+  "date": "2026-11-23",
+  "status": "LOCAL_CRT_INTEGRATION_REVIEW_PASS_FULL_D3_PENDING",
+  "conclusion_ko": "고정 D3 명세와 Q48 CRT 통합 프로브의 산술·host 표·저장/동기화 연결에서 차단 반례를 찾지 못했다. 전체 D3 후보와 GPU 정답·속도는 아직 미검증이다.",
+  "base_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "baseline_source_sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+  "files": [
+    {
+      "path": "docs/asymmetric_digit_contract_20261123.md",
+      "sha256": "9e67ee6eb20de684faf15b252f370cd6b4933ce283521087b26f70be581fcc1b"
+    },
+    {
+      "path": "docs/data/asymmetric_digit_contract_20261123.json",
+      "sha256": "a553c92cdf4611e74df8fd193f8c466ebef37eb45eecb0a331f44c55f9e265b8"
+    },
+    {
+      "path": "work/asymmetric_digit/contract.py",
+      "sha256": "a2d78406bd764eec4241d869623192282e5f74cccdd0d4b5c938f739cc425de4"
+    },
+    {
+      "path": "work/asymmetric_digit/q48_probe.cu",
+      "sha256": "480fa9934705722bd99d757ccd790e48ba1517da206eb133c332e38e6076c3e6"
+    },
+    {
+      "path": "work/asymmetric_digit/q48_probe.py",
+      "sha256": "7db41e2a4af97d95c92abbf02def4eb47d6b8b9c709529965b10a2deda791342"
+    },
+    {
+      "path": "work/asymmetric_digit/review_contract.py",
+      "sha256": "33c6a9154c70afccf40c75934b54b9c562dc81a10b89961d6b72abb08de2c03f"
+    },
+    {
+      "path": "docs/asymmetric_digit_q48_integration_20261123.md",
+      "sha256": "16259545f6a75a2a42cc9149f457b96eab90535d5edf4e410591305ed6f4f71c"
+    },
+    {
+      "path": "docs/data/asymmetric_digit_q48_integration_20261123.json",
+      "sha256": "2f22e953dc595c953a77774bce0ff18c848d570b703c14e114cc256d68fca6e6"
+    },
+    {
+      "path": "work/asymmetric_digit/integrate_q48.py",
+      "sha256": "f78e1379eb6f5c57e5f5fc6f92540e82da689ddd3f18376975421b478805033b"
+    },
+    {
+      "path": "work/asymmetric_digit/integrate_q48_verify.py",
+      "sha256": "797cec3467a1bfd9890a022286ed1d49a7be0f961a2c788215755fa9d7c87d85"
+    },
+    {
+      "path": "work/asymmetric_digit/integrate_q48_analyze.py",
+      "sha256": "7f912675aacf68e9ff078c9b622569c39b278c999919772db808f78f7b00d254"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/tmp/fherma-asymmetric-digit-20261123/baseline.cu",
+      "sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10"
+    },
+    {
+      "path": "/tmp/fherma-asymmetric-digit-20261123/baseline.bin",
+      "sha256": "6e5f10324269455ded6158c5fd91883c3263f554e068b42361a8b3f35ab64618"
+    },
+    {
+      "path": "/tmp/fherma-asymmetric-digit-20261123/wide_rank.bcrt.bin",
+      "sha256": "bb5f2e44c9e87c342e6e58d52fded76c072a9a703dd7c6be9b1f6fc5674f37fe"
+    },
+    {
+      "path": "/tmp/fherma-asymmetric-digit-20261123/q48_probe.cubin",
+      "sha256": "46277cdf7bd2ea84b395a55c64f63961ee8228b6e46e323d7d753ec906d92668"
+    },
+    {
+      "path": "/tmp/fherma-asymmetric-digit-20261123/q48_probe.ptx",
+      "sha256": "5ac56e33b1fff096b13364769fb30206c88235b14dc49a25f250d1612d4248ab"
+    },
+    {
+      "path": "/tmp/fherma-asymmetric-digit-20261123/q48_probe.sass",
+      "sha256": "edf98dfc677598edf32e735d75a8e3cdd6036948a6462393747410abfe329c70"
+    },
+    {
+      "path": "/tmp/fherma-asymmetric-digit-20261123/q48_probe.resources",
+      "sha256": "3dc77027f9ebc8510f73b9f725ad1096ce5ae19f2f55bfe717c0f7f353d075c6"
+    }
+  ],
+  "independent_checks": {
+    "source_sha256": "33c6a9154c70afccf40c75934b54b9c562dc81a10b89961d6b72abb08de2c03f",
+    "frozen_contract_sha256": "a553c92cdf4611e74df8fd193f8c466ebef37eb45eecb0a331f44c55f9e265b8",
+    "scope": "독립 고정 명세·실제 PTX 문자열·packed 표 검사; CUDA 또는 GPU 산술 실행 아님",
+    "H_over_basis": [
+      6.994821013143405e-05,
+      3.497410777008797e-05,
+      8.7435314498069e-06,
+      0.00556726355240538
+    ],
+    "Q48_generic_error_bound": 0.00022405199722541624,
+    "Q48_actual_constants_bound": 0.00011344927426796503,
+    "Q48_margin": 0.4942086844503692,
+    "Q48_max_accumulator_including_rounding_bits": 85,
+    "quotient_upper_exclusive": 123517010040,
+    "complement_bits": 37,
+    "actual_PTX_source_arithmetic": [
+      "mad.lo.cc.u32",
+      "madc.hi.cc.u32",
+      "addc.u32",
+      "mad.lo.cc.u32",
+      "madc.hi.u32"
+    ],
+    "PTX_step_vectors": 4156,
+    "dropped_carry_mutants": [
+      2079,
+      1035,
+      2062
+    ],
+    "valid_Q48_rank_cases": 256,
+    "actual_packed_matrix_q_outputs": 256,
+    "scalar_byte_weight_rows": 512,
+    "wide_rank_bcrt_sha256": "bb5f2e44c9e87c342e6e58d52fded76c072a9a703dd7c6be9b1f6fc5674f37fe",
+    "matrix_MMA_tiles": 256,
+    "masks_identical_to_baseline": true,
+    "high5_missing_mutants_detected": 256,
+    "row94_missing_mutants_detected": 256,
+    "rank_store_unique_byte_owners_three_rings": 672,
+    "rank_store_conflicts": 0,
+    "conflicting_u32_store_pairs_three_rings": 96,
+    "naive_C3_equals1_mod_p0": 156084607,
+    "expected_C3_mod_p0": 1,
+    "integration_probe_reviewed": true,
+    "whole_D3_CUDA_implemented": false,
+    "GPU_verified": false,
+    "integration": {
+      "source_sha256": "9e3433fc1819ebb3cef83954ab17f8ecbab0528f70764bc0752419bbc3a083ba",
+      "scope": "통합 소스·실제 host 산출물의 독립 정수 oracle 및 raw 기계어 대조",
+      "actual_Q48_mad_identical_to_reviewed_standalone": true,
+      "original_control_tail_and_reduce_text_identical": true,
+      "tail_sha256": "494c04a84ed5416baf880ef44642388c9161a28983dad6553fe7fd142435a7d3",
+      "host_B_bytes_equal_reviewed_matrix": 114688,
+      "actual_host_Q48_constants": 30,
+      "rank_output_coefficients_independently_recovered": 512,
+      "actual_Q48_rank_outputs_rechecked": 512,
+      "actual_FP32_rank_outputs_rechecked": 1536,
+      "entire_shared_output_bytes_rechecked": 262144,
+      "cp_async_payload_bytes_per_tile": 7872,
+      "rank_unique_bytes_per_tile": 224,
+      "copy_rank_overlap": 0,
+      "nonzero_B_input_bytes_initialized": 8064,
+      "native_raw_identical_kernels": [
+        "k_conv",
+        "k_crt",
+        "k_f2",
+        "k_i1"
+      ],
+      "crt8_REG": 120,
+      "crt8_stack_local": [
+        0,
+        0
+      ],
+      "actual_S_upper_bound_bits": 1785,
+      "fold_k_delta_bound_bits": 62,
+      "universal_u64_word_sum_bound": 560750930035200,
+      "word_sum_plus_fold_limb_below_2pow50": true,
+      "reported_builder_host_checks_reexecuted": false,
+      "GPU_verified": false,
+      "whole_D3_CUDA_implemented": false,
+      "artifact_bindings": {
+        "src/solve.cu": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/src/solve.cu",
+          "sha256": "9e3433fc1819ebb3cef83954ab17f8ecbab0528f70764bc0752419bbc3a083ba"
+        },
+        "host/tables.bin": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/host/tables.bin",
+          "sha256": "51e8ec97edf2a986507c97218dca085f1e1a50bb705f958b82baeff8c5dceea9"
+        },
+        "host/rank.cpp": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/host/rank.cpp",
+          "sha256": "49206ac6db8971179e44819f27ac78823dd13bd0b779c70cbddaab810e72dfa8"
+        },
+        "host/rank-input.bin": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/host/rank-input.bin",
+          "sha256": "a8bfec10e9fcf8dc493ca6ea9b634737846ab4f91c7022400b8caf7ddae52c39"
+        },
+        "host/rank-output.bin": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/host/rank-output.bin",
+          "sha256": "cd4bc6772ff811153c9c69ae04e304e2197184825afa4a948a9bff290b918b56"
+        },
+        "build/solution": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/build/solution",
+          "sha256": "33eeb4e364a0fbdaba870e92863f2ee68adc4d121222e6d83c6652187bf83cc5"
+        },
+        "sass.txt": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/sass.txt",
+          "sha256": "e86a7f43c50dd0cda121ecaea6ed72d0bed28fe092402d2485cdf936402a7ed6"
+        },
+        "resources.txt": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/resources.txt",
+          "sha256": "8d56bb1978f32041af1cbcf4ad3be8058f51acdd5d4b2b5f9a3544dc64f6927b"
+        },
+        "ptx.txt": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/ptx.txt",
+          "sha256": "e97deb4151a27a9e6ebbb3a1e5e40c4443f759aa94b80ad716b39bc0176c3ced"
+        },
+        "line-sass.txt": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/line-sass.txt",
+          "sha256": "23bf633c99db8b8655be29beaf3d3c532936465d7da3054ba2b5aa245fbc3f74"
+        },
+        "verification.json": {
+          "path": "/tmp/fherma-asymmetric-q48-integration-20261123/verification.json",
+          "sha256": "549f81c5199b0d768f5edb1ecf585238bca7a6795df7f359e1e45cc4ef149871"
+        }
+      }
+    }
+  },
+  "builder_checks_read_not_counted_as_new_GPU_checks": {
+    "input_cases": 3799,
+    "f2_output_words": 65536,
+    "i1_output_words": 65536,
+    "FP32_pair_valid_cases": 256,
+    "FP64_and_pair_scope": "명세의 식과 순서를 검토했으나 독립 실행 검사는 Q48과 packed byte 표에 집중",
+    "carry": {
+      "source_sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+      "helper_sha256": "c035784002ec455f65cf747c08a197f47b1707d6987850db9397f5133a4be9cb",
+      "existing_exact_vectors": 4194,
+      "existing_tested_word_bits": 50,
+      "new_word_sum_plus_fold_below_2_pow50": true,
+      "proof_reference": "docs/data/crt_carry_source_20261123.json",
+      "existing_GPU_claim": false
+    },
+    "integration": {
+      "host_sanitizers": true,
+      "thread_orders": 4,
+      "Q48_updates": 15360,
+      "ring_lifetime_checks": 13296,
+      "barrier_removal_mutants": [
+        "missing_initial_rank_barrier",
+        "missing_loop_barrier"
+      ],
+      "halfwarp_native_nodes": {
+        "paths": [
+          {
+            "lane_condition_source_line": 2119,
+            "branch_address": "0x2a00",
+            "source_call_chain": [
+              2119,
+              2264,
+              1977,
+              2297
+            ],
+            "d3_lane16_31_Q48": {
+              "instructions": 210,
+              "opcode_counts": {
+                "BRA": 1,
+                "IADD3": 3,
+                "IADD3.X": 30,
+                "IMAD.HI.U32": 1,
+                "IMAD.WIDE.U32": 59,
+                "LDCU.128": 15,
+                "LDS": 30,
+                "LEA": 2,
+                "LOP3.LUT": 2,
+                "MOV": 58,
+                "S2UR": 1,
+                "SEL": 1,
+                "SHF.L.U32.HI": 1,
+                "SHF.R.U32.HI": 1,
+                "STS": 1,
+                "STS.U16": 1,
+                "STS.U8": 1,
+                "ULEA": 1,
+                "UMOV": 1
+              },
+              "address_start": "0x2a10",
+              "address_last": "0x3720"
+            },
+            "d1_lane0_15_FP32": {
+              "instructions": 182,
+              "opcode_counts": {
+                "CS2R": 1,
+                "F2I.U32.NTZ": 1,
+                "FADD.FTZ": 1,
+                "FFMA.FTZ": 32,
+                "I2FP.F32.U32": 32,
+                "IADD3": 2,
+                "ISETP.GE.AND": 32,
+                "ISETP.NE.AND": 1,
+                "LDC": 33,
+                "LDS": 32,
+                "LEA": 3,
+                "LOP3.LUT": 3,
+                "MOV": 1,
+                "PRMT": 1,
+                "S2UR": 1,
+                "SEL": 2,
+                "STS.U16": 1,
+                "STS.U8": 1,
+                "ULEA": 1,
+                "UMOV": 1
+              },
+              "address_start": "0x3730",
+              "address_last": "0x4280"
+            },
+            "both_halfwarps_execute_their_paths": true,
+            "common_branch_address_reconvergence_excluded": true
+          },
+          {
+            "lane_condition_source_line": 2119,
+            "branch_address": "0x4460",
+            "source_call_chain": [
+              2119,
+              2276,
+              1977,
+              2297
+            ],
+            "d3_lane16_31_Q48": {
+              "instructions": 201,
+              "opcode_counts": {
+                "BRA": 1,
+                "IADD3": 3,
+                "IADD3.X": 30,
+                "IMAD": 2,
+                "IMAD.HI.U32": 1,
+                "IMAD.WIDE.U32": 59,
+                "LDS": 30,
+                "LEA": 2,
+                "LOP3.LUT": 4,
+                "MOV": 59,
+                "S2UR": 1,
+                "SEL": 2,
+                "SHF.L.U32.HI": 1,
+                "SHF.R.U32.HI": 1,
+                "STS": 1,
+                "STS.U16": 1,
+                "STS.U8": 1,
+                "ULEA": 1,
+                "UMOV": 1
+              },
+              "address_start": "0x4470",
+              "address_last": "0x50f0"
+            },
+            "d1_lane0_15_FP32": {
+              "instructions": 188,
+              "opcode_counts": {
+                "CS2R": 1,
+                "F2I.U32.NTZ": 1,
+                "FADD.FTZ": 1,
+                "FFMA.FTZ": 32,
+                "I2FP.F32.U32": 32,
+                "IADD3": 2,
+                "IMAD": 3,
+                "ISETP.GE.AND": 32,
+                "ISETP.NE.AND": 1,
+                "LDC": 32,
+                "LDS": 32,
+                "LEA": 3,
+                "LOP3.LUT": 5,
+                "MOV": 2,
+                "PRMT": 1,
+                "S2UR": 1,
+                "SEL": 3,
+                "STS.U16": 1,
+                "STS.U8": 1,
+                "ULEA": 1,
+                "UMOV": 1
+              },
+              "address_start": "0x5100",
+              "address_last": "0x5cb0"
+            },
+            "both_halfwarps_execute_their_paths": true,
+            "common_branch_address_reconvergence_excluded": true
+          }
+        ],
+        "Q48_constant_loads_hoisted_before_steady_loop": [
+          {
+            "address": 17168,
+            "instruction": "LDCU.128 UR8, c[0x3][0x360]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17184,
+            "instruction": "LDCU.128 UR12, c[0x3][0x370]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17200,
+            "instruction": "LDCU.128 UR16, c[0x3][0x380]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17216,
+            "instruction": "LDCU.128 UR20, c[0x3][0x390]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17232,
+            "instruction": "LDCU.128 UR24, c[0x3][0x3a0]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17248,
+            "instruction": "LDCU.128 UR28, c[0x3][0x3b0]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17264,
+            "instruction": "LDCU.128 UR32, c[0x3][0x3c0]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17280,
+            "instruction": "LDCU.128 UR36, c[0x3][0x3d0]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17296,
+            "instruction": "LDCU.128 UR40, c[0x3][0x3e0]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17312,
+            "instruction": "LDCU.128 UR44, c[0x3][0x3f0]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17328,
+            "instruction": "LDCU.128 UR48, c[0x3][0x400]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17344,
+            "instruction": "LDCU.128 UR52, c[0x3][0x410]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17360,
+            "instruction": "LDCU.128 UR56, c[0x3][0x420]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17376,
+            "instruction": "LDCU.128 UR60, c[0x3][0x430]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          },
+          {
+            "address": 17392,
+            "instruction": "LDCU.128 UR64, c[0x3][0x440]",
+            "source_chain": [
+              1998,
+              2007,
+              2120,
+              2276,
+              1977,
+              2297
+            ]
+          }
+        ],
+        "steady_loop_constant_payload_bytes": 240,
+        "steady_loop_uniform_u32_constants": 60
+      },
+      "uniform_register_references": {
+        "baseline": {
+          "max_explicit_UR_index": 10,
+          "distinct_explicit_UR_indices": 6
+        },
+        "Q48": {
+          "max_explicit_UR_index": 67,
+          "distinct_explicit_UR_indices": 63
+        }
+      },
+      "static_non_NOP": [
+        3200,
+        3664
+      ]
+    }
+  },
+  "physical_work_model": {
+    "MMA": 256,
+    "LDS64": 160,
+    "max_B_u32": 64,
+    "source_table_counts_not_integrated_native_counts": false,
+    "inverse_GS_omitted_per_product": 524288,
+    "all_forward_digits_and31primes_retained": true,
+    "CTA_grid_not_reduced": true,
+    "input_extraction_not_yet_integrated": true,
+    "native_MMA_and_LDS_confirmed": true
+  },
+  "guardrails": [
+    "Q48 E remains M31/p; G3 becomes M30*Y^3",
+    "VC3=2^37-1 and corresponding negative Cfix",
+    "d1 FP32 remains while d3 Q48 adds a halfwarp branch",
+    "rank stores on row95/127 remain u16 and byte stores",
+    "cp.async completion then rank thenCTAbar thenGEMM before ringreuse",
+    "exclude d3/P30 prefetch anddiscard for physical payloadsaving",
+    "keep common f2CTAbar andi1PDLtrigger when omitting d3/P30 inverse"
+  ],
+  "integration_review": {
+    "status": "LOCAL_CRT_INTEGRATION_REVIEW_PASS_FULL_D3_PENDING",
+    "artifact": "/tmp/fherma-asymmetric-q48-integration-20261123",
+    "source_sha256": "9e3433fc1819ebb3cef83954ab17f8ecbab0528f70764bc0752419bbc3a083ba",
+    "whole_D3_CUDA_correctness_claim": false,
+    "GPU_correctness_verified": false,
+    "GPU_speed_verified": false,
+    "blocking_defects_found": [],
+    "open_gates": [
+      "exact digit loader andcoldfill plus hostweights",
+      "preserved commonbarriers while omitting d3/P30 inverse",
+      "fallback k_crt blocked orcorrectlyextended",
+      "fullGPU correctness andspeed"
+    ]
+  },
+  "no_server_submission": true,
+  "no_adopt": true,
+  "review_document": {
+    "path": "docs/asymmetric_digit_contract_review_20261123.md",
+    "sha256": "3df3a0f7e5c80f3ab1ba66b3c03c4db49b1b3505cc9a80c23eeba31195fa47ab"
+  }
+}

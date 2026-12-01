@@ -1,0 +1,69 @@
+{
+  "scope": "derived conditional arithmetic certificate for the specified12-transform full/half-length graphs; rational inequalities verified; not certification of current production code, cuFFT, GPU execution or speed",
+  "source_sha256": "56d9e10015206ba5374341af816e543d77be2e8788210e4dc016ac84143dde3d",
+  "algorithm": {
+    "forward_full_complex_N_transforms": 8,
+    "inverse_full_complex_N_transforms": 4,
+    "degree": 65536,
+    "radix": 2,
+    "input_rounding_grid": "2^-24",
+    "twiddle_complex_error_at_most": "u=2^-24",
+    "complex_multiply_layout": "4 separately rounded real products and2 separately rounded additions; conservative frozen real2x2 operator bound3u",
+    "butterfly": "one complex twiddle multiply followed by separately rounded complex add/subtract",
+    "spectral_fold": "four terms per output, gamma multiplying wrapped terms; at most4 scalar rounding factors per path",
+    "normalization": "explicit1/N and untwist",
+    "FTZ": false,
+    "reassociation_permitted": false
+  },
+  "relative_factor_K": 1.5199298918703771e-05,
+  "normalized_error_components": {
+    "transforms_and_products": 14492269.657193758,
+    "input_quantization": 113663.99362182588,
+    "spectral_fold_before_inverse": 227331.51699475475,
+    "underflow_reserve": 2.3283064365386963e-10
+  },
+  "normalized_total_error_upper_bound": 14833265.16781034,
+  "normalized_31_over_64_M_budget": 17105710.75063516,
+  "guide_error_over_M_upper_bound": 0.42002714300493765,
+  "guide_plus_reserved_rank_error_upper_bound": 0.43565214300493765,
+  "half_length_variant": {
+    "algebra": "R[X]/(X^N+1) maps to C[X]/(X^(N/2)-i) by a_j+i*a_(j+N/2); twist exp(pi*i*j/N)",
+    "complex_transform_length": 32768,
+    "forward_transforms": 8,
+    "inverse_transforms": 4,
+    "input_norm_and_quantization_budget_unchanged": true,
+    "relative_factor_K": 1.430521611614757e-05,
+    "normalized_total_error_upper_bound": 13980772.416067801,
+    "guide_error_over_M_upper_bound": 0.39588747511011135,
+    "guide_plus_reserved_rank_error_upper_bound": 0.41151247511011135,
+    "rational_budget_inequality_passes": true,
+    "GPU_speed_verified": false
+  },
+  "carry_free_packing_variant": {
+    "extra_digit_magnitude_at_most": "9699327/2^437",
+    "input_quantization_bound": "2^-25+9699327/2^437",
+    "normalized_total_error_upper_bound": 13980772.416067801,
+    "guide_error_over_M_upper_bound": 0.39588747511011135,
+    "strict_added_error_less_than": 1e-100,
+    "rational_budget_inequality_passes": true
+  },
+  "split_256_128_variant": {
+    "extra_cross_rotation_per_transform": 1,
+    "relative_factor_K": 1.5020482287847764e-05,
+    "normalized_total_error_upper_bound": 14662766.550389292,
+    "guide_error_over_M_upper_bound": 0.41519920752670836,
+    "guide_plus_reserved_rank_error_upper_bound": 0.43082420752670836,
+    "carry_free_input_error_included": true,
+    "rational_budget_inequality_passes": true
+  },
+  "primitive_operations_upper_bound_in_counted_graph": 77594624,
+  "underflow_primitive_operation_budget": 1073741824,
+  "underflow_gain_budget_exponent": 88,
+  "loose_intermediate_magnitude_exponent": 84,
+  "rational_budget_inequality_passes": true,
+  "derivation_document": "docs/hybrid_lift_20261123.md",
+  "actual_GPU_graph_verified": false,
+  "actual_GPU_twiddles_certified": false,
+  "actual_CRT_integration_verified": false,
+  "GPU_speed_verified": false
+}

@@ -1,0 +1,62 @@
+{
+  "scope": "independent integer algebra and boundary/random tests; no GPU runtime",
+  "primes": [
+    1073479681,
+    1071513601,
+    1070727169,
+    1068236801,
+    1065484289,
+    1064697857,
+    1056440321,
+    1056178177,
+    1053818881,
+    1052508161,
+    1051721729,
+    1049100289,
+    1048707073,
+    1045430273,
+    1042415617,
+    1040842753,
+    1040056321,
+    1031667713,
+    1023148033,
+    1015283713,
+    1012924417,
+    1010565121,
+    1007681537,
+    1006108673,
+    1005060097,
+    1004535809,
+    998244353,
+    989986817,
+    985661441,
+    975175681,
+    972029953
+  ],
+  "product_log2": 928.2042594535544,
+  "required_log2": 925.2969161281336,
+  "counts": {
+    "k2red": 312604,
+    "sparse_shoup_bit_exact": 312604
+  },
+  "input_range": "0 <= x < 4p, 0 <= w < p, p=k*2^17+1 < 2^30",
+  "sparse_shoup": "qhat*p mod 2^32 = qhat + (K(qhat & (2^15-1)) << 17) mod 2^32; K(z)=k*z by shifts/adds; exactly preserves original lazy Shoup result",
+  "k2red": "wstar=w*2^34 mod p; A=x*wstar; d=K(A mod 2^17)-((A>>17) mod 2^17); U=K(d mod 2^17)-(d>>17)+(A>>34); -p<U<2p",
+  "half_products": {
+    "Shoup": {
+      "high": 1,
+      "low": 2
+    },
+    "sparse_Shoup": {
+      "high": 1,
+      "low": 1,
+      "sparse_K_evaluations": 1
+    },
+    "K2RED": {
+      "high": 1,
+      "low": 1,
+      "sparse_K_evaluations": 2
+    }
+  },
+  "runtime_performance_verified": false
+}

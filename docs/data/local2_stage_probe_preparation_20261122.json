@@ -1,0 +1,41 @@
+{
+  "candidate": "3b1fee6d227b0eb01a50edc8ee706a437a54e9a4",
+  "all_11_compute_kernels_match_standalone": true,
+  "all_stack_local_zero": true,
+  "kernels": {
+    "3b1fee6d227b0eb01a50edc8ee706a437a54e9a4": {
+      "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+      "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "k_i1": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+      "k_f2": "4c8a5a39890f5e9802f5a47a1a47d04410a120b8d95decebebbb34c6fbf36dfe",
+      "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+      "k_icrt64": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137"
+    },
+    "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc": {
+      "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+      "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+      "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+      "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+    }
+  },
+  "resources": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _ZN5bench10k_edge_cmpEPKjS1_mPy:\n  REG:18 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:928 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN5bench11k_edge_fillEPjS0_miPKjj:\n  REG:24 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:16 CONSTANT[0]:940 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN9benchfill6k_fillEPjyj:\n  REG:12 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:916 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/solve.cu\nptxasOptions =  --generate-line-info \n\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae6k_crt8ILi0EEEvPKjPjPK5uint2iS3_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae5k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae4k_i1ILi0EEEvPjPK5uint2:\n  REG:72 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae4k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_:\n  REG:122 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae6k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a478_GLOBAL__N__eb196394_45_v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4_cu_245d0cae8k_icrt64EPKjPjPK5uint2S6_iS2_:\n  REG:120 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/v_3b1fee6d227b0eb01a50edc8ee706a437a54e9a4.cu\nptxasOptions =  --generate-line-info \n\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf6k_crt8ILi0EEEvPKjPjPK5uint2iS3_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf5k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf4k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf4k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf6k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc.cu\nptxasOptions =  --generate-line-info \n",
+  "gpu_validated": false,
+  "stage_probe": {
+    "samples_per_stage": 31,
+    "warm_products": 5,
+    "kind": "standalone sequential, cache-warmed one fake product, steady grids, no next-input prefetch, no cross-product PDL",
+    "order": [
+      "conv",
+      "f2",
+      "i1",
+      "crt or fused icrt"
+    ],
+    "unit": "rounded microseconds",
+    "fused_i1_zero": true
+  },
+  "calculation_kernels_preserved_with_probe": true,
+  "bench_commit": "8b42087c73769df31b23c0a2ec1a09860c5c17b4",
+  "replaced_unstarted_commit": "58bdce61864414dbb8e8ec20c865204499c51763",
+  "queue_backup": "queue.tsv.before-local2-stage-probe-20261122-181418"
+}

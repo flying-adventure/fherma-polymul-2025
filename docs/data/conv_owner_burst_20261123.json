@@ -1,0 +1,164 @@
+{
+  "label": "bench-conv-owner",
+  "commit": "31b5ea63114cadde6289f2c08dffcc80db76669b",
+  "job_id": "6b03e69f539d634995bb5b95",
+  "run": {
+    "id": "6b03e9f4539d634995bbc42c",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011791949,
+          "median": 0.011799206,
+          "mean": 0.011799206,
+          "max": 0.011806463
+        },
+        "memory_mb": {
+          "min": 19662.2,
+          "median": 19662.2,
+          "max": 19662.2
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 33165,
+            "max": 33165
+          },
+          "gpu_power_w": {
+            "min": 470.7,
+            "max": 470.7
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 80,
+            "max": 80
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 63,
+            "max": 63
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08336816450000001,
+            "total": 0.16673632900000002
+          },
+          "d2h_s": {
+            "median": 0.07131264949999999,
+            "total": 0.14262529899999998
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19662.2,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11164 t=11930 p=11865 r2=11191 t2=11924 p2=11896 n=48 c=0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011806463,
+            "memory_mb": 19662.2,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082714783,
+              "d2h_s": 0.070671441
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011791949,
+            "memory_mb": 19662.2,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.084021546,
+              "d2h_s": 0.071953858
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T07:23:33.607Z",
+    "finished_at": "2026-11-23T07:28:11.614Z"
+  },
+  "normal_output_shas_match_reference": true,
+  "extremes_and_oracles_all_zero": true,
+  "burst_us": {
+    "r": 11164,
+    "t": 11930,
+    "p": 11865,
+    "r2": 11191,
+    "t2": 11924,
+    "p2": 11896
+  },
+  "duplicate_eta_us": 31,
+  "comparison": {
+    "t": {
+      "range_vs_reference_us": [
+        733,
+        766
+      ],
+      "passes_gain_gate": false
+    },
+    "p": {
+      "range_vs_reference_us": [
+        674,
+        732
+      ],
+      "passes_gain_gate": false
+    }
+  },
+  "plain_minus_twisted_combined_effect_us": [
+    -65,
+    -28
+  ],
+  "interpretation": "Both implementations pass included correctness checks but lose to the GPU reference. Plain versus twisted also changes KP specialization; cannot attribute to one mechanism. No unchanged rescoring or adoption."
+}

@@ -1,0 +1,179 @@
+{
+  "label": "bench-digit-cooperative",
+  "commit": "8cb1a80f1c39e625b1159d2fe3340535f24c9c36",
+  "job_id": "6b03d516539d634995b8b209",
+  "run": {
+    "id": "6b03d89b539d634995b9920e",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.0124864,
+          "median": 0.012487573,
+          "mean": 0.012487573,
+          "max": 0.012488746
+        },
+        "memory_mb": {
+          "min": 19668.7,
+          "median": 19668.7,
+          "max": 19668.7
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43947,
+            "max": 43947
+          },
+          "gpu_power_w": {
+            "min": 470.9,
+            "max": 470.9
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 58,
+            "max": 58
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 68,
+            "max": 68
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0820963715,
+            "total": 0.164192743
+          },
+          "d2h_s": {
+            "median": 0.070637283,
+            "total": 0.141274566
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19668.7,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U r=11177 h=12496 l=12783 f=11990 r2=11205 h2=12478 l2=12782 f2=12039 n=48 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.012488746,
+            "memory_mb": 19668.7,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081088055,
+              "d2h_s": 0.07083174
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.0124864,
+            "memory_mb": 19668.7,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.083104688,
+              "d2h_s": 0.070442826
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T06:09:32.412Z",
+    "finished_at": "2026-11-23T06:14:52.314Z"
+  },
+  "normal_output_shas_match_reference": true,
+  "extremes_and_oracles_all_zero": true,
+  "burst_us": {
+    "r": 11177,
+    "h": 12496,
+    "l": 12783,
+    "f": 11990,
+    "r2": 11205,
+    "h2": 12478,
+    "l2": 12782,
+    "f2": 12039
+  },
+  "duplicate_eta_us": 49,
+  "comparison": {
+    "h": {
+      "range_vs_reference_us": [
+        1273,
+        1319
+      ],
+      "passes_gain_gate": false
+    },
+    "l": {
+      "range_vs_reference_us": [
+        1577,
+        1606
+      ],
+      "passes_gain_gate": false
+    },
+    "f": {
+      "range_vs_reference_us": [
+        785,
+        862
+      ],
+      "passes_gain_gate": false
+    }
+  },
+  "combined_effects_us": {
+    "h_vs_l": [
+      -305,
+      -286
+    ],
+    "l_vs_f": [
+      743,
+      793
+    ]
+  },
+  "interpretation": "All three candidates pass the included correctness checks but lose to the current GPU reference. Resident512 improves286-305us over late512, yet loses1273-1319us to reference. Late512 loses743-793us to late576. Do not attribute either combined change to one isolated mechanism. No unchanged rescoring or adoption."
+}

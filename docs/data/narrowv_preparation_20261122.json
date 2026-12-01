@@ -1,0 +1,446 @@
+{
+  "source_commit": "6b4f15d",
+  "edge_commit": "d4057bc903133d78edc8104278bec07ede979256",
+  "burst_commit": "3865a06",
+  "queued": false,
+  "gpu_validation": "not run",
+  "build": {
+    "table0": {
+      "registers": [
+        126,
+        122,
+        80,
+        123,
+        96
+      ],
+      "zero_stack_spills": true,
+      "unrelated_encoding_equal": {
+        "k_conv": true,
+        "k_i1": true,
+        "k_f2": true
+      },
+      "kernels": {
+        "k_crt8": {
+          "sha256": "92975b3ece3eac0f019b07202bbf43d3fc47358a39c39837d02a0332d6bb768a",
+          "subword_stores": {
+            "STS.U8": 2,
+            "STS.U16": 4
+          }
+        },
+        "k_crt": {
+          "sha256": "bbeebcbcbfaf16401f030efa84d9cfff090bc2dc46cc8f14a4563af398c31d8f",
+          "subword_stores": {
+            "STS.U8": 2,
+            "STS.U16": 2
+          }
+        },
+        "k_i1": {
+          "sha256": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+          "subword_stores": {
+            "STS.U8": 0,
+            "STS.U16": 0
+          }
+        },
+        "k_f2": {
+          "sha256": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+          "subword_stores": {
+            "STS.U8": 0,
+            "STS.U16": 0
+          }
+        },
+        "k_conv": {
+          "sha256": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728",
+          "subword_stores": {
+            "STS.U8": 0,
+            "STS.U16": 0
+          }
+        }
+      }
+    },
+    "table1": {
+      "registers": [
+        126,
+        122,
+        80,
+        123,
+        96
+      ],
+      "zero_stack_spills": true,
+      "unrelated_encoding_equal": {
+        "k_conv": true,
+        "k_i1": true,
+        "k_f2": true
+      },
+      "kernels": {
+        "k_crt8": {
+          "sha256": "3a2d126a1777521f454dbcb4ad7187861e318dc5095e5df13dd6960384b5debd",
+          "subword_stores": {
+            "STS.U8": 2,
+            "STS.U16": 4
+          }
+        },
+        "k_crt": {
+          "sha256": "bbeebcbcbfaf16401f030efa84d9cfff090bc2dc46cc8f14a4563af398c31d8f",
+          "subword_stores": {
+            "STS.U8": 2,
+            "STS.U16": 2
+          }
+        },
+        "k_i1": {
+          "sha256": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+          "subword_stores": {
+            "STS.U8": 0,
+            "STS.U16": 0
+          }
+        },
+        "k_f2": {
+          "sha256": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+          "subword_stores": {
+            "STS.U8": 0,
+            "STS.U16": 0
+          }
+        },
+        "k_conv": {
+          "sha256": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728",
+          "subword_stores": {
+            "STS.U8": 0,
+            "STS.U16": 0
+          }
+        }
+      }
+    },
+    "table2": {
+      "registers": [
+        128,
+        122,
+        80,
+        123,
+        96
+      ],
+      "zero_stack_spills": true,
+      "unrelated_encoding_equal": {
+        "k_conv": true,
+        "k_i1": true,
+        "k_f2": true
+      },
+      "kernels": {
+        "k_crt8": {
+          "sha256": "25a81afa8eb1814e2dd6eb4c3f327354d854212414722e702a02ded99c9e897d",
+          "subword_stores": {
+            "STS.U8": 2,
+            "STS.U16": 4
+          }
+        },
+        "k_crt": {
+          "sha256": "bbeebcbcbfaf16401f030efa84d9cfff090bc2dc46cc8f14a4563af398c31d8f",
+          "subword_stores": {
+            "STS.U8": 2,
+            "STS.U16": 2
+          }
+        },
+        "k_i1": {
+          "sha256": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+          "subword_stores": {
+            "STS.U8": 0,
+            "STS.U16": 0
+          }
+        },
+        "k_f2": {
+          "sha256": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+          "subword_stores": {
+            "STS.U8": 0,
+            "STS.U16": 0
+          }
+        },
+        "k_conv": {
+          "sha256": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728",
+          "subword_stores": {
+            "STS.U8": 0,
+            "STS.U16": 0
+          }
+        }
+      }
+    }
+  },
+  "model": {
+    "table0": {
+      "host": "KP 31 crt8 1 (init check passed) tight 1 pairs 256 crt_load 68",
+      "ok": true
+    },
+    "table1": {
+      "host": "KP 31 crt8 1 (init check passed) tight 1 pairs 256 crt_load 68",
+      "ok": true
+    },
+    "nocopy": {
+      "exit_code": 1,
+      "caught": "AssertionError: S 가 식과 다르다"
+    },
+    "noone": {
+      "exit_code": 1,
+      "caught": "AssertionError: S 가 식과 다르다"
+    },
+    "u8only": {
+      "exit_code": 1,
+      "caught": "AssertionError: S 가 식과 다르다"
+    },
+    "plainv": {
+      "exit_code": 1,
+      "caught": "AssertionError: S 가 식과 다르다"
+    },
+    "table2": {
+      "crt8_coefficients": 6400,
+      "crt_coefficients": 1600,
+      "constant_bytes_checked": 114688,
+      "warp_imma": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "subpartition_imma": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "a_fragment_loads": 80,
+      "log": "narrowv-model-table2.txt"
+    }
+  },
+  "model_table2_log": "M' bits 930  G bits [930, 1367, 1747, 1747]  F bits [1747, 1747, 1746, 1746]  Cfix bits 1743\n127 sum G + Cfix = 148 q\nbcrt (호스트 코드) == 기대 배치: 114688 바이트 일치\n쌍 수 warp 별 [32, 32, 32, 32, 32, 32, 32, 32] 합 256 | k-step load 수 [8, 8, 8, 8, 12, 12, 12, 12] 합 80 | 가장 긴 n-tile 사슬 [8, 8, 8, 8, 12, 12, 12, 12] | (w, w+4) 합 [64, 64, 64, 64]\n빈 행: B 를 다시 모으면 G_0..G_3, Cfix. 안 쓰는 바이트의 B 는 0\n열 합 최댓값 12164229 (< 2^25 = 33554432), S 상한 1784 비트, k 상한 37 비트, k delta 상한 61 비트\nk_crt8: 계수 6400 개 일치 (tile 400 개, IMMA 256 / tile, 누산기 최댓값 7662179, S 최대 1784 비트, amb 경로 1605 번 (그중 delta 보정 1435), 직렬 carry 0)\n   k_crt8 warp 0 STS.U16: 서로 다른 bank 16 개, bank 당 최대 2 lane, 행 [31, 63]\n   k_crt8 warp 1 STS.U16: 서로 다른 bank 16 개, bank 당 최대 2 lane, 행 [95, 127]\n   k_crt8 warp 1 STS.U8: 서로 다른 bank 16 개, bank 당 최대 2 lane, 행 [95, 127]\nk_crt: 계수 1600 개 일치 (tile 50 개, IMMA 534 / tile, 누산기 최댓값 7662179, S 최대 1784 비트, amb 경로 396 번 (그중 delta 보정 352), 직렬 carry 0)\n   k_crt warp 0 STS.U16: 서로 다른 bank 32 개, bank 당 최대 1 lane, 행 [31]\n   k_crt warp 1 STS.U16: 서로 다른 bank 32 개, bank 당 최대 1 lane, 행 [127]\n   k_crt warp 2 STS.U16: 서로 다른 bank 32 개, bank 당 최대 1 lane, 행 [63]\n   k_crt warp 3 STS.U16: 서로 다른 bank 32 개, bank 당 최대 1 lane, 행 [95]\n   k_crt warp 3 STS.U8: 서로 다른 bank 32 개, bank 당 최대 1 lane, 행 [127]\nOK\n",
+  "bench_build": {
+    "edge": {
+      "zero_stack_spills": true,
+      "registers": [
+        18,
+        24,
+        12,
+        128,
+        122,
+        80,
+        123,
+        96,
+        126,
+        122,
+        80,
+        123,
+        96
+      ],
+      "comparison": [
+        {
+          "namespace": "v_candidate_crt8_narrowv",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        }
+      ]
+    },
+    "burst": {
+      "zero_stack_spills": true,
+      "registers": [
+        18,
+        12,
+        128,
+        122,
+        80,
+        123,
+        96,
+        126,
+        122,
+        80,
+        123,
+        96,
+        128,
+        122,
+        80,
+        123,
+        96,
+        126,
+        122,
+        80,
+        123,
+        96,
+        126,
+        122,
+        80,
+        123,
+        96
+      ],
+      "comparison": [
+        {
+          "namespace": "v_candidate_crt8_narrowv_n2",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n2",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n2",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n2",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n2",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272_d1a",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272_d1a",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272_d1a",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272_d1a",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_kz2_g272_d1a",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n0",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n0",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n0",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n0",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n0",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n1",
+          "kernel": "k_crt8",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n1",
+          "kernel": "k_crt",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n1",
+          "kernel": "k_i1",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n1",
+          "kernel": "k_f2",
+          "standalone_encoding_equal": true
+        },
+        {
+          "namespace": "v_candidate_crt8_narrowv_n1",
+          "kernel": "k_conv",
+          "standalone_encoding_equal": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "run": {
+    "id": "6b02fcbe539d6349959ba459",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.012190001,
+          "median": 0.0122018205,
+          "mean": 0.0122018205,
+          "max": 0.01221364
+        },
+        "memory_mb": {
+          "min": 19661.5,
+          "median": 19661.5,
+          "max": 19661.5
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 33167,
+            "max": 33167
+          },
+          "gpu_power_w": {
+            "min": 463.8,
+            "max": 463.8
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 56,
+            "max": 56
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 63,
+            "max": 63
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08124178400000001,
+            "total": 0.16248356800000002
+          },
+          "d2h_s": {
+            "median": 0.069983349,
+            "total": 0.139966698
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19661.5,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: E16 p0=0/0/0/0/0 p1=0/0/0/0/0 p2=0/0/0/0/0 p3=0/0/0/0/0 p4=0/0 p5=0/0 U r=11043 c=11902 w=12373 r2=11055 c2=11929 w2=12314 n=36 c=0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.01221364,
+            "memory_mb": 19661.5,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.08135222,
+              "d2h_s": 0.070116347
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.012190001,
+            "memory_mb": 19661.5,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081131348,
+              "d2h_s": 0.069850351
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T14:32:19.834Z",
+    "finished_at": "2026-11-22T14:36:46.348Z"
+  },
+  "normal_case_SHA_matches_GPU_reference": true,
+  "adopted": false,
+  "candidate_commit": "27e64eb9a917bf26b29c888c8d3396515c9144e8",
+  "benchmark_commit": "8fe491f421562a6755f4bfc9fc894b853b12e550",
+  "label": "bench-f2-w16",
+  "same_burst_us": {
+    "r": 11043,
+    "c": 11902,
+    "w": 12373,
+    "r2": 11055,
+    "c2": 11929,
+    "w2": 12314
+  },
+  "duplicate_noise_us": 59,
+  "layout_penalty_us": [
+    847,
+    886
+  ],
+  "Winograd_over_same_layout_penalty_us": [
+    385,
+    471
+  ],
+  "combined_penalty_us": [
+    1259,
+    1330
+  ],
+  "all_extreme_comparisons_pass": true,
+  "all6_instance_outputs_match_via5_comparisons": true,
+  "measurements_per_label": 36,
+  "decision": "reject tested128-thread4+4 layout and first4-stage Winograd combination;no scored6 or CPU hybrid of this implementation",
+  "family_scope": "not proof against other Winograd layouts or interacting combinations",
+  "preparation_note_correction": "trailing c has NI-1=5 comparisons covering6 instances;earlier illustrative note showed6 zeros"
+}

@@ -1,0 +1,16 @@
+{
+  "source_sha256": "c2939d966620a89c3a48998ee67be83a2e63e3692667905e8d3c5818f9846856",
+  "prior_lane_model_commit": "07df798",
+  "actual_table_CRT_lane_outputs": 192,
+  "ring_reuses": 9,
+  "nonzero_MMA_per_tile": 166,
+  "max_observed_s32_accumulator": 3247096,
+  "omitted_Cfix_mutants_detected": 192,
+  "reduction_branches": {
+    "amb": 48,
+    "serial": 0,
+    "fix": 32
+  },
+  "GPU_correctness_verified": false,
+  "scope": "actual host B fragments, exact FP32 two-chain FMA model, byte stores, MMA lane mapping and integer reduction semantics"
+}

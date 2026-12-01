@@ -1,0 +1,20 @@
+{
+  "source_sha256": "93f810c0892971fa9391e82c1c1a7895b993de01253159efa6166666dac6cc63",
+  "host_cpp_sha256": "27479f4646ccc3431194b4417aa3b3089f6ea655dad7733ba528df4bba404be8",
+  "ASan_UBSan": "pass",
+  "decoded_conversion_weights": 8192,
+  "decoded_CRT_matrix_bytes": 121856,
+  "extracted_CUDA_arithmetic": "pointwise=262144 cv=3200000 butterfly=9408 final=50176",
+  "cv_quotient_error_bound": 0.02804529855693966,
+  "cv_output_over_p_range": [
+    0.47195470144306034,
+    1.5280452985569397
+  ],
+  "cv_max_u32_output_bound": 3281252009.6289787,
+  "cv_assumptions": "lo,hi<2^31; RN uint->float and FMA; inverse relative error<=2u; all selected p",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "independent_oracle_builder_sha256": "230fc2e86f503ecb0fa0ffdd5e24ac1c022039383570806bdf6350f83fdc8637",
+  "actual_pointwise_body_sha256": "d682a102b54a250981a0a86b1564b7967d948588965eab1a5d319215c6c61abc",
+  "host_adaptation": "Global-memory A load is replaced with the same indexed xa[d][u] scalar; actual arithmetic and xb output assignments are unchanged. Address/ordering proof is separate."
+}

@@ -1,0 +1,207 @@
+{
+  "candidate": "01e50ca9970ea92d95744abe9e55d7c23ed8b79a",
+  "run": {
+    "id": "6b02ca3b539d63499593fda4",
+    "status": "finished",
+    "cases": 6,
+    "passed": 6,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 6,
+        "passed": 6,
+        "unjudged": 0,
+        "lost": 0,
+        "seconds": {
+          "min": 0.010874135,
+          "median": 0.010891066500000001,
+          "mean": 0.010892428166666667,
+          "max": 0.01090921
+        },
+        "memory_mb": {
+          "min": 26994,
+          "median": 26994,
+          "max": 26994
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 6299,
+            "max": 6299
+          },
+          "gpu_power_w": {
+            "min": 611.8,
+            "max": 611.8
+          },
+          "gpu_util_pct": {
+            "min": 99,
+            "max": 99
+          },
+          "gpu_mem_util_pct": {
+            "min": 33,
+            "max": 33
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 60,
+            "max": 60
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.081651309,
+            "total": 0.48907098800000004
+          },
+          "d2h_s": {
+            "median": 0.07019097399999999,
+            "total": 0.420967263
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "ok",
+            "seconds": 0.010874135,
+            "memory_mb": 26994,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081649139,
+              "d2h_s": 0.071021746
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "6ed75ff80e0681caa08c7db1fd5328df01c7a3904e1249a45fadb002192b1984"
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.01088647,
+            "memory_mb": 26994,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080627569,
+              "d2h_s": 0.070275962
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.010889569,
+            "memory_mb": 26994,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080856743,
+              "d2h_s": 0.070439642
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          },
+          {
+            "seed": 3,
+            "status": "ok",
+            "seconds": 0.010892564,
+            "memory_mb": 26994,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.08201522,
+              "d2h_s": 0.06988594
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0ef6a38d1ca057cc6ada482cdb5df1295780bf669ff2d98df92147ad7a044f6e"
+          },
+          {
+            "seed": 4,
+            "status": "ok",
+            "seconds": 0.010902621,
+            "memory_mb": 26994,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081653479,
+              "d2h_s": 0.069237987
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "112a605bf95186d68f419fa6850268ae86d65e8da51c3f3a9a36921bc3dff7de"
+          },
+          {
+            "seed": 5,
+            "status": "ok",
+            "seconds": 0.01090921,
+            "memory_mb": 26994,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082268838,
+              "d2h_s": 0.070105986
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "af070b54835da0a2534d09e09bf8e4ad830821607678712641c6250e5d645678"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T10:55:55.778Z",
+    "finished_at": "2026-11-22T11:01:21.563Z"
+  },
+  "reference_gpu_run": "6b02a312539d6349958f481c",
+  "comparison": {
+    "all_6_output_sha_equal_gpu_reference": true,
+    "GPU_reference_median_ms": 11.004363999999999,
+    "hybrid_median_ms": 10.8910665,
+    "cross_run_difference_ms": 0.11329749999999805,
+    "same_run_burst_previous_improvement_us": [
+      63,
+      115
+    ],
+    "remaining_to_10ms_ms": 0.8910665000000009
+  },
+  "caution": "The cross-run difference is not an isolated CPU contribution; the previous same-run burst is the causal performance comparison. No adopt; CPU_K>0 registration still requires organizer permission.",
+  "adopted": false
+}

@@ -1,0 +1,178 @@
+{
+  "label": "bench-eight-sign",
+  "commit": "2f2cc0833d834597879bca0755ab639f08580af8",
+  "job_id": "6b0462e8539d634995cfc19e",
+  "run": {
+    "id": "6b0463f8539d634995cff032",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.018340774,
+          "median": 0.0183423825,
+          "mean": 0.0183423825,
+          "max": 0.018343991
+        },
+        "memory_mb": {
+          "min": 19663.6,
+          "median": 19663.6,
+          "max": 19663.6
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 33139,
+            "max": 33139
+          },
+          "gpu_power_w": {
+            "min": 438.4,
+            "max": 438.4
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 51,
+            "max": 51
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 62,
+            "max": 62
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0816354215,
+            "total": 0.163270843
+          },
+          "d2h_s": {
+            "median": 0.0709619245,
+            "total": 0.141923849
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19663.6,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11155 t=15180 s=18361 r2=11214 t2=15187 s2=18338 n=48 cmp=0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.018340774,
+            "memory_mb": 19663.6,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081488138,
+              "d2h_s": 0.070773386
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.018343991,
+            "memory_mb": 19663.6,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081782705,
+              "d2h_s": 0.071150463
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T16:04:08.898Z",
+    "finished_at": "2026-11-23T16:09:06.358Z",
+    "failure": null
+  },
+  "diagnostic_note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11155 t=15180 s=18361 r2=11214 t2=15187 s2=18338 n=48 cmp=0/0/0/0/0",
+  "measurements_us": {
+    "R": [
+      11155,
+      11214
+    ],
+    "QICT": [
+      15180,
+      15187
+    ],
+    "SIGN": [
+      18361,
+      18338
+    ]
+  },
+  "eta_us": 59,
+  "difference_ranges_us": {
+    "QICT_minus_R": [
+      3966,
+      4032
+    ],
+    "SIGN_minus_QICT": [
+      3151,
+      3181
+    ],
+    "SIGN_minus_R": [
+      7124,
+      7206
+    ]
+  },
+  "range_definition": "All cross-duplicate upper-median differences, not confidence intervals. 48 samples per state, upper median index 24.",
+  "edge_patterns": 6,
+  "independent_oracles": 3,
+  "whole_output_comparisons": 5,
+  "all_diagnostic_correctness_differences_zero": true,
+  "normal_case_SHA_matches_verified_baseline": true,
+  "normal_cases_are": "QICT-sign df45f452a71b95655da8edb6989f7a6fbce73ce1",
+  "normal_median_ms": 18.3423825,
+  "speed_gates": {
+    "SIGN_faster_than_QICT_beyond_eta": false,
+    "SIGN_faster_than_R_beyond_eta": false
+  },
+  "decision": "Reject this sign-packing implementation: correctness passes but it is 3151..3181 us slower than QICT and 7124..7206 us slower than operating R (eta 59 us). No extra ordinary scoring or further micro-variant queue. The measured total loss is attributable to this changed packing/host-constant implementation as a bundle; do not allocate all of it to reconvergence instructions. Other sign formulations or eight-digit algorithms are not proven impossible.",
+  "adopted": false,
+  "recorded_at_kst": "2026-11-24T01:13:31.299713+09:00"
+}

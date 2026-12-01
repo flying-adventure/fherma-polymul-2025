@@ -1,0 +1,23 @@
+{
+  "source_sha256": "bb26cd4efe62c4b19d02428446f7475d4134c0ca9ee29c790965ed7f25e911ac",
+  "scope": "new shared aliases and happens-before edges over eight units; original transpose internals unchanged; not a GPU race sanitizer",
+  "loader_and_initial_fill_identical_to_parent": true,
+  "host_rejects_other_grids_and_prime_counts": true,
+  "late_recomputed_slot_index": true,
+  "slot_recomputation_identity_bound_to_source": true,
+  "fixed_grid_units_once": 1024,
+  "threads_in_new_barrier": 512,
+  "loader_threads_outside_new_barrier": 64,
+  "temporary_word_addresses": 8192,
+  "difference_word_addresses": 8192,
+  "dynamic_shared_bytes": 98304,
+  "ordered_alias_pairs_checked": 2624,
+  "unordered_alias_pairs": 0,
+  "removed_barrier_mutations_detected": {
+    "previous_tile": 224,
+    "input_readers": 1920,
+    "temporary_readers": 128,
+    "empty_wait": 96
+  },
+  "GPU_correctness_verified": false
+}

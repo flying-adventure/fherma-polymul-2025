@@ -1,0 +1,179 @@
+{
+  "label": "bench-digit-six",
+  "commit": "b7f4e5a4f1a4ae1e55a9ab02dc07e43ed8c9f9a5",
+  "job_id": "6b03cd84539d634995b76678",
+  "run": {
+    "id": "6b03d175539d634995b836ad",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011158649,
+          "median": 0.011161382000000001,
+          "mean": 0.011161382000000001,
+          "max": 0.011164115
+        },
+        "memory_mb": {
+          "min": 19668.7,
+          "median": 19668.7,
+          "max": 19668.7
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43947,
+            "max": 43947
+          },
+          "gpu_power_w": {
+            "min": 474,
+            "max": 474
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 71,
+            "max": 71
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 70,
+            "max": 70
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0817049645,
+            "total": 0.163409929
+          },
+          "d2h_s": {
+            "median": 0.071114674,
+            "total": 0.142229348
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19668.7,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U r=11172 h=11268 v=11184 f=11180 r2=11198 h2=11254 v2=11222 f2=11188 n=48 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011164115,
+            "memory_mb": 19668.7,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081076174,
+              "d2h_s": 0.071661257
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011158649,
+            "memory_mb": 19668.7,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082333755,
+              "d2h_s": 0.070568091
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T05:39:03.624Z",
+    "finished_at": "2026-11-23T05:44:14.350Z"
+  },
+  "normal_output_shas_match_reference": true,
+  "extremes_and_oracles_all_zero": true,
+  "burst_us": {
+    "r": 11172,
+    "h": 11268,
+    "v": 11184,
+    "f": 11180,
+    "r2": 11198,
+    "h2": 11254,
+    "v2": 11222,
+    "f2": 11188
+  },
+  "duplicate_eta_us": 38,
+  "comparison": {
+    "h": {
+      "range_vs_reference_us": [
+        56,
+        96
+      ],
+      "passes_gain_gate": false
+    },
+    "v": {
+      "range_vs_reference_us": [
+        -14,
+        50
+      ],
+      "passes_gain_gate": false
+    },
+    "f": {
+      "range_vs_reference_us": [
+        -18,
+        16
+      ],
+      "passes_gain_gate": false
+    }
+  },
+  "six_vs_eight_us": {
+    "h": [
+      66,
+      88
+    ],
+    "v": [
+      -4,
+      42
+    ]
+  },
+  "interpretation": "Both bounded six-product schedules are correct but fail the gain gate. Plain is56-96us slower than GPU reference; forced is-14 to+50us with eta38us. Do not rescore unchanged candidates or infer all smaller-product algorithms fail."
+}

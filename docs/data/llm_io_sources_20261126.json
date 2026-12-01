@@ -1,0 +1,47 @@
+{
+  "checked_date_kst": "2026-11-26",
+  "sglang_revision": "7295050f4bced8e60f3e155fef117e76ff958a2d",
+  "flashinfer_revision": "74fb3fb8a64cd36b8f4452a5ef1a7f865eef013e",
+  "sources": [
+    {
+      "repository": "sglang",
+      "path": "python/sglang/kernels/jit/include/sgl_kernel/vec.cuh",
+      "blob_sha": "ba17a51271d3b147077e7faf141205cea7f4a87d",
+      "url": "https://github.com/sgl-project/sglang/blob/7295050f4bced8e60f3e155fef117e76ff958a2d/python/sglang/kernels/jit/include/sgl_kernel/vec.cuh"
+    },
+    {
+      "repository": "sglang",
+      "path": "python/sglang/kernels/jit/include/sgl_kernel/tile.cuh",
+      "blob_sha": "332e167c11701e61890872a639b7258250a41c35",
+      "url": "https://github.com/sgl-project/sglang/blob/7295050f4bced8e60f3e155fef117e76ff958a2d/python/sglang/kernels/jit/include/sgl_kernel/tile.cuh"
+    },
+    {
+      "repository": "sglang",
+      "path": "python/sglang/kernels/jit/include/sgl_kernel/utils.cuh",
+      "blob_sha": "709b6be32f3270ab045562a11718f99a5bdad9fa",
+      "url": "https://github.com/sgl-project/sglang/blob/7295050f4bced8e60f3e155fef117e76ff958a2d/python/sglang/kernels/jit/include/sgl_kernel/utils.cuh"
+    },
+    {
+      "repository": "flashinfer",
+      "path": "include/flashinfer/cp_async.cuh",
+      "blob_sha": "4ea1de2f4a92f809345f5ec32a019077e9152ea3",
+      "url": "https://github.com/flashinfer-ai/flashinfer/blob/74fb3fb8a64cd36b8f4452a5ef1a7f865eef013e/include/flashinfer/cp_async.cuh"
+    },
+    {
+      "repository": "flashinfer",
+      "path": "include/flashinfer/permuted_smem.cuh",
+      "blob_sha": "d0b4f71e181bf5ac1bd99efa47c4304383cbf7cb",
+      "url": "https://github.com/flashinfer-ai/flashinfer/blob/74fb3fb8a64cd36b8f4452a5ef1a7f865eef013e/include/flashinfer/permuted_smem.cuh"
+    },
+    {
+      "repository": "flashinfer",
+      "path": "include/flashinfer/frag_layout_swizzle.cuh",
+      "blob_sha": "68396025d1b9de590a2643282f25274e56cf02c7",
+      "url": "https://github.com/flashinfer-ai/flashinfer/blob/74fb3fb8a64cd36b8f4452a5ef1a7f865eef013e/include/flashinfer/frag_layout_swizzle.cuh"
+    }
+  ],
+  "aside_session": "8gBowSN337nF6XrM",
+  "direct_copy_of_upstream_code": false,
+  "notes": "기법을 대조해 자체 주소식을 구현했다. 원문 사본은 /tmp/fherma-llm-io-20261126/upstream/ 에 있고 Git blob SHA로 식별한다.",
+  "all_six_pinned_blobs_match_reviewed_source": true
+}

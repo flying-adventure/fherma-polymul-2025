@@ -1,0 +1,40 @@
+{
+  "candidate_commit": "d9490301691bff0e6b69afa2706bcbc929088b8c",
+  "probe_commit": "c805ee1517aec58bfc253a5082f32ca0e87e45f6",
+  "queued_after": "bench-hyb-d1a",
+  "candidate_build": {
+    "gpu_d1a_bit_identical": true,
+    "kernels": {
+      "k_crt8": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2",
+      "k_crt": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+      "k_i1": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+      "k_f2": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+      "k_conv": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+    },
+    "resources": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solve.cu\nptxasOptions =  --generate-line-info \n",
+    "cpu_conversion_test": "153600 residues; all 1752 basis bits; ASan/UBSan; mutation detected",
+    "cpu_full_small_test": "70/70 independent Python schoolbook, N=16..1024; ASan/UBSan",
+    "native_cpu": "compiled with GCC13, AMX unsigned dot product emitted; native execution not tested"
+  },
+  "full_size_test": {
+    "size": 115343360,
+    "products": 8,
+    "N": 65536,
+    "mode": "async 12 threads, AMX emulation, ASan/UBSan",
+    "reference": "previous CPU engine full test outputs (single and async identical)",
+    "sha256": "8565ee3932cdb3961823f7fc02d575414b6712c0e9163737878fdd135fff6dfe"
+  },
+  "probe_build": {
+    "gpu_d1a_bit_identical": true,
+    "gpu_kernel_count": 5,
+    "resources": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solve.cu\nptxasOptions =  --generate-line-info \n",
+    "note": "AMX runtime and speed unverified"
+  },
+  "green12_header_probe": {
+    "file": "work/tools/check_green12.cpp",
+    "compiler": "GCC13 CUDA12.8.1 headers",
+    "compile": "pass -Wall -Wextra -Werror",
+    "GPU_runtime": "not run"
+  },
+  "adopt": false
+}

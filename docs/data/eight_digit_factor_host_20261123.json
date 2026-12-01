@@ -1,0 +1,17 @@
+{
+  "source_sha256": "1adf0db2f8417c918144a8825d0d9daf3e9c2a01b172f69e9a5dc407090fc92b",
+  "host_cpp_sha256": "5ba749d0a46281574ac1fac3cf8a56f42bde5bdb44882e038dad6f5b4ebbae6f",
+  "ASan_UBSan": "pass",
+  "decoded_conversion_weights": 8192,
+  "decoded_CRT_matrix_bytes": 121856,
+  "extracted_CUDA_arithmetic": "pointwise=262144 cv=3200000 butterfly=9408 final=50176",
+  "cv_quotient_error_bound": 0.02804529855693966,
+  "cv_output_over_p_range": [
+    0.47195470144306034,
+    1.5280452985569397
+  ],
+  "cv_max_u32_output_bound": 3281252009.6289787,
+  "cv_assumptions": "lo,hi<2^31; RN uint->float and FMA; inverse relative error<=2u; all selected p",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

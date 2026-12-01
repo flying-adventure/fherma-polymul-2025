@@ -1,0 +1,254 @@
+{
+  "base_commit": "7e496f5783c6062047fa1dea53541180cf8caf5e",
+  "source_sha256": "1c04c55ffda14213b4445cfd715d2ee09427de79b436d2ea6fc43a5d79f783d1",
+  "generator_reproduces_all_source_files": true,
+  "variants": {
+    "off": {
+      "kernel_sha256": {
+        "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "k_i1": "dd21af7c63e7a1301a43880b583c3e6d61e098a36b01e53827b884672a1fa050",
+        "k_f2": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644",
+        "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "k_icrt64": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137"
+      },
+      "resources": {
+        "k_crt8": {
+          "REG": 128,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 32,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        },
+        "k_icrt64": {
+          "REG": 120,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      },
+      "actual_CUDA_flags": "-DFHERMA_FOUR_PLANE=0 -Xptxas=-v"
+    },
+    "row1": {
+      "kernel_sha256": {
+        "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "k_i1": "89f6d5d90c52d7eee814ea6388841f2f3453e26bf9cd39e5cc8d1dcec2cf241a",
+        "k_f2": "8515000717a96d365c22c8181c9a90bc9a367a2d6d5f324b65b58ec8a053081a",
+        "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "k_icrt64": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137"
+      },
+      "resources": {
+        "k_crt8": {
+          "REG": 128,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 32,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 119,
+          "STACK": 0,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        },
+        "k_icrt64": {
+          "REG": 120,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      },
+      "actual_CUDA_flags": "-DFHERMA_F4_COLMAJOR=0 -DFHERMA_I1_COLS=1 -Xptxas=-v"
+    },
+    "col1": {
+      "kernel_sha256": {
+        "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "k_i1": "319a3b93a71681784fa5c2344490a09e14343352f18b5ae6f7026c46a8f1683f",
+        "k_f2": "8e0f4c90cad79e3f908eb607548da59b37d15c3b2ed8cae8f3f08ad01309bc76",
+        "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "k_icrt64": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137"
+      },
+      "resources": {
+        "k_crt8": {
+          "REG": 128,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 32,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 117,
+          "STACK": 0,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        },
+        "k_icrt64": {
+          "REG": 120,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      },
+      "actual_CUDA_flags": "-DFHERMA_I1_COLS=1 -Xptxas=-v"
+    },
+    "on": {
+      "kernel_sha256": {
+        "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "k_i1": "43af9d7da14c00bdbd861aeee324468d7b24f1af45a3563aa303b6c9b3f4a2d8",
+        "k_f2": "8e0f4c90cad79e3f908eb607548da59b37d15c3b2ed8cae8f3f08ad01309bc76",
+        "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "k_icrt64": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137"
+      },
+      "resources": {
+        "k_crt8": {
+          "REG": 128,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 32,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 117,
+          "STACK": 0,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        },
+        "k_icrt64": {
+          "REG": 120,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      },
+      "actual_CUDA_flags": " -Xptxas=-v"
+    }
+  },
+  "compile_screen": {
+    "off": {
+      "REG": 32,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "c1": {
+      "REG": 32,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "c2": {
+      "REG": 32,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "c4": {
+      "REG": 32,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "c8": {
+      "REG": 32,
+      "STACK": 8,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "row8": {
+      "REG": 32,
+      "STACK": 16,
+      "SHARED": 1024,
+      "LOCAL": 0
+    }
+  },
+  "f2_arithmetic_and_input_reads_unchanged_from_parent": true,
+  "i1_arithmetic_and_output_mapping_unchanged_from_parent": true,
+  "off_all6_kernels_match_parent": true,
+  "on_other4_kernels_match_parent": true,
+  "allocation_bytes": 142606336,
+  "allocation_increase_bytes": 35651584,
+  "i1_CTA_count": {
+    "parent": 7936,
+    "four_column": 1984
+  },
+  "default_columns": 4,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

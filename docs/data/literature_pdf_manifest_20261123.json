@@ -1,0 +1,69 @@
+{
+  "local_artifact_directory": "<local>",
+  "pdfs_committed": false,
+  "files": [
+    {
+      "filename": "Blackwell-Pollard-Rho-ePrint-2026-2469.pdf",
+      "bytes": 965811,
+      "sha256": "abaa22fd9c053357cd1c52f63b679d3de73b4e156b36dd5a8dd0d10e11b52fc0",
+      "access_route": "public_mirror",
+      "verified_local_pdf_bytes": true
+    },
+    {
+      "filename": "HEMX-CAL-2026.pdf",
+      "bytes": 597902,
+      "sha256": "7f81a65d722f50036132229a55b481a5a9c8cb0c667ed36e8920b05d84b431a3",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true
+    },
+    {
+      "filename": "MNEMOS-ISCA-2026.pdf",
+      "bytes": 1499097,
+      "sha256": "0524c7b23f92df6ae3281c2501509cbc39a8457ba81234cf797e0dfd56049ff4",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true
+    },
+    {
+      "filename": "Maverick-ASPLOS-2026.pdf",
+      "bytes": 6560323,
+      "sha256": "1e14002935cdc347806c572dec4d9f66c828bb63c8cee1cb70260266a286e662",
+      "access_route": "public_acm",
+      "verified_local_pdf_bytes": true
+    },
+    {
+      "filename": "Peregrine-HPCA-2026.pdf",
+      "bytes": 948750,
+      "sha256": "aa4a913e886457a9f47bd00a836ca4e02d0382c60b12b36cf6ac3fb70a3b1464",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true
+    },
+    {
+      "filename": "TensorFHE-Plus-TC-2026.pdf",
+      "bytes": 4151224,
+      "sha256": "1e3a8b413eee89d3ee0633625ab4418771096d0a1559ada6cafe659f9551ee51",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true
+    },
+    {
+      "filename": "UniNTT-ASPLOS-2025.pdf",
+      "bytes": 4257386,
+      "sha256": "38027c419ba669c7f8ea2cae8254d80414c5ff1baebc3af1e43e2cd8e177fa9e",
+      "access_route": "public_acm",
+      "verified_local_pdf_bytes": true
+    },
+    {
+      "filename": "TensorNTT-BigData-2025.pdf",
+      "bytes": 515411,
+      "sha256": "e4a54a334bda53d959ec6fa56446b965c977cc58e0e41dceecf0561dad13fe4e",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true
+    },
+    {
+      "filename": "Li-Mathematics-2024-NTT.pdf",
+      "bytes": 2361068,
+      "sha256": "57a1434ac0d63265d89150ff99c740f6538bf66b01d5c302864e7c9c16c4ccba",
+      "access_route": "public_publisher",
+      "verified_local_pdf_bytes": true
+    }
+  ]
+}

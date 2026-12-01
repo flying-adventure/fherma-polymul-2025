@@ -1,0 +1,568 @@
+{
+  "scope": "H0 implementation-precondition contract; local source-bound address/numeric/error model only",
+  "baseline_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "baseline_source_sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+  "source_sha256": "029a53c10a4a0afc0658501a887dc84f808213d6f2fb1531d6bd7c043cc4b630",
+  "certified_twiddle_sha256": "f1f76ba5cc613e8fd6819996caf9e53db0cc88de492dc2194a08e0ec8712d545",
+  "existing_audit_reports": [
+    {
+      "path": "/tmp/fherma-hybrid-lift-research-20261123/d51164c4fe4859b5afbc93944dbeca1d8efc2963dc92eb8779230ec3deba1468.md",
+      "sha256": "d51164c4fe4859b5afbc93944dbeca1d8efc2963dc92eb8779230ec3deba1468",
+      "manifest_sha256_matches": true
+    },
+    {
+      "path": "/tmp/fherma-hybrid-lift-research-20261123/3ab5c63b1d332741dbcce08818dca5474104c39b8f5c817fac58f92a2c18db85.md",
+      "sha256": "3ab5c63b1d332741dbcce08818dca5474104c39b8f5c817fac58f92a2c18db85",
+      "manifest_sha256_matches": true
+    },
+    {
+      "path": "/tmp/fherma-hybrid-lift-research-20261123/c4aeace23f0429bb640655e1b860f917daf5fcd7a1a89e0066b8f53f53dad982.md",
+      "sha256": "c4aeace23f0429bb640655e1b860f917daf5fcd7a1a89e0066b8f53f53dad982",
+      "manifest_sha256_matches": true
+    },
+    {
+      "path": "<local>",
+      "sha256": "f85a9f4593160ba5c5c841751bf0bbf0deeab579dd8f48fdad9bee692fd8270f",
+      "manifest_sha256_matches": true
+    }
+  ],
+  "conv_address_model": {
+    "source_anchors": 11,
+    "transpose_words": 1024,
+    "all_four_components_output_words": 1024,
+    "guide_output_words_per_column_digit_operand": 512,
+    "guide_compute_pair_xor": 1,
+    "guide_store_pair_xor": 4,
+    "scope": "source-bound address formula and PTX matrix-lane model; not execution of CUDA intrinsics"
+  },
+  "conv_writer_examples": [
+    {
+      "physical_row": 0,
+      "mathematical_prefix_row": 0,
+      "real_writer_warp_lane_v_j": [
+        14,
+        8,
+        0,
+        0
+      ],
+      "imag_writer_warp_lane_v_j": [
+        14,
+        12,
+        0,
+        0
+      ]
+    },
+    {
+      "physical_row": 4,
+      "mathematical_prefix_row": 252,
+      "real_writer_warp_lane_v_j": [
+        14,
+        9,
+        0,
+        0
+      ],
+      "imag_writer_warp_lane_v_j": [
+        14,
+        13,
+        0,
+        0
+      ]
+    },
+    {
+      "physical_row": 7,
+      "mathematical_prefix_row": 255,
+      "real_writer_warp_lane_v_j": [
+        14,
+        9,
+        0,
+        3
+      ],
+      "imag_writer_warp_lane_v_j": [
+        14,
+        13,
+        0,
+        3
+      ]
+    },
+    {
+      "physical_row": 8,
+      "mathematical_prefix_row": 4,
+      "real_writer_warp_lane_v_j": [
+        14,
+        10,
+        0,
+        0
+      ],
+      "imag_writer_warp_lane_v_j": [
+        14,
+        14,
+        0,
+        0
+      ]
+    },
+    {
+      "physical_row": 15,
+      "mathematical_prefix_row": 251,
+      "real_writer_warp_lane_v_j": [
+        14,
+        11,
+        0,
+        3
+      ],
+      "imag_writer_warp_lane_v_j": [
+        14,
+        15,
+        0,
+        3
+      ]
+    },
+    {
+      "physical_row": 64,
+      "mathematical_prefix_row": 32,
+      "real_writer_warp_lane_v_j": [
+        14,
+        8,
+        2,
+        0
+      ],
+      "imag_writer_warp_lane_v_j": [
+        14,
+        12,
+        2,
+        0
+      ]
+    },
+    {
+      "physical_row": 127,
+      "mathematical_prefix_row": 195,
+      "real_writer_warp_lane_v_j": [
+        14,
+        27,
+        3,
+        3
+      ],
+      "imag_writer_warp_lane_v_j": [
+        14,
+        31,
+        3,
+        3
+      ]
+    },
+    {
+      "physical_row": 128,
+      "mathematical_prefix_row": 64,
+      "real_writer_warp_lane_v_j": [
+        15,
+        8,
+        0,
+        0
+      ],
+      "imag_writer_warp_lane_v_j": [
+        15,
+        12,
+        0,
+        0
+      ]
+    },
+    {
+      "physical_row": 248,
+      "mathematical_prefix_row": 124,
+      "real_writer_warp_lane_v_j": [
+        15,
+        26,
+        3,
+        0
+      ],
+      "imag_writer_warp_lane_v_j": [
+        15,
+        30,
+        3,
+        0
+      ]
+    },
+    {
+      "physical_row": 255,
+      "mathematical_prefix_row": 131,
+      "real_writer_warp_lane_v_j": [
+        15,
+        27,
+        3,
+        3
+      ],
+      "imag_writer_warp_lane_v_j": [
+        15,
+        31,
+        3,
+        3
+      ]
+    }
+  ],
+  "numerical_checks": {
+    "conv_cases": [
+      {
+        "case": 0,
+        "bitwise_equal_complex_outputs": 768
+      },
+      {
+        "case": 1,
+        "bitwise_equal_complex_outputs": 768
+      }
+    ],
+    "full_size_conv_outputs": 65536,
+    "full_16_stage_bitwise_outputs": 65536,
+    "independent_complex128_DFT_max_abs_difference": 5.383914365550326e-06,
+    "full_inverse_max_abs_difference": 3.725290298461914e-08,
+    "scope": "deterministic CPU floating graph and source-bound ownership model; no GPU execution"
+  },
+  "cross_stage_ownership": {
+    "conv_f2_i1_input_scalar_addresses_per_digit": 131072,
+    "i1_real_output_addresses_per_digit": 65536,
+    "actual_PS_stride": 34,
+    "f2_guide_CTAs": 64,
+    "f2_exact_CTAs": 960,
+    "f2_combined_grid": [
+      32,
+      32
+    ],
+    "i1_combined_grid": [
+      16,
+      31
+    ],
+    "guide_f2_layout_unique_scalar_addresses": [
+      2048,
+      2048,
+      2048
+    ],
+    "four_guide_exchange_buffers_bytes": 32768,
+    "i1_existing_shared_reused_componentwise_bytes": 8192,
+    "i1_source_formula_shared_permutation_words": 512,
+    "i1_component_reuse_required_order": "storeR;syncwarp;readR;syncwarp;storeI;syncwarp;readI;syncwarp for each of two exchanges",
+    "cross_CTA_input_output_overlap_in_same_column_ownership": 0,
+    "scope": "proposed mixed ownership, not compiled memory instructions or occupancy evidence"
+  },
+  "input_and_integer_checks": {
+    "input_cases": 4061,
+    "actual_packed_row_high_digit_cases": 16244,
+    "loader_word15_reuse_and_flags_cases": 16244,
+    "explicit_input_quantization_contract": {
+      "explicit_round_grid_boundary_cases": 150,
+      "sticky_only_pairs": 50,
+      "ties_where_half_up_differs_from_RN_even": 30,
+      "low_single_bits_quantized_to_zero": 1648,
+      "rounding_rule": "floor((centered_digit+2^412)/2^413); fixed2^-24 grid, half-up, not integer-to-float RN-even",
+      "input_error_model": "absolute <=2^-25 relative to centered_digit/B; no relative-error assumption for small digits",
+      "input_A_smallest_nonzero": 5.960464477539063e-08,
+      "input_B_smallest_nonzero": 9.094947017729282e-13,
+      "input_subnormal_count_by_construction": 0,
+      "intermediate_subnormals_tested_exhaustively": false
+    },
+    "input_layouts": [
+      {
+        "first_word": 0,
+        "first_byte_in_row": 0,
+        "input_bytes": 55,
+        "low_bit_offset": 0,
+        "digit_bits": 437
+      },
+      {
+        "first_word": 13,
+        "first_byte_in_row": 2,
+        "input_bytes": 56,
+        "low_bit_offset": 5,
+        "digit_bits": 437
+      },
+      {
+        "first_word": 27,
+        "first_byte_in_row": 1,
+        "input_bytes": 55,
+        "low_bit_offset": 2,
+        "digit_bits": 437
+      },
+      {
+        "first_word": 40,
+        "first_byte_in_row": 3,
+        "input_bytes": 56,
+        "low_bit_offset": 7,
+        "digit_bits": 436
+      }
+    ],
+    "small_exact_integer_ring_coefficients": 80,
+    "small_four_digit_guide_and_M30_rank_checks": 320,
+    "small_max_guide_error_over_M": 2.466692061095357e-07,
+    "small_max_rank_rounding_error": 7.79467137861928e-06,
+    "double_inverse_normalization_mutants_detected": 31,
+    "new_CRT_scalar_byte_matrix_outputs": 80,
+    "missing_high_rank_byte_mutants": 80,
+    "missing_Cfix_mutants": 80,
+    "input_function_source_sha256": "f920cd9aa5928d05558b40d656d3b17155c8bd760f5994d2014451839d52260d"
+  },
+  "error_contract": {
+    "full_length_N": 65536,
+    "forward_transforms": 8,
+    "inverse_transforms": 4,
+    "old_conservative_K": 1.5199298918703771e-05,
+    "merged_odd_root_K": 1.4484032619104011e-05,
+    "conservative_guide_error_over_M_including_omitted_carry": 0.42002714300493765,
+    "conservative_guide_plus_rank_reserve": 0.43565214300493765,
+    "merged_guide_plus_rank_reserve": 0.4163404071351336,
+    "underflow_reserve": "2^-32 (the larger existing certificate reserve)",
+    "primitive_count_upper_accounting": 72089600,
+    "primitive_budget": 1073741824,
+    "conditions": [
+      "all16 complex CT/GS stages",
+      "4 mul.rn and2 add/sub.rn for each complex multiply",
+      "FTZ off, no contraction/reassociation",
+      "certified same2N phase table",
+      "B scaled1/N once, inverse unnormalized",
+      "gamma folded in four-term complex products",
+      "real and imaginary components retained through final inverse"
+    ],
+    "actual_GPU_graph_certified": false
+  },
+  "M30_CRT_contract": {
+    "primes": [
+      1073479681,
+      1071513601,
+      1070727169,
+      1068236801,
+      1065484289,
+      1064697857,
+      1062862849,
+      1062469633,
+      1060765697,
+      1056440321,
+      1056178177,
+      1055260673,
+      1054212097,
+      1053818881,
+      1052508161,
+      1051721729,
+      1049100289,
+      1048707073,
+      1045430273,
+      1043464193,
+      1042415617,
+      1040842753,
+      1040056321,
+      1038745601,
+      1037303809,
+      1036779521,
+      1034813441,
+      1032192001,
+      1031667713,
+      1030619137
+    ],
+    "M_bits": 900,
+    "rank_encoding": "u16 complement=18120-k in0..36120",
+    "integer_identity": "E+(18120-k)*M-18120*M=c",
+    "constant_G_sign": "positive M*B^d modQ",
+    "Cfix_sign": "-18120*sum(G_d) modQ",
+    "control_row": "P31 fullu32=complement|(1u<<16);byte0/1=little endian,byte2=1,byte3=0",
+    "guide_row": "P30 float bits must be prefetched despite kp30;allzero matrixweights,rank only;integer sum loop stays30",
+    "exact_gb": "R*N^-1*(M30/p)^-1 modp,R=2^32 modp;guide usesneither gb nor REDC",
+    "nonzero_K_masks": [
+      3983,
+      3855,
+      3855,
+      3855,
+      3855,
+      3855,
+      65295,
+      65295,
+      61455,
+      61455,
+      61455,
+      61455,
+      61455,
+      61695,
+      61688,
+      61680,
+      61680,
+      61680,
+      61680,
+      61680,
+      65520,
+      36848,
+      4080,
+      4080,
+      4080,
+      4080,
+      4080,
+      4080
+    ],
+    "logical_MMA_tiles": 243,
+    "Cfix_owner_digit_by_output_ntile": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "matrix_sha256": "304072cf15ef08966dbd4e423d1db01f22b63a4595515bd4f9d82aeceeaf5be9",
+    "scalar_sum_bound_bits": 1783,
+    "k_delta_bound_bits": 60,
+    "conservative_max_INT32_column_sum": 8992575,
+    "exact_conv_range": {
+      "max_unsigned_byte_sum": 4161600,
+      "max_cv_mod_lo_or_hi": 1069531200,
+      "condition": "byte coefficients remain unsigned8; all30primes in(2^29.5,2^30), so existing cv_mod bound applies"
+    },
+    "scope": "exact scalar byte-matrix specification; not nativeMMA count, warp assignment, actualCUDAinitialization or performance"
+  },
+  "stage_contract": {
+    "transform": "T[t,j]=exp(pi*i*(2*bitreverse16(t)+1)*j/N); fullN complex CT then conjugate GS",
+    "normalization": {
+      "A": "q_digit*2^-24",
+      "B_operand": "q_digit*2^-40",
+      "inverse": "unnormalized",
+      "final_guide": "c_digit/B^2"
+    },
+    "input_loader_changes": {
+      "d3_first_word": "41->40 inbothloaderandCV_FILL0;retain globalbit1311",
+      "d0_word15": "replace byglobalword54;top signbit18;byte60weight0",
+      "flags": "two all32lane shuffles forrawown/firstword,beforemask;word15writesflags"
+    },
+    "conv": {
+      "warp_quad": "q=warp>>1;hf=warp&1;g=lane>>2;t=lane&3;P=4*q+t",
+      "guide_compute": "q7,t2=real,t3=imag; same16rows, XOR1 with0xCCCCCCCC",
+      "initial_row": "j1=16*u+lambda;lambda=(8*hf+pi(g)) XOR (((8*hf+pi(g))&4)<<1)",
+      "shared_input_word_byte_offset": "b*CV_BUF+dl*256*64+j1*64+16*(((word>>2)^(j1>>1))&3)+4*(word&3)",
+      "first_four_root_index": "k=2^s+(u>>(4-s)),s0..3; phase[bitreverse16(k)]",
+      "second_four_root_index": "k=(16<<s)+(lambda<<s)+(u>>(4-s)),s0..3; phase[bitreverse16(k)]",
+      "output": "realP30/imagP31 at(d*34+P)*N+floor(m/16)*4096+16*i0+(m%16); logicalrow=phi(m)",
+      "predicate": "(Ps<30)||(Ps==30)||(Ps==31) with explicit guide writer path; kp stays30"
+    },
+    "f2": {
+      "grid": [
+        32,
+        32
+      ],
+      "branch": "virtualY0..29=exact;30/31=combined-component guide with rg=bx+32*(vy-30)",
+      "thread": "w=tid>>5;r=lane>>3;comp=lane&1;sl=(lane>>1)&3;m=4*rg+r;J=phi(m)",
+      "layouts": [
+        "i0=32*u+4*w+sl",
+        "i0=32*w+4*u+sl",
+        "i0=32*w+8*sl+u"
+      ],
+      "virtual_row": "vr=2*r+comp",
+      "shared_word": "256*floor(i0/32)+32*vr+((i0%32) XOR(4*vr))",
+      "memory_helper": "new explicit scalar/vector shared addresses; old F2Rows/stmatrix helpers are not reused",
+      "root_index": "k=2^st+(J<<(st-8))+(i0>>(16-st)),st8..15; phase[bitreverse16(k)]",
+      "forward": "L1 stages8..10; storeL1;CTAbarrier;loadL2 stages11..13;storeL2;warpbarrier;loadL3 stages14..15",
+      "inverse": "conjugate GS15..14;storeL3;warpbarrier;loadL2 GS13..11;storeL2;CTAbarrier;loadL1 GS10..8",
+      "PDL": "trigger only after all4A digit real/imag global reads and subsequent CTAbarrier; preserve all producer/consumer graph edges"
+    },
+    "i1": {
+      "grid": [
+        16,
+        31
+      ],
+      "branch": "P0..29 exact;P30 guide readsbothP30/P31",
+      "thread": "d=warp&3;i0=(2*bx+(warp>>2))*8+column;l=lp&1?31-(lp>>1):lp>>1",
+      "layouts": [
+        "j1=8*l+j",
+        "j1=(l&7)+64*(l>>3)+8*j",
+        "j1=l+32*j"
+      ],
+      "inverse": "conjugate GS7..5,exchange1,GS4..3,exchange2,GS2..0",
+      "root_index": "k=2^st+(j1>>(8-st)),st0..7; conjugate phase[bitreverse16(k)]",
+      "shared_reuse": "storeR;syncwarp;readR;syncwarp;storeI;syncwarp;readI;syncwarp at both exchanges",
+      "column_prefetch": "disabled forguide;all real/imag current-column inputs private before in-place writes",
+      "real_output": "P30 at rho(j1);discard imaginary only after GS0;P31 nofinalstore"
+    },
+    "CRT": "30integer residues and1realguide; guide consumed after fulli1 dependency wait before localP31 rank write; M30 constants regenerated"
+  },
+  "participation": {
+    "q7_guide_compute_mask": "0xCCCCCCCC",
+    "q7_guide_compute_pair_xor": 1,
+    "q7_guide_output_lane_set": "0xFF00FF00",
+    "q7_output_pair_xor": 4,
+    "output_gather_needs_new_shuffle": false,
+    "matrix_intrinsics": "all32lanes; no guide-half-only mma/ldmatrix/stmatrix",
+    "pair_barrier": "both q7warps,64threads, unchanged namedbarrier1+q",
+    "guide_f2_shuffle_mask": "0xFFFFFFFF (whole guideCTAwarp), comp pairXOR1"
+  },
+  "counterexamples": {
+    "missing_stage0_i_root_detected": true,
+    "discard_imaginary_after_conv_detected": true,
+    "existing_Ps_lt30_store_predicate_loses_guide_words_per_column": 512,
+    "existing_prime_per_CTA_component_exchange_is_cross_CTA": true,
+    "scope": "explicit algebra/address counterexamples; not runtime race injection"
+  },
+  "costs": {
+    "per_product_guide_complex_butterflies": {
+      "conv_first8": 2097152,
+      "f2_forward8": 2097152,
+      "f2_inverse8": 1048576,
+      "i1_inverse8": 1048576
+    },
+    "total_complex_butterflies_per_product": 6291456,
+    "complex_butterfly_real_operations": "generic upper accounting:4 rounded multiplies+6 rounded add/sub; exact special twiddles not discounted",
+    "complex_spectral_products_per_product": 1048576,
+    "wrapped_complex_gamma_scales_per_product": 393216,
+    "four_term_complex_accumulation_adds_per_product": 786432,
+    "extra_logical_global_bytes_per_product_vs31_exact": 6291456,
+    "extra_logical_global_bytes_per128products": 805306368,
+    "traffic_derivation": {
+      "conv_A_B_writes_extra": 2097152,
+      "f2_A_B_reads_extra": 2097152,
+      "f2_B_writes_extra": 1048576,
+      "i1_B_reads_extra": 1048576,
+      "i1_real_guide_plus30residue_writes_extra": 0,
+      "CRT_30residue_plus_real_guide_reads_extra": 0
+    },
+    "traffic_scope": "logical addresses only, not DRAM requests; excludes tables/spill and assumes the stated full-complex schedule",
+    "guide_conv_component_shuffle_calls_per_lane_per_digit_column": 64,
+    "guide_conv_T0_T4_global_bytes_if_existing_entries_repurposed": "no new resident table allocation; sameuint2 fields hold cos/sin, but guide branch/mixed access/native issuing still unverified",
+    "first8_total_paired_shuffle_lane_operations_per_product": 4194304,
+    "removed": "one exact residue channel forward scalar NTT, f2 pointwise/inverse, i1; no conv Tensor Core instruction removal under unchangedquadMMA packing",
+    "added_input": "new bit-boundary masks and sign routing/correction bytes; d0word15 load is replaced byword54 so no extra globalword is required by this contract; guide high-bit rounding and exactBscaling",
+    "guide_high_bit_shared_word_reads_per_product": 1048576,
+    "loader_flag_shuffle_lane_operations_per_product_if_two_fullwarp_gathers_per_row": 16777216,
+    "guide_f2_component_shuffle_lane_operations_per_product": 6291456,
+    "guide_pointwise_partner_shuffle_lane_operations_if_reused_per_frequency": 1048576,
+    "input_word15_reuse_condition": "both loader and CV_FILL0 change; previous-sign extraction precedes first-wordmask; byte60haszero weights; guide neverreadsword15",
+    "added_CRT": "guide multiplication byB^2/M, subtraction/rounding,16bit rank and regenerated constants/masks; no unchanged256-MMA assumption",
+    "native_resources_verified": false,
+    "speed_prediction": null
+  },
+  "status": {
+    "algebra_and_address_model": "pass",
+    "native_CUDA_implemented": false,
+    "native_resources_verified": false,
+    "full_GPU_correctness_verified": false,
+    "full_GPU_speed_verified": false,
+    "new_GPU_submitted": false
+  },
+  "remaining_gates": [
+    "actual loader masks/flags and d0 top sign source",
+    "q7 mixed int/float branch register/sync code",
+    "f2 guide virtual-Y30/31 rows and branch-specific butterfly exchanges",
+    "i1 two-component shared reuse with no next-column prefetch",
+    "new M30 CRT16bit rank/constants/masks and byte-level lane reconstruction",
+    "native/PTX resources and conservative actual operation/error graph audit"
+  ]
+}

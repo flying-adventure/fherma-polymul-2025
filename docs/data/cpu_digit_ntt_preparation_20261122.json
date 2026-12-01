@@ -1,0 +1,150 @@
+{
+  "source_sha256": "1fe2982a94b20b04224d71757420453ef08a4bd0b816ecdd58f78342abcdf216",
+  "parameters": {
+    "parameters": [
+      {
+        "p": 1125899885740033,
+        "theta": 73751784571595,
+        "omega": 791376578241553
+      },
+      {
+        "p": 1125899884036097,
+        "theta": 386293532798167,
+        "omega": 320525082394101
+      },
+      {
+        "p": 1125899883380737,
+        "theta": 103165778453332,
+        "omega": 279264981274599
+      },
+      {
+        "p": 1125899843665921,
+        "theta": 557872328109471,
+        "omega": 127042199521858
+      },
+      {
+        "p": 1125899842486273,
+        "theta": 442092436129113,
+        "omega": 1000721861839007
+      },
+      {
+        "p": 1125899831083009,
+        "theta": 139064975642885,
+        "omega": 366104709609024
+      },
+      {
+        "p": 1125899817582593,
+        "theta": 361869072886041,
+        "omega": 362418979636953
+      },
+      {
+        "p": 1125899799887873,
+        "theta": 467798909657199,
+        "omega": 671910112858430
+      },
+      {
+        "p": 1125899781406721,
+        "theta": 75115138004484,
+        "omega": 64153091649448
+      },
+      {
+        "p": 1125899762925569,
+        "theta": 415293774120683,
+        "omega": 521651705348193
+      }
+    ],
+    "conversion_h_max": 3647171804037702,
+    "conversion_h_limit": 4503599627370496,
+    "crt_bounds_pass": true,
+    "source_reference": "cpu-bench:work/cpu_engine/bound.py"
+  },
+  "small_schoolbook_cases": 70,
+  "conversion_residues": 153600,
+  "conversion_basis_bits": 1752,
+  "pointwise_residues": 266240,
+  "normalization_mutation_detected": true,
+  "full_size": {
+    "N": 65536,
+    "products": 8,
+    "threads": 12,
+    "bytes": 115343360,
+    "sha256": "8565ee3932cdb3961823f7fc02d575414b6712c0e9163737878fdd135fff6dfe",
+    "reference": "previous validated CPU output, same SHA as AMX emulation; not a fresh official oracle run"
+  },
+  "sanitizers": [
+    "ASan",
+    "UBSan"
+  ],
+  "emulation_ops_N4096": {
+    "on": {
+      "conversion": {
+        "ifma": 1146880,
+        "mem": 122888,
+        "alu": 410624,
+        "perm": 0,
+        "total_excluding_set1": 1680392,
+        "set1": 1229832
+      },
+      "pointwise": {
+        "ifma": 476160,
+        "mem": 122880,
+        "alu": 1674240,
+        "perm": 0,
+        "total_excluding_set1": 2273280,
+        "set1": 430170
+      },
+      "total": {
+        "ifma": 4914176,
+        "mem": 2148296,
+        "alu": 6968832,
+        "perm": 663552,
+        "total_excluding_set1": 14694856,
+        "set1": 4239978
+      }
+    },
+    "off": {
+      "conversion": {
+        "ifma": 983040,
+        "mem": 122888,
+        "alu": 410624,
+        "perm": 0,
+        "total_excluding_set1": 1516552,
+        "set1": 1065992
+      },
+      "pointwise": {
+        "ifma": 926720,
+        "mem": 122880,
+        "alu": 680960,
+        "perm": 0,
+        "total_excluding_set1": 1730560,
+        "set1": 194650
+      },
+      "total": {
+        "ifma": 5200896,
+        "mem": 2148296,
+        "alu": 5975552,
+        "perm": 663552,
+        "total_excluding_set1": 13988296,
+        "set1": 3840618
+      }
+    }
+  },
+  "native_static_pointwise": {
+    "ifma_on": 93,
+    "ifma_off": 181,
+    "vector_stack_operands_on": 3,
+    "vector_stack_operands_off": 14,
+    "includes_prologue": true
+  },
+  "gpu_hashes": {
+    "k_crt8": "4c27f01824cc86f263fb580da9c56ad6c8e5742ebc0be5a48598af101bdfdc3a",
+    "k_crt": "97d36e230f234ec71e8f052693652f99a90addafa240d03df7c57e32a0847c16",
+    "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+    "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+    "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+  },
+  "gpu_calculation_kernels_exact_to_hyb_d1a": 5,
+  "native_cpu_runtime_verified": false,
+  "queued": false,
+  "candidate_commit": "9bdfd20c1dc82853533563b08b8d03abc9eebb8d"
+}

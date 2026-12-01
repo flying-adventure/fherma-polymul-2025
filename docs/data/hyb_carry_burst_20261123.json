@@ -1,0 +1,153 @@
+{
+  "run": {
+    "id": "6b033212539d634995a44a4c",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.010920369,
+          "median": 0.010925102499999999,
+          "mean": 0.010925102499999999,
+          "max": 0.010929836
+        },
+        "memory_mb": {
+          "min": 21914,
+          "median": 21914,
+          "max": 21914
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43961,
+            "max": 43961
+          },
+          "gpu_power_w": {
+            "min": 475.2,
+            "max": 475.2
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 49,
+            "max": 49
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 66,
+            "max": 66
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.081627478,
+            "total": 0.163254956
+          },
+          "d2h_s": {
+            "median": 0.069314441,
+            "total": 0.138628882
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 21914,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: U r=11093 h=11071 u=11030 v=11023 r2=11146 h2=11095 u2=11019 v2=10990 n=48 T r=11875/11919 h=11834/11892 u=11774/11793 v=11775/11806 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.010929836,
+            "memory_mb": 21914,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081939539,
+              "d2h_s": 0.069143315
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.010920369,
+            "memory_mb": 21914,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081315417,
+              "d2h_s": 0.069485567
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T18:19:02.935Z",
+    "finished_at": "2026-11-22T18:24:11.022Z"
+  },
+  "analysis": {
+    "same_seed_output_sha_equal": true,
+    "note": "fherma_d2h: U r=11093 h=11071 u=11030 v=11023 r2=11146 h2=11095 u2=11019 v2=10990 n=48 T r=11875/11919 h=11834/11892 u=11774/11793 v=11775/11806 c=0/0/0/0/0/0/0",
+    "same_run_us": {
+      "r": 11093,
+      "h": 11071,
+      "u": 11030,
+      "v": 11023,
+      "r2": 11146,
+      "h2": 11095,
+      "u2": 11019,
+      "v2": 10990,
+      "n": 48
+    },
+    "eta_us": 53,
+    "adopted": false,
+    "hybrid_carry_effect_range_us": [
+      -40,
+      4
+    ],
+    "hybrid_gate_passed": false,
+    "decision": "no resolved incremental hybrid carry gain; retain 01e50ca, no additional six-seed replay",
+    "tails_note": "r=11875/11919 h=11834/11892 u=11774/11793 v=11775/11806"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "label": "bench-eight-stash",
+  "commit": "1baf8543d774caed161ba132f63ef5b91233011e",
+  "candidate_commit": "a6a16f9cb52d120080c56628b251a94169d4eecc",
+  "seeds": 3,
+  "queued_local_at": "2026-11-23T21:00:05+09:00",
+  "job_id": "6b042b8f539d634995c67068",
+  "job_created_at": "2026-11-23T12:03:27.231Z",
+  "status": "queued",
+  "reason": "stage diagnostic confirmed f2 regression 2004..2056us; isolated stash comparison has full-output and independent-review gates",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "adopted": false
+}

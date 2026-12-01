@@ -1,0 +1,985 @@
+{
+  "scope": "compatibility of pinned F/FM/Q with measured I/C; one QIC native/local arithmetic candidate, no GPU submission",
+  "observed_IC_result": {
+    "commit": "42ea3076abfcecae11d7dbbe6f147f2acce9a3b3",
+    "job": "6b043757539d634995c942a1",
+    "result_time_KST": "2026-11-23 22:22:21",
+    "all_note_correctness_fields_zero": true,
+    "n": 48,
+    "eta_us": 94,
+    "duplicate_medians_us": {
+      "S": [
+        16815,
+        16791
+      ],
+      "I": [
+        15957,
+        15963
+      ],
+      "C": [
+        17066,
+        17043
+      ],
+      "IC": [
+        15515,
+        15421
+      ]
+    },
+    "all_duplicate_difference_intervals_us": {
+      "I-S": [
+        -858,
+        -828
+      ],
+      "C-S": [
+        228,
+        275
+      ],
+      "IC-S": [
+        -1394,
+        -1276
+      ],
+      "IC-I": [
+        -542,
+        -442
+      ],
+      "interaction_IC-I-C+S": [
+        -817,
+        -670
+      ]
+    },
+    "source_files": [
+      "~/.fherma-queue/results.tsv",
+      "~/.fherma-queue/runner.log"
+    ]
+  },
+  "compatibility": {
+    "F": {
+      "variant": "F",
+      "baseline_commit": "7dd6bc1933276fa1f2a2b17d62430dcd06e4fbd0",
+      "baseline_source_sha256": "1adf0db2f8417c918144a8825d0d9daf3e9c2a01b172f69e9a5dc407090fc92b",
+      "source_sha256": "d9a3f1fca23fca464a6f627e7df656e777e0793de4dba643cf218a5c4dfd6363",
+      "input_and_CRT_transforms_commute": true,
+      "host_initialization_and_graph_source_unchanged": true,
+      "unchanged_source_sections": {
+        "k_f2": "6af57e8e26bb23762d1b6c1614226f58ac0c13cf55b962e1759d27d3acb1d140",
+        "k_i1": "a486c051f90df55931176ad6eead1dfb3032fe4145b4000fc3f86a9df29aeb58",
+        "k_crt": "32f33a81e0abb895f30ddff1fa16ad77b6ec0f91bf8aa79d6ea1589dab87036f"
+      },
+      "input_metadata_and_masks_unchanged": true,
+      "actual_primes": [
+        1070727169,
+        1065484289,
+        1062862849,
+        1060765697,
+        1048707073,
+        1034813441,
+        1015283713,
+        1010565121,
+        999161857,
+        985661441,
+        958922753,
+        924844033,
+        922877953,
+        911081473,
+        899678209,
+        2147352577
+      ],
+      "max_prime_bits": 31,
+      "actual_CRT_masks": [
+        126979,
+        114691,
+        114691,
+        114703,
+        114703,
+        65551,
+        65599,
+        65599,
+        65596,
+        65596,
+        65788,
+        65776,
+        65776,
+        66544,
+        66544,
+        66496,
+        66496,
+        69568,
+        69376,
+        69376,
+        81664,
+        81664,
+        80896,
+        130048,
+        130048,
+        126976,
+        126976,
+        126976
+      ],
+      "actual_CRT_masks_sha256": "7c0bc5c13f5e980991cf27b866293ce4ed4ad4190af48a0c5315f3ce6b42533b",
+      "actual_initialization_tables_sha256": "3366dd599b1932661c6c3ab5eea9d8e4b9acfdb4d360ef6593762a5f967075a7",
+      "baseline_schedule": {
+        "warps": [
+          {
+            "warp": 0,
+            "ntiles": [
+              4,
+              17,
+              12,
+              26
+            ],
+            "mma": 24,
+            "A_LDS64": 34,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 1,
+            "ntiles": [
+              6,
+              20,
+              15,
+              27
+            ],
+            "mma": 24,
+            "A_LDS64": 34,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 2,
+            "ntiles": [
+              7,
+              21,
+              16
+            ],
+            "mma": 19,
+            "A_LDS64": 30,
+            "B_fragment_u32_registers": 38,
+            "accumulator_u32_registers": 12
+          },
+          {
+            "warp": 3,
+            "ntiles": [
+              10,
+              23,
+              18
+            ],
+            "mma": 19,
+            "A_LDS64": 30,
+            "B_fragment_u32_registers": 38,
+            "accumulator_u32_registers": 12
+          },
+          {
+            "warp": 4,
+            "ntiles": [
+              0,
+              13,
+              24,
+              19
+            ],
+            "mma": 26,
+            "A_LDS64": 30,
+            "B_fragment_u32_registers": 52,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 5,
+            "ntiles": [
+              3,
+              14,
+              1,
+              8
+            ],
+            "mma": 24,
+            "A_LDS64": 26,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 6,
+            "ntiles": [
+              2,
+              9,
+              22
+            ],
+            "mma": 15,
+            "A_LDS64": 26,
+            "B_fragment_u32_registers": 30,
+            "accumulator_u32_registers": 12
+          },
+          {
+            "warp": 7,
+            "ntiles": [
+              5,
+              11,
+              25
+            ],
+            "mma": 15,
+            "A_LDS64": 26,
+            "B_fragment_u32_registers": 30,
+            "accumulator_u32_registers": 12
+          }
+        ],
+        "mma_total": 166,
+        "A_LDS64_total": 236,
+        "mma_per_subpartition": [
+          50,
+          48,
+          34,
+          34
+        ],
+        "unique_output_u64_words": 896
+      },
+      "composed_schedule": {
+        "warps": [
+          {
+            "warp": 0,
+            "ntiles": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "mma": 24,
+            "A_LDS64": 18,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 1,
+            "ntiles": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "mma": 22,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 44,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 2,
+            "ntiles": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "mma": 26,
+            "A_LDS64": 18,
+            "B_fragment_u32_registers": 52,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 3,
+            "ntiles": [
+              20,
+              21,
+              22,
+              23
+            ],
+            "mma": 26,
+            "A_LDS64": 18,
+            "B_fragment_u32_registers": 52,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 4,
+            "ntiles": [
+              16,
+              17,
+              18,
+              19
+            ],
+            "mma": 22,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 44,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 5,
+            "ntiles": [
+              12,
+              13,
+              14,
+              15
+            ],
+            "mma": 24,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 6,
+            "ntiles": [
+              24,
+              25
+            ],
+            "mma": 12,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 24,
+            "accumulator_u32_registers": 8
+          },
+          {
+            "warp": 7,
+            "ntiles": [
+              26,
+              27
+            ],
+            "mma": 10,
+            "A_LDS64": 10,
+            "B_fragment_u32_registers": 20,
+            "accumulator_u32_registers": 8
+          }
+        ],
+        "mma_total": 166,
+        "A_LDS64_total": 120,
+        "mma_per_subpartition": [
+          46,
+          46,
+          38,
+          36
+        ],
+        "unique_output_u64_words": 896
+      },
+      "cv_mod_quotient_error_upper_bound": 0.02804529855693966,
+      "cv_mod_output_over_p_interval": [
+        0.47195470144306034,
+        1.5280452985569397
+      ],
+      "p31_spatial_safe_helpers_unchanged": true,
+      "theta_lambda_normalization_and_pointwise_unchanged": true,
+      "native_compiled": false,
+      "GPU_correctness_verified": false,
+      "GPU_speed_verified": false
+    },
+    "FM": {
+      "variant": "FM",
+      "baseline_commit": "91f2a01ca715f06199e93a90aabf86c207d61461",
+      "baseline_source_sha256": "93f810c0892971fa9391e82c1c1a7895b993de01253159efa6166666dac6cc63",
+      "source_sha256": "63edb9f4b349004da9fa19b9805c46ad73296158649b0d7fd3d3563f35598c1b",
+      "input_and_CRT_transforms_commute": true,
+      "host_initialization_and_graph_source_unchanged": true,
+      "unchanged_source_sections": {
+        "k_f2": "1596db331fa3aa1f4edfd5abcf1adab45d7207ca647d9ef9f20ccc47c4ae6b1f",
+        "k_i1": "67160a3f8ff13ddad4ce23acd8045f333f2175dd17c5e4304f5e50e3c544d9fa",
+        "k_crt": "32f33a81e0abb895f30ddff1fa16ad77b6ec0f91bf8aa79d6ea1589dab87036f"
+      },
+      "input_metadata_and_masks_unchanged": true,
+      "actual_primes": [
+        1070727169,
+        1065484289,
+        1062862849,
+        1060765697,
+        1048707073,
+        1034813441,
+        1015283713,
+        1010565121,
+        999161857,
+        985661441,
+        958922753,
+        924844033,
+        922877953,
+        911081473,
+        899678209,
+        2147352577
+      ],
+      "max_prime_bits": 31,
+      "actual_CRT_masks": [
+        126979,
+        114691,
+        114691,
+        114703,
+        114703,
+        65551,
+        65599,
+        65599,
+        65596,
+        65596,
+        65788,
+        65776,
+        65776,
+        66544,
+        66544,
+        66496,
+        66496,
+        69568,
+        69376,
+        69376,
+        81664,
+        81664,
+        80896,
+        130048,
+        130048,
+        126976,
+        126976,
+        126976
+      ],
+      "actual_CRT_masks_sha256": "7c0bc5c13f5e980991cf27b866293ce4ed4ad4190af48a0c5315f3ce6b42533b",
+      "actual_initialization_tables_sha256": "3366dd599b1932661c6c3ab5eea9d8e4b9acfdb4d360ef6593762a5f967075a7",
+      "baseline_schedule": {
+        "warps": [
+          {
+            "warp": 0,
+            "ntiles": [
+              4,
+              17,
+              12,
+              26
+            ],
+            "mma": 24,
+            "A_LDS64": 34,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 1,
+            "ntiles": [
+              6,
+              20,
+              15,
+              27
+            ],
+            "mma": 24,
+            "A_LDS64": 34,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 2,
+            "ntiles": [
+              7,
+              21,
+              16
+            ],
+            "mma": 19,
+            "A_LDS64": 30,
+            "B_fragment_u32_registers": 38,
+            "accumulator_u32_registers": 12
+          },
+          {
+            "warp": 3,
+            "ntiles": [
+              10,
+              23,
+              18
+            ],
+            "mma": 19,
+            "A_LDS64": 30,
+            "B_fragment_u32_registers": 38,
+            "accumulator_u32_registers": 12
+          },
+          {
+            "warp": 4,
+            "ntiles": [
+              0,
+              13,
+              24,
+              19
+            ],
+            "mma": 26,
+            "A_LDS64": 30,
+            "B_fragment_u32_registers": 52,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 5,
+            "ntiles": [
+              3,
+              14,
+              1,
+              8
+            ],
+            "mma": 24,
+            "A_LDS64": 26,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 6,
+            "ntiles": [
+              2,
+              9,
+              22
+            ],
+            "mma": 15,
+            "A_LDS64": 26,
+            "B_fragment_u32_registers": 30,
+            "accumulator_u32_registers": 12
+          },
+          {
+            "warp": 7,
+            "ntiles": [
+              5,
+              11,
+              25
+            ],
+            "mma": 15,
+            "A_LDS64": 26,
+            "B_fragment_u32_registers": 30,
+            "accumulator_u32_registers": 12
+          }
+        ],
+        "mma_total": 166,
+        "A_LDS64_total": 236,
+        "mma_per_subpartition": [
+          50,
+          48,
+          34,
+          34
+        ],
+        "unique_output_u64_words": 896
+      },
+      "composed_schedule": {
+        "warps": [
+          {
+            "warp": 0,
+            "ntiles": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "mma": 24,
+            "A_LDS64": 18,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 1,
+            "ntiles": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "mma": 22,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 44,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 2,
+            "ntiles": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "mma": 26,
+            "A_LDS64": 18,
+            "B_fragment_u32_registers": 52,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 3,
+            "ntiles": [
+              20,
+              21,
+              22,
+              23
+            ],
+            "mma": 26,
+            "A_LDS64": 18,
+            "B_fragment_u32_registers": 52,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 4,
+            "ntiles": [
+              16,
+              17,
+              18,
+              19
+            ],
+            "mma": 22,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 44,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 5,
+            "ntiles": [
+              12,
+              13,
+              14,
+              15
+            ],
+            "mma": 24,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 6,
+            "ntiles": [
+              24,
+              25
+            ],
+            "mma": 12,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 24,
+            "accumulator_u32_registers": 8
+          },
+          {
+            "warp": 7,
+            "ntiles": [
+              26,
+              27
+            ],
+            "mma": 10,
+            "A_LDS64": 10,
+            "B_fragment_u32_registers": 20,
+            "accumulator_u32_registers": 8
+          }
+        ],
+        "mma_total": 166,
+        "A_LDS64_total": 120,
+        "mma_per_subpartition": [
+          46,
+          46,
+          38,
+          36
+        ],
+        "unique_output_u64_words": 896
+      },
+      "cv_mod_quotient_error_upper_bound": 0.02804529855693966,
+      "cv_mod_output_over_p_interval": [
+        0.47195470144306034,
+        1.5280452985569397
+      ],
+      "p31_spatial_safe_helpers_unchanged": true,
+      "theta_lambda_normalization_and_pointwise_unchanged": true,
+      "native_compiled": false,
+      "GPU_correctness_verified": false,
+      "GPU_speed_verified": false
+    },
+    "Q": {
+      "variant": "Q",
+      "baseline_commit": "631c6a1252ae5741d5f527ce2234cae987ae7afd",
+      "baseline_source_sha256": "a5c5c75b5d0ba7442abb4575db3ef95c339362bfa931f256d710064028659788",
+      "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+      "input_and_CRT_transforms_commute": true,
+      "host_initialization_and_graph_source_unchanged": true,
+      "unchanged_source_sections": {
+        "k_f2": "d2f9a0896a7b52338f8bb735e1a9741d22e3557fbc7fc7a473e0d72b04ed1dd5",
+        "k_i1": "0edf3171315fca39d7967ecc89f6e8e7877e8fa23ec3835b6f898d4790716f8d",
+        "k_crt": "32f33a81e0abb895f30ddff1fa16ad77b6ec0f91bf8aa79d6ea1589dab87036f"
+      },
+      "input_metadata_and_masks_unchanged": true,
+      "actual_primes": [
+        1071513601,
+        1070727169,
+        1065484289,
+        1062862849,
+        1060765697,
+        1048707073,
+        1043464193,
+        1042415617,
+        1038745601,
+        1036779521,
+        1034813441,
+        1032192001,
+        1026162689,
+        1016463361,
+        1015283713,
+        1010565121
+      ],
+      "max_prime_bits": 30,
+      "actual_CRT_masks": [
+        126979,
+        114691,
+        114691,
+        114703,
+        114703,
+        65551,
+        65599,
+        65599,
+        65596,
+        65596,
+        65788,
+        65776,
+        65776,
+        66544,
+        66544,
+        66496,
+        66496,
+        69568,
+        69376,
+        69376,
+        81664,
+        81664,
+        80896,
+        130048,
+        130048,
+        126976,
+        126976,
+        126976
+      ],
+      "actual_CRT_masks_sha256": "7c0bc5c13f5e980991cf27b866293ce4ed4ad4190af48a0c5315f3ce6b42533b",
+      "actual_initialization_tables_sha256": "9cd5ca88268477533264b44176c6ae4e0572801e758815f3e2fa7c0489d77d40",
+      "baseline_schedule": {
+        "warps": [
+          {
+            "warp": 0,
+            "ntiles": [
+              4,
+              17,
+              12,
+              26
+            ],
+            "mma": 24,
+            "A_LDS64": 34,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 1,
+            "ntiles": [
+              6,
+              20,
+              15,
+              27
+            ],
+            "mma": 24,
+            "A_LDS64": 34,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 2,
+            "ntiles": [
+              7,
+              21,
+              16
+            ],
+            "mma": 19,
+            "A_LDS64": 30,
+            "B_fragment_u32_registers": 38,
+            "accumulator_u32_registers": 12
+          },
+          {
+            "warp": 3,
+            "ntiles": [
+              10,
+              23,
+              18
+            ],
+            "mma": 19,
+            "A_LDS64": 30,
+            "B_fragment_u32_registers": 38,
+            "accumulator_u32_registers": 12
+          },
+          {
+            "warp": 4,
+            "ntiles": [
+              0,
+              13,
+              24,
+              19
+            ],
+            "mma": 26,
+            "A_LDS64": 30,
+            "B_fragment_u32_registers": 52,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 5,
+            "ntiles": [
+              3,
+              14,
+              1,
+              8
+            ],
+            "mma": 24,
+            "A_LDS64": 26,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 6,
+            "ntiles": [
+              2,
+              9,
+              22
+            ],
+            "mma": 15,
+            "A_LDS64": 26,
+            "B_fragment_u32_registers": 30,
+            "accumulator_u32_registers": 12
+          },
+          {
+            "warp": 7,
+            "ntiles": [
+              5,
+              11,
+              25
+            ],
+            "mma": 15,
+            "A_LDS64": 26,
+            "B_fragment_u32_registers": 30,
+            "accumulator_u32_registers": 12
+          }
+        ],
+        "mma_total": 166,
+        "A_LDS64_total": 236,
+        "mma_per_subpartition": [
+          50,
+          48,
+          34,
+          34
+        ],
+        "unique_output_u64_words": 896
+      },
+      "composed_schedule": {
+        "warps": [
+          {
+            "warp": 0,
+            "ntiles": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "mma": 24,
+            "A_LDS64": 18,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 1,
+            "ntiles": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "mma": 22,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 44,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 2,
+            "ntiles": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "mma": 26,
+            "A_LDS64": 18,
+            "B_fragment_u32_registers": 52,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 3,
+            "ntiles": [
+              20,
+              21,
+              22,
+              23
+            ],
+            "mma": 26,
+            "A_LDS64": 18,
+            "B_fragment_u32_registers": 52,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 4,
+            "ntiles": [
+              16,
+              17,
+              18,
+              19
+            ],
+            "mma": 22,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 44,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 5,
+            "ntiles": [
+              12,
+              13,
+              14,
+              15
+            ],
+            "mma": 24,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 48,
+            "accumulator_u32_registers": 16
+          },
+          {
+            "warp": 6,
+            "ntiles": [
+              24,
+              25
+            ],
+            "mma": 12,
+            "A_LDS64": 14,
+            "B_fragment_u32_registers": 24,
+            "accumulator_u32_registers": 8
+          },
+          {
+            "warp": 7,
+            "ntiles": [
+              26,
+              27
+            ],
+            "mma": 10,
+            "A_LDS64": 10,
+            "B_fragment_u32_registers": 20,
+            "accumulator_u32_registers": 8
+          }
+        ],
+        "mma_total": 166,
+        "A_LDS64_total": 120,
+        "mma_per_subpartition": [
+          46,
+          46,
+          38,
+          36
+        ],
+        "unique_output_u64_words": 896
+      },
+      "cv_mod_quotient_error_upper_bound": 0.024967954515993786,
+      "cv_mod_output_over_p_interval": [
+        0.47503204548400624,
+        1.5249679545159938
+      ],
+      "p31_spatial_safe_helpers_unchanged": false,
+      "theta_lambda_normalization_and_pointwise_unchanged": true,
+      "native_compiled": false,
+      "GPU_correctness_verified": false,
+      "GPU_speed_verified": false
+    }
+  },
+  "local_candidate": {
+    "variant": "QIC",
+    "artifact": "/tmp/fherma-eight-qic-20261123",
+    "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+    "native_report": "docs/data/eight_digit_ic_composition_q_build_20261123.json",
+    "verification_report": "docs/data/eight_digit_ic_composition_q_verification_20261123.json",
+    "all_local_gates_passed": true,
+    "independent_review_completed": false,
+    "existing_Q_A_traffic_bytes_per128products": 8589934592,
+    "existing_Q_logical_spill_bytes_per128products": 1073741824,
+    "f2_stack_bytes": 32
+  },
+  "FIC_FMIC_native_built": false,
+  "selection": "QIC ready forindependentreview; choose atmostoneFICorFMIC afterpendingF/FMmeasurement, noadditive speed prediction",
+  "owned_files_sha256": {
+    "work/eight_digit/combine_ic_generate.py": "a2a48da37d9ba85ce6aced243266afc6ba3b836051d697cab9958221be91cf00",
+    "work/eight_digit/combine_ic_build.py": "98aa2266e7fcc252e13344293a64f1ed9f0afccae9ab653ef79026cd5f996901",
+    "work/eight_digit/combine_ic_verify.py": "7f32b91e40d02da11dabc6f9e9b081179b25257770972f18fe522b29901645a7",
+    "docs/eight_digit_ic_composition_20261123.md": "f7075ab9e6f771fe9148cce002789a4a16df718a069c356ece2b49a50a450d58"
+  },
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "new_GPU_submitted": false,
+  "committed_by_this_agent": false,
+  "adopted": false
+}

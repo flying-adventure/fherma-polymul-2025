@@ -1,0 +1,11 @@
+{
+  "source_sha256": "96a2af8d65add5032c6cc01e6483d8abe67dc89d466a84ca4173c5d6d0d68de3",
+  "extracted_cpp_sha256": "c734139419e4cfb67f85e062964403b98e835c94fd89e251a0bcf0625b11897d",
+  "bit_identical_vectors_vs_original_ntt16": 31744,
+  "all_prime_quad_lane_positions": 992,
+  "T0_vector_calls_per_transform": 7,
+  "ASan_UBSan": "pass",
+  "wrong_table_index_mutant_detected": true,
+  "scope": "Actual staged transform and global table address expressions on CPU; empty compiler dependency omitted; not GPU scheduling or lane emulation.",
+  "GPU_correctness_verified": false
+}

@@ -1,0 +1,15 @@
+{
+  "label": "bench-digit-six",
+  "commit": "b7f4e5a4f1a4ae1e55a9ab02dc07e43ed8c9f9a5",
+  "candidate_commits": {
+    "bench-digit-six": "b7f4e5a4f1a4ae1e55a9ab02dc07e43ed8c9f9a5",
+    "candidate-digit-six-f2": "4c6c2ae25a1d9d318b7fac3fa2ab221d2424784a",
+    "candidate-digit-six-force": "94cf27eb9ce631ac4c7000de655940707157e0a0"
+  },
+  "enqueued_at": "2026-11-23T13:58:14.100422+09:00",
+  "seeds": 3,
+  "remote_hashes_verified": true,
+  "existing_runner_used": true,
+  "adopted": false,
+  "reason": "Existing weighted eight-product implementation was correct but unresolved in two controlled comparisons; bound repair enables reduced multiplications with different instruction costs, now directly measured."
+}

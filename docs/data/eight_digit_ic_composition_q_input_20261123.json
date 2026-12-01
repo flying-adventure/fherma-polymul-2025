@@ -1,0 +1,13 @@
+{
+  "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+  "actual_helper_Cpp_ASan_UBSan": "cases=5847 packed_words=374208 load_words=374208 all_pass",
+  "all1747_input_basis_bits": true,
+  "independent_bit_layout_oracle": true,
+  "old_and_new_helper_word_exact": true,
+  "allowed_input_indices": "0..54",
+  "new_raw_loads_per_coefficient": 64,
+  "old_raw_loads_plus_top_sign": 65,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "scope": "actual helper scalar/warp-emulated word equality and independent bit positions; no GPU scheduling validation"
+}

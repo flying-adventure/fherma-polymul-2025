@@ -1,0 +1,303 @@
+{
+  "source_sha256": {
+    "pre": "174b69d83f3f7a758adf618e9c1df623e8f0137b1a72073d5c2375bf9a26ec57",
+    "f2": "193f20f6cb50dab0d5bc0ae85f0df8ea25c61163ddbe8bc5163e277f900f86ee"
+  },
+  "math_cpp_sha256": "6e525e396db86a87f25b995074097c924b50dd48fe398be387bb587e25311767",
+  "ASan_UBSan": "pass",
+  "prime_interval_proofs": [
+    {
+      "p": 1071513601,
+      "largest_sum_operand": 4286054402,
+      "largest_product_of_sums": 18370262336903577604,
+      "largest_plus_or_cross_input": 9185131168451788802,
+      "minus_input_min": 9550289288298495,
+      "minus_input_max": 9194681457740087297,
+      "REDC_limit": 13806347620542578688
+    },
+    {
+      "p": 1070727169,
+      "largest_sum_operand": 4282908674,
+      "largest_product_of_sums": 18343306709824438276,
+      "largest_plus_or_cross_input": 9171653354912219138,
+      "minus_input_min": 12911496337555455,
+      "minus_input_max": 9184564851249774593,
+      "REDC_limit": 13796214521380995072
+    },
+    {
+      "p": 1065484289,
+      "largest_sum_operand": 4261937154,
+      "largest_product_of_sums": 18164108304645619716,
+      "largest_plus_or_cross_input": 9082054152322809858,
+      "minus_input_min": 35193099495407615,
+      "minus_input_max": 9117247251818217473,
+      "REDC_limit": 13728660526970437632
+    },
+    {
+      "p": 1062862849,
+      "largest_sum_operand": 4251451394,
+      "largest_product_of_sums": 18074838955544543236,
+      "largest_plus_or_cross_input": 9037419477772271618,
+      "minus_input_min": 46251437702250495,
+      "minus_input_max": 9083670915474522113,
+      "REDC_limit": 13694883529765158912
+    },
+    {
+      "p": 1060765697,
+      "largest_sum_operand": 4243062786,
+      "largest_product_of_sums": 18003581805938081796,
+      "largest_plus_or_cross_input": 9001790902969040898,
+      "minus_input_min": 55058525849124863,
+      "minus_input_max": 9056849428818165761,
+      "REDC_limit": 13667861932000935936
+    },
+    {
+      "p": 1048707073,
+      "largest_sum_operand": 4194828290,
+      "largest_product_of_sums": 17596584382584324100,
+      "largest_plus_or_cross_input": 8798292191292162050,
+      "minus_input_min": 105016485972803583,
+      "minus_input_max": 8903308677264965633,
+      "REDC_limit": 13512487744856653824
+    },
+    {
+      "p": 1043464193,
+      "largest_sum_operand": 4173856770,
+      "largest_product_of_sums": 17421080336474832900,
+      "largest_plus_or_cross_input": 8710540168237416450,
+      "minus_input_min": 126374499363323903,
+      "minus_input_max": 8836914667600740353,
+      "REDC_limit": 13444933750446096384
+    },
+    {
+      "p": 1042415617,
+      "largest_sum_operand": 4169662466,
+      "largest_product_of_sums": 17386085080369201156,
+      "largest_plus_or_cross_input": 8693042540184600578,
+      "minus_input_min": 130619713762361343,
+      "minus_input_max": 8823662253946961921,
+      "REDC_limit": 13431422951563984896
+    },
+    {
+      "p": 1038745601,
+      "largest_sum_operand": 4154982402,
+      "largest_product_of_sums": 17263878760929689604,
+      "largest_plus_or_cross_input": 8631939380464844802,
+      "minus_input_min": 145408694926442495,
+      "minus_input_max": 8777348075391287297,
+      "REDC_limit": 13384135155476594688
+    },
+    {
+      "p": 1036779521,
+      "largest_sum_operand": 4147118082,
+      "largest_product_of_sums": 17198588386051358724,
+      "largest_plus_or_cross_input": 8599294193025679362,
+      "minus_input_min": 153287039344705535,
+      "minus_input_max": 8752581232370384897,
+      "REDC_limit": 13358802407572635648
+    },
+    {
+      "p": 1034813441,
+      "largest_sum_operand": 4139253762,
+      "largest_product_of_sums": 17133421706231152644,
+      "largest_plus_or_cross_input": 8566710853115576322,
+      "minus_input_min": 161134459998437375,
+      "minus_input_max": 8727845313114013697,
+      "REDC_limit": 13333469659668676608
+    },
+    {
+      "p": 1032192001,
+      "largest_sum_operand": 4128768002,
+      "largest_product_of_sums": 17046725214339072004,
+      "largest_plus_or_cross_input": 8523362607169536002,
+      "minus_input_min": 171549583903031295,
+      "minus_input_max": 8694912191072567297,
+      "REDC_limit": 13299692662463397888
+    },
+    {
+      "p": 1026162689,
+      "largest_sum_operand": 4104650754,
+      "largest_product_of_sums": 16848157812312768516,
+      "largest_plus_or_cross_input": 8424078906156384258,
+      "minus_input_min": 195295736552226815,
+      "minus_input_max": 8619374642708611073,
+      "REDC_limit": 13222005568891256832
+    },
+    {
+      "p": 1016463361,
+      "largest_sum_operand": 4065853442,
+      "largest_product_of_sums": 16531164211823247364,
+      "largest_plus_or_cross_input": 8265582105911623682,
+      "minus_input_min": 232885840121430015,
+      "minus_input_max": 8498467946033053697,
+      "REDC_limit": 13097030679231725568
+    },
+    {
+      "p": 1015283713,
+      "largest_sum_operand": 4061134850,
+      "largest_product_of_sums": 16492816269884522500,
+      "largest_plus_or_cross_input": 8246408134942261250,
+      "minus_input_min": 237406276025319423,
+      "minus_input_max": 8483814410967580673,
+      "REDC_limit": 13081831030489350144
+    },
+    {
+      "p": 1010565121,
+      "largest_sum_operand": 4042260482,
+      "largest_product_of_sums": 16339869804338872324,
+      "largest_plus_or_cross_input": 8169934902169436162,
+      "minus_input_min": 255376694088564735,
+      "minus_input_max": 8425311596258000897,
+      "REDC_limit": 13021032435519848448
+    },
+    {
+      "p": 1006108673,
+      "largest_sum_operand": 4024434690,
+      "largest_product_of_sums": 16196074574075396100,
+      "largest_plus_or_cross_input": 8098037287037698050,
+      "minus_input_min": 272185203238109183,
+      "minus_input_max": 8370222490275807233,
+      "REDC_limit": 12963611540270874624
+    },
+    {
+      "p": 999161857,
+      "largest_sum_operand": 3996647426,
+      "largest_product_of_sums": 15973190647752425476,
+      "largest_plus_or_cross_input": 7986595323876212738,
+      "minus_input_min": 298069837287522303,
+      "minus_input_max": 8284665161163735041,
+      "REDC_limit": 12874102497676886016
+    },
+    {
+      "p": 988938241,
+      "largest_sum_operand": 3955752962,
+      "largest_product_of_sums": 15647981496371773444,
+      "largest_plus_or_cross_input": 7823990748185886722,
+      "minus_input_min": 335462028765822975,
+      "minus_input_max": 8159452776951709697,
+      "REDC_limit": 12742372208576299008
+    },
+    {
+      "p": 985661441,
+      "largest_sum_operand": 3942645762,
+      "largest_product_of_sums": 15544455604616560644,
+      "largest_plus_or_cross_input": 7772227802308280322,
+      "minus_input_min": 347269752869093375,
+      "minus_input_max": 8119497555177373697,
+      "REDC_limit": 12700150962069700608
+    },
+    {
+      "p": 985006081,
+      "largest_sum_operand": 3940024322,
+      "largest_product_of_sums": 15523791657951559684,
+      "largest_plus_or_cross_input": 7761895828975779842,
+      "minus_input_min": 349620989768237055,
+      "minus_input_max": 8111516818744016897,
+      "REDC_limit": 12691706712768380928
+    },
+    {
+      "p": 971243521,
+      "largest_sum_operand": 3884974082,
+      "largest_product_of_sums": 15093023617811742724,
+      "largest_plus_or_cross_input": 7546511808905871362,
+      "minus_input_min": 398203254693953535,
+      "minus_input_max": 7944715063599824897,
+      "REDC_limit": 12514377477440667648
+    },
+    {
+      "p": 958922753,
+      "largest_sum_operand": 3835691010,
+      "largest_product_of_sums": 14712525524194820100,
+      "largest_plus_or_cross_input": 7356262762097410050,
+      "minus_input_min": 440410482476580863,
+      "minus_input_max": 7796673244573990913,
+      "REDC_limit": 12355625590575857664
+    },
+    {
+      "p": 958136321,
+      "largest_sum_operand": 3832545282,
+      "largest_product_of_sums": 14688403338580459524,
+      "largest_plus_or_cross_input": 7344201669290229762,
+      "minus_input_min": 443063329159643135,
+      "minus_input_max": 7787264998449872897,
+      "REDC_limit": 12345492491414274048
+    },
+    {
+      "p": 942800897,
+      "largest_sum_operand": 3771203586,
+      "largest_product_of_sums": 14221976487059259396,
+      "largest_plus_or_cross_input": 7110988243529629698,
+      "minus_input_min": 493804897489649663,
+      "minus_input_max": 7604793141019279361,
+      "REDC_limit": 12147897057763393536
+    },
+    {
+      "p": 929955841,
+      "largest_sum_operand": 3719823362,
+      "largest_product_of_sums": 13837085844480983044,
+      "largest_plus_or_cross_input": 6918542922240491522,
+      "minus_input_min": 534858462698930175,
+      "minus_input_max": 7453401384939421697,
+      "REDC_limit": 11982389771457527808
+    },
+    {
+      "p": 924844033,
+      "largest_sum_operand": 3699376130,
+      "largest_product_of_sums": 13685383751213776900,
+      "largest_plus_or_cross_input": 6842691875606888450,
+      "minus_input_min": 550828937832300543,
+      "minus_input_max": 7393520813439188993,
+      "REDC_limit": 11916524626907234304
+    },
+    {
+      "p": 922877953,
+      "largest_sum_operand": 3691511810,
+      "largest_product_of_sums": 13627259443369476100,
+      "largest_plus_or_cross_input": 6813629721684738050,
+      "minus_input_min": 556915765492056063,
+      "minus_input_max": 7370545487176794113,
+      "REDC_limit": 11891191879003275264
+    },
+    {
+      "p": 912130049,
+      "largest_sum_operand": 3648520194,
+      "largest_product_of_sums": 13311699606025797636,
+      "largest_plus_or_cross_input": 6655849803012898818,
+      "minus_input_min": 589643828647428095,
+      "minus_input_max": 7245493631660326913,
+      "REDC_limit": 11752706190461632512
+    },
+    {
+      "p": 911081473,
+      "largest_sum_operand": 3644325890,
+      "largest_product_of_sums": 13281111192524292100,
+      "largest_plus_or_cross_input": 6640555596262146050,
+      "minus_input_min": 592787332395433983,
+      "minus_input_max": 7233342928657580033,
+      "REDC_limit": 11739195391579521024
+    },
+    {
+      "p": 909377537,
+      "largest_sum_operand": 3637510146,
+      "largest_product_of_sums": 13231480062252941316,
+      "largest_plus_or_cross_input": 6615740031126470658,
+      "minus_input_min": 597876765568794623,
+      "minus_input_max": 7213616796695265281,
+      "REDC_limit": 11717240343396089856
+    }
+  ],
+  "pointwise_vectors": 19840,
+  "weighted_GS_vectors": 744,
+  "small_full_N": 16,
+  "small_full_polynomial_pairs": 12,
+  "small_full_outputs_both_placements": 384,
+  "scope": "actual pointwise and GS arithmetic; small-N transform model and exact CRT; GPU mapping/synchronization not covered",
+  "GPU_correctness_verified": false,
+  "additional_boundary_vectors": 47616,
+  "missing_s0_reduction_mutant_detected": true,
+  "mutant_exit_code": -6,
+  "proof": "Inputs s,t,u,v<2p; x,y<4p\u00b2; z<16p\u00b2<2^64; REDC inputs x+y,z-x-y,pR+x-y<2pR.",
+  "parent_change": "Two additional reductions of s0/s1 versus the eight-product implementation; six products replace eight.",
+  "force_products": true,
+  "GPU_speed_verified": false
+}

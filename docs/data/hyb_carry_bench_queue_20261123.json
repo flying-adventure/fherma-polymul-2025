@@ -1,0 +1,9 @@
+{
+  "label": "bench-hyb-carry",
+  "commit": "1b9a2e4c6ac61be13cd94aa7776b7910f918a24e",
+  "enqueued_at_KST": "2026-11-23T02:43:47",
+  "mine_remote_hash_verified": true,
+  "enqueue_receipt": "queued: bench-hyb-carry\t1b9a2e4c6ac61be13cd94aa7776b7910f918a24e",
+  "runner_restarted": false,
+  "adopted": false
+}

@@ -1,0 +1,15 @@
+{
+  "source_sha256": "3c27d96ff29229fd6e42128deeb4fa1c12118632b77e20a46897fc431c1b7155",
+  "packed_modular_cases": 33536,
+  "loader_unique_words": 8192,
+  "ldmatrix_register_words_checked": 8192,
+  "ldmatrix_128B_bank_multiplicity": 1,
+  "fixed128_conv_jobs": 16384,
+  "CRT_unique_loaded_words_per_tile": 2048,
+  "CRT_rank_bytes_per_tile": 128,
+  "all_input_source_words_within_55_words": true,
+  "full_warp_shuffle_calls_before_digit_branches": true,
+  "source_bound_PDL_and_ring_barrier_checks": "pass",
+  "GPU_correctness_verified": false,
+  "scope": "source-bound scalar address and partial ordering model; not GPU race sanitizer"
+}

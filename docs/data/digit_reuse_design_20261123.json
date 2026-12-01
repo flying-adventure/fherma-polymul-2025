@@ -1,0 +1,15 @@
+{
+  "phase": "design_only",
+  "parent": "9b09eb5b3edfd656e97e34c7d7d936ec4f37256d",
+  "first_digit_temporary_per_prime_quad_bytes": 4096,
+  "first_digit_temporary_all_quads_bytes": 32768,
+  "difference_temporary_bytes": 32768,
+  "available_current_input_slot_bytes": 32768,
+  "extra_shared_bytes_in_design": 0,
+  "constant_tables_per_operand_bytes": {
+    "current": 49152,
+    "proposed": 32768
+  },
+  "conversion_MMA_work_relative_to_parent": 0.5,
+  "scope": "buffer capacity and operation schedule accounting only; CUDA generation, race analysis, compile and GPU speed unverified"
+}

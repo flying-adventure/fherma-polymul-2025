@@ -1,0 +1,174 @@
+{
+  "commit": "392e614f87be1fed554eed2807f7da7579612f5f",
+  "label": "bench-digit-reuse-resident",
+  "job_id": "6b03c761539d634995b66752",
+  "run": {
+    "id": "6b03c9d6539d634995b6d905",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011848763,
+          "median": 0.011861001999999999,
+          "mean": 0.011861001999999999,
+          "max": 0.011873241
+        },
+        "memory_mb": {
+          "min": 19669.8,
+          "median": 19669.8,
+          "max": 19669.8
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43947,
+            "max": 43947
+          },
+          "gpu_power_w": {
+            "min": 477.9,
+            "max": 477.9
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 67,
+            "max": 67
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 71,
+            "max": 71
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0821637145,
+            "total": 0.164327429
+          },
+          "d2h_s": {
+            "median": 0.070969802,
+            "total": 0.141939604
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19669.8,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U r=11168 h=11919 l=12379 f=11195 r2=11194 h2=11899 l2=12528 f2=11191 n=48 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011848763,
+            "memory_mb": 19669.8,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.08170063,
+              "d2h_s": 0.070450361
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011873241,
+            "memory_mb": 19669.8,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082626799,
+              "d2h_s": 0.071489243
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T05:06:32.687Z",
+    "finished_at": "2026-11-23T05:11:51.673Z"
+  },
+  "normal_output_shas_match_reference": true,
+  "extremes_and_oracles_all_zero": true,
+  "burst_us": {
+    "r": 11168,
+    "h": 11919,
+    "l": 12379,
+    "f": 11195,
+    "r2": 11194,
+    "h2": 11899,
+    "l2": 12528,
+    "f2": 11191
+  },
+  "duplicate_eta_us": 149,
+  "comparison": {
+    "h": {
+      "range_vs_reference_us": [
+        705,
+        751
+      ],
+      "passes_gain_gate": false
+    },
+    "l": {
+      "range_vs_reference_us": [
+        1185,
+        1360
+      ],
+      "passes_gain_gate": false
+    },
+    "f": {
+      "range_vs_reference_us": [
+        -3,
+        27
+      ],
+      "passes_gain_gate": false
+    }
+  },
+  "resident_vs_late_us": [
+    -629,
+    -460
+  ],
+  "resident_improves_late_beyond_eta": true,
+  "interpretation": "T4 residency plus late slot index improves this reuse implementation by 460-629us, but it remains 705-751us slower than the reference. Do not attribute the full effect to cache alone; no unchanged candidate rescoring."
+}

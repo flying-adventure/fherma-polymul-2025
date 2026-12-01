@@ -1,0 +1,159 @@
+{
+  "label": "bench-crt-seven",
+  "commit": "3b0fb4f6c7f756f3bc6c206b77d63738847379cd",
+  "candidate_commit": "3a2b9773aafb0193922e63b65d0ad13fd4b59c48",
+  "job_id": "6b044911539d634995ccd978",
+  "run": {
+    "id": "6b044ac5539d634995cd1200",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011175666,
+          "median": 0.011180874,
+          "mean": 0.011180874,
+          "max": 0.011186082
+        },
+        "memory_mb": {
+          "min": 19638.4,
+          "median": 19638.4,
+          "max": 19638.4
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 22381,
+            "max": 22381
+          },
+          "gpu_power_w": {
+            "min": 463.1,
+            "max": 463.1
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 34,
+            "max": 34
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 60,
+            "max": 60
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.082233771,
+            "total": 0.164467542
+          },
+          "d2h_s": {
+            "median": 0.0705300315,
+            "total": 0.141060063
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19638.4,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0 o=0/0 p6 U r=11191 p=11263 r2=11203 p2=11284 n=48 c=0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011175666,
+            "memory_mb": 19638.4,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081587474,
+              "d2h_s": 0.070648426
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011186082,
+            "memory_mb": 19638.4,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082880068,
+              "d2h_s": 0.070411637
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T14:16:37.587Z",
+    "finished_at": "2026-11-23T14:20:32.744Z",
+    "failure": null
+  },
+  "diagnostic_note": "fherma_d2h: ED e=0 o=0/0 p6 U r=11191 p=11263 r2=11203 p2=11284 n=48 c=0/0/0",
+  "measurements_us": {
+    "R": [
+      11191,
+      11203
+    ],
+    "P7": [
+      11263,
+      11284
+    ]
+  },
+  "eta_us": 21,
+  "difference_range_P7_minus_R_us": [
+    60,
+    93
+  ],
+  "range_definition": "All cross-products of duplicate upper medians; not a confidence interval.",
+  "edge_patterns": 6,
+  "independent_oracles": 2,
+  "whole_output_comparisons": 3,
+  "all_diagnostic_correctness_differences_zero": true,
+  "normal_case_SHA_matches_verified_baseline": true,
+  "normal_cases_are": "P7",
+  "decision": "Reject this P7 schedule: both duplicate timings slower than both operating R duplicates by more than eta. Do not add ordinary P7 scoring or combine P7 into another candidate. This does not reject every possible ownership schedule. Next priority is the already queued R/IC/QIC/QICT comparison.",
+  "adopted": false
+}

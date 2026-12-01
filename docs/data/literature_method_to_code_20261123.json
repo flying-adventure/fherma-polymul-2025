@@ -1,0 +1,641 @@
+{
+  "audit_date": "2026-11-23",
+  "scope": "Local literature-to-production-code audit; no new browsing, candidate commit, GPU submission or adoption. New methods are local gate proposals, not measured speedups.",
+  "baseline": {
+    "commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+    "git_path": "solution/solve.cu",
+    "source_sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+    "active_CRT_table": 2,
+    "function_lines_at_commit": {
+      "c8_nt": 1881,
+      "c8_ntm": 1913,
+      "crt8_gemm": 1946,
+      "k_f2": 1144,
+      "k_i1": 1358
+    },
+    "timing_reference_median_ms": 10.9816225
+  },
+  "p7": {
+    "status": "source-derived ownership/count model only; no generated CUDA, native/PTX build, full arithmetic test or GPU test in this audit",
+    "edit_contract": "Replace only the active #elif FHERMA_CRT8_NV_TABLE == 2 body of c8_nt. Keep c8_ntm, constants, crt8_gemm, rank, reduction, C8_THREADS=256, graph, buffers and all other kernels unchanged.",
+    "roles": {
+      "warps_0_1": "existing quotient/rank computation and GEMM",
+      "warps_2_5": "existing load/discard and GEMM",
+      "warp_6": "existing reduction/output and GEMM",
+      "warp_7": "existing reduction/output and all synchronization; no GEMM n-tile"
+    },
+    "groups": [
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        6,
+        7,
+        4,
+        5
+      ],
+      [
+        13,
+        14,
+        12,
+        15
+      ],
+      [
+        20,
+        21,
+        22,
+        23
+      ],
+      [
+        24,
+        25,
+        26,
+        27
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "ntiles": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      0
+    ],
+    "source_mask_function": "__host__ __device__ constexpr unsigned c8_ntm(int nt) {\n    return nt < 0    ? 0u\n           : nt < 2  ? 0x0fffu\n           : nt < 6  ? 0x0f0fu\n           : nt < 8  ? 0xff0fu\n           : nt < 13 ? 0xf00fu\n           : nt < 15 ? 0xf0ffu\n           : nt < 20 ? 0xf0f0u\n           : nt < 22 ? 0xfff0u\n                     : 0x0ff0u;\n}\n",
+    "mask_bounds": [
+      [
+        2,
+        4095
+      ],
+      [
+        6,
+        3855
+      ],
+      [
+        8,
+        65295
+      ],
+      [
+        13,
+        61455
+      ],
+      [
+        15,
+        61695
+      ],
+      [
+        20,
+        61680
+      ],
+      [
+        22,
+        65520
+      ]
+    ],
+    "mask_last": 4080,
+    "masks": [
+      4095,
+      4095,
+      3855,
+      3855,
+      3855,
+      3855,
+      65295,
+      65295,
+      61455,
+      61455,
+      61455,
+      61455,
+      61455,
+      61695,
+      61695,
+      61680,
+      61680,
+      61680,
+      61680,
+      61680,
+      65520,
+      65520,
+      4080,
+      4080,
+      4080,
+      4080,
+      4080,
+      4080
+    ],
+    "wide_12_step_tiles": [
+      0,
+      1,
+      6,
+      7,
+      13,
+      14,
+      20,
+      21
+    ],
+    "baseline_counts": {
+      "warps": [
+        {
+          "warp": 0,
+          "nt": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "ntiles": 4,
+          "mma": 32,
+          "A_ksteps": 8,
+          "A_LDS64": 16,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 1,
+          "nt": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "ntiles": 4,
+          "mma": 32,
+          "A_ksteps": 8,
+          "A_LDS64": 16,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 2,
+          "nt": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "ntiles": 4,
+          "mma": 32,
+          "A_ksteps": 8,
+          "A_LDS64": 16,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 3,
+          "nt": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "ntiles": 4,
+          "mma": 32,
+          "A_ksteps": 8,
+          "A_LDS64": 16,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 4,
+          "nt": [
+            0,
+            1,
+            22,
+            -1
+          ],
+          "ntiles": 3,
+          "mma": 32,
+          "A_ksteps": 12,
+          "A_LDS64": 24,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 12
+        },
+        {
+          "warp": 5,
+          "nt": [
+            6,
+            7,
+            8,
+            -1
+          ],
+          "ntiles": 3,
+          "mma": 32,
+          "A_ksteps": 12,
+          "A_LDS64": 24,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 12
+        },
+        {
+          "warp": 6,
+          "nt": [
+            13,
+            14,
+            15,
+            -1
+          ],
+          "ntiles": 3,
+          "mma": 32,
+          "A_ksteps": 12,
+          "A_LDS64": 24,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 12
+        },
+        {
+          "warp": 7,
+          "nt": [
+            20,
+            21,
+            23,
+            -1
+          ],
+          "ntiles": 3,
+          "mma": 32,
+          "A_ksteps": 12,
+          "A_LDS64": 24,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 12
+        }
+      ],
+      "MMA_total": 256,
+      "A_K_union_total": 80,
+      "A_LDS64_total": 160,
+      "MMA_subpartition_pair_model": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "LDS_subpartition_pair_model": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "unique_output_words": 896,
+      "output_missing": 0,
+      "output_duplicates": 0
+    },
+    "candidate_counts": {
+      "warps": [
+        {
+          "warp": 0,
+          "nt": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "ntiles": 4,
+          "mma": 32,
+          "A_ksteps": 8,
+          "A_LDS64": 16,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 1,
+          "nt": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "ntiles": 4,
+          "mma": 32,
+          "A_ksteps": 8,
+          "A_LDS64": 16,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 2,
+          "nt": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "ntiles": 4,
+          "mma": 40,
+          "A_ksteps": 12,
+          "A_LDS64": 24,
+          "B_fragment_u32": 80,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 3,
+          "nt": [
+            6,
+            7,
+            4,
+            5
+          ],
+          "ntiles": 4,
+          "mma": 40,
+          "A_ksteps": 12,
+          "A_LDS64": 24,
+          "B_fragment_u32": 80,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 4,
+          "nt": [
+            13,
+            14,
+            12,
+            15
+          ],
+          "ntiles": 4,
+          "mma": 40,
+          "A_ksteps": 12,
+          "A_LDS64": 24,
+          "B_fragment_u32": 80,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 5,
+          "nt": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "ntiles": 4,
+          "mma": 40,
+          "A_ksteps": 12,
+          "A_LDS64": 24,
+          "B_fragment_u32": 80,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 6,
+          "nt": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "ntiles": 4,
+          "mma": 32,
+          "A_ksteps": 8,
+          "A_LDS64": 16,
+          "B_fragment_u32": 64,
+          "accumulator_u32": 16
+        },
+        {
+          "warp": 7,
+          "nt": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "ntiles": 0,
+          "mma": 0,
+          "A_ksteps": 0,
+          "A_LDS64": 0,
+          "B_fragment_u32": 0,
+          "accumulator_u32": 0
+        }
+      ],
+      "MMA_total": 256,
+      "A_K_union_total": 72,
+      "A_LDS64_total": 144,
+      "MMA_subpartition_pair_model": [
+        72,
+        72,
+        72,
+        40
+      ],
+      "LDS_subpartition_pair_model": [
+        40,
+        40,
+        40,
+        24
+      ],
+      "unique_output_words": 896,
+      "output_missing": 0,
+      "output_duplicates": 0
+    },
+    "lower_bound": {
+      "fixed_conditions": [
+        "same 28 masks",
+        "one warp owns each whole output n-tile",
+        "at most four n-tiles/warp",
+        "at most 40 B-fragment pairs/warp",
+        "eight block warps, some may own no GEMM tile"
+      ],
+      "minimum_nonempty_warps": 7,
+      "minimum_K_union_if_seven_nonempty": 72,
+      "minimum_K_union_if_eight_nonempty": 80,
+      "minimum_LDS64_under_conditions": 144,
+      "attained_by_p7": true,
+      "proof_seven": "All seven groups must contain four tiles. A group with three 12-step tiles and one 8-step tile needs44 MMA and violates40. Eight wide tiles therefore need at least four groups: 7*8+4*4=72. P7 attains72.",
+      "proof_eight": "If at least four groups contain wide tiles:8*8+4*4=80. With three groups, distributions of eight wide tiles require two groups with three; each such group contains distinct wide masks and union16, giving at least84. Two groups cannot fit eight wide tiles below40MMA.",
+      "scope": "A-fragment load count lower bound only; not latency, occupancy or best runtime proof",
+      "correction": "An intermediate message omitted the eight-nonempty condition in the160-LDS bound. This JSON includes the valid seven-warp counterexample and144 global bound under the stated constraints."
+    },
+    "full_cost": {
+      "encoding": "unchanged",
+      "forward_transform": "unchanged",
+      "pointwise_and_inverse": "unchanged",
+      "CRT_MMA": "256 unchanged",
+      "CRT_A_shared_loads": "160 to144 logical/native-equivalent LDS.64 in unrolled GEMM, not DRAM traffic",
+      "B_global_constant_loads": "total256 uint2 fragment pairs unchanged; maximum per warp32 to40",
+      "register_pressure": "maximum B fragment values64 to80 u32, plus up to16 accumulator values; actual kernel registers unknown",
+      "reduction_and_output": "same arithmetic/bytes; warp7 loses GEMM and warp6 has16 instead of24 A LDS",
+      "synchronization": "same barriers, ring buffers and PDL; empty GEMM warp still participates",
+      "imbalance": "warp-pair modulo4 model maximum MMA64 to72; mapping/performance is not hardware counter evidence"
+    },
+    "next_local_artifact": {
+      "suggested_path": "/tmp/fherma-crt-seven-owner-20261123/",
+      "created_by_this_audit": false,
+      "requested_outputs": [
+        "src/solve.cu with exact baseline ancestry",
+        "source sha and diff restricted to active c8_nt assignment",
+        "native/PTX link resources.txt and sass.txt",
+        "actual initialized CRT constants/masks unchanged",
+        "896-word output ownership and unchanged ascending K accumulation check"
+      ],
+      "pass_gates": [
+        "native sm_120a plus compute_120 link",
+        "k_crt8 <=128 registers, zero stack/local spill, same shared and two-block resource eligibility",
+        "four other production kernels bit-identical",
+        "256 native IMMA and144 GEMM LDS.64; global B and output store counts unchanged",
+        "existing actual CRT/carry model and block synchronization remain valid"
+      ],
+      "stop_gates": [
+        "spill or >128 registers",
+        "hidden scalarization or added table/read traffic negates16-LDS saving",
+        "MMA/load critical-chain analysis gives no credible mechanism beyond static count"
+      ],
+      "GPU_authority": "root only; local pass is necessary, not sufficient for submission"
+    },
+    "reproduce_python": "from pathlib import Path\nimport hashlib,json,re,subprocess\nj=json.loads(Path('docs/data/literature_method_to_code_20261123.json').read_text())\ns=subprocess.check_output(['git','show',j['baseline']['commit']+':solution/solve.cu'],text=True)\nassert hashlib.sha256(s.encode()).hexdigest()==j['baseline']['source_sha256']\na=s.index('__host__ __device__ constexpr unsigned c8_ntm(');b=s.index('__host__ __device__ constexpr unsigned c8_km',a)\nbody=s[a:b];assert body==j['p7']['source_mask_function']\nbounds=[(int(n),int(v,16)) for n,v in re.findall(r'nt < (\\d+)\\s*\\? (0x[0-9a-f]+)u',body)]\nlast=int(re.search(r': (0x[0-9a-f]+)u;\\s*}',body)[1],16)\nmasks=[next((v for lim,v in bounds if n<lim),last) for n in range(28)]\nassert masks==j['p7']['masks']\nfor key in ('baseline_counts','candidate_counts'):\n counts=j['p7'][key];seen=set();own=set();mm=ld=0\n for row in counts['warps']:\n  group=[n for n in row['nt'] if n>=0];union=0;mma=0\n  assert len(group)<=4\n  for n in group:\n   assert n not in seen;seen.add(n);union|=masks[n];mma+=masks[n].bit_count()\n   for lane in range(32):\n    addr=((lane>>2)+8*(lane&1),2*n+((lane&3)>>1))\n    assert addr not in own;own.add(addr)\n  assert mma<=40 and mma==row['mma'] and 2*union.bit_count()==row['A_LDS64']\n  mm+=mma;ld+=2*union.bit_count()\n assert seen==set(range(28)) and own=={(r,w) for r in range(16) for w in range(56)}\n assert mm==counts['MMA_total']==256 and ld==counts['A_LDS64_total']\nprint('PASS: R 160, P7 144 LDS.64; both256 MMA; each896 output words exactly once')\n"
+  },
+  "conditional_followups": [
+    {
+      "id": "P7",
+      "priority": "first cheap local compile/resource gate only",
+      "method": "Seven GEMM warps, one reduction-only warp in existing31-prime CRT",
+      "literature_ids": [
+        "B03",
+        "C02",
+        "C03",
+        "D03"
+      ],
+      "relationship": "A problem-specific ownership experiment informed by reuse and work-balance principles, not a direct reproduction or novel-algorithm claim",
+      "evidence": "p7 object above"
+    },
+    {
+      "id": "MIX",
+      "priority": "next local feasibility proof, not full CUDA or GPU queue",
+      "method": "Thirty exact residues plus complex guide in physical slots30/31",
+      "literature": "Klemsa/FFNT already in docs/papers.md §3.1; not a new paper omitted from the46-count catalog",
+      "existing_artifacts": [
+        "docs/hybrid_lift_20261123.md",
+        "docs/data/hybrid_lift_research_20261123.json",
+        "work/hybrid_guide/guide.cu",
+        "work/tools/hybrid_digit_packing.py"
+      ],
+      "changed_condition": "Replace the failed separate three-guide-kernel/full-buffer route with existing-plane storage and a mixed integer/complex operator. This is not implemented; vacant slots only supply storage.",
+      "full_cost": {
+        "encoding": "bit-exact balanced digits, top-bit rounding, carry-free small corrections; current INT8 converter cannot calculate complex guide stages by reinterpreting floats",
+        "transform": "all16 complex forward/inverse stages including conv first8 stages, tables and cross-component exchange; modular stage0/gb cannot be reused",
+        "multiply": "four complex digit spectral folds with gamma; two independent real products are incorrect",
+        "reconstruction": "newM30/gb/CRT masks plus unsigned16-bit biased rank0..36120, real guide read before storage overwrite",
+        "synchronization": "both components live through final inverse; A/B/guide read-complete and PDL lifetime must be proved"
+      },
+      "next_artifact": "A source-level conv first256-complex-stage and P30/P31 address/rounding contract, followed by counts against guide.cu. No full GPU candidate before this exists.",
+      "gate": "Show exact odd-root/permutation equivalence and input-error contract, unnormalized inverse with B/N, no additional global plane, valid guide-before-CRT overwrite, and full encoding/FFT/CRT cost capable of overcoming the measured106..112us one-prime diagnostic saving. That saving is not a universal upper bound.",
+      "prior_failure": {
+        "three_kernel_reused_input_ms": [
+          2.084,
+          2.086
+        ],
+        "three_kernel_original_input_ms": [
+          5.096,
+          5.098
+        ],
+        "one_prime_f2_i1_removal_us": [
+          106,
+          112
+        ]
+      },
+      "status": "algebra/error audit exists; mixed-layout implementation and performance absent"
+    },
+    {
+      "id": "ASYM4",
+      "priority": "small-scope address/MMA feasibility only; lower expected leverage",
+      "method": "Exact437/437/437/436-bit four-digit split and30-prime reconstruction only for digit3",
+      "literature_ids": [
+        "B14",
+        "B08"
+      ],
+      "relationship": "Problem-specific bound and CRT layout proposal; paper does not supply this proof or speedup",
+      "changed_condition": "Old440/443/438/436-byte-window bounds made30 primes insufficient; exact bit cuts make output3 fit while other outputs retain31 primes.",
+      "existing_artifacts": [
+        "work/tools/literature_exactness.py",
+        "docs/data/literature_exactness_20261123.json",
+        "docs/gpu_literature_review_20261123.md §5"
+      ],
+      "full_cost": {
+        "encoding": "three split-byte boundaries, signs/masks, new actual conv weights",
+        "transform": "31-prime forward remains; only1 of124 output inverse channels is theoretically removable",
+        "multiply": "do not count all prime30 work removable: digits0..2 still require it; d3 skipped work must be derived in actual pointwise formula",
+        "reconstruction": "separateM30/M31 rank/constants and common integer result, actual32-row MMA zero-mask schedule may save no instruction",
+        "synchronization": "preserve same-plane ownership and output validity when an inverse channel is omitted"
+      },
+      "next_artifact": "Actual f2/i1 digit3-prime30 ownership mask and generated CRT constant/mask count for output3, using the present lane mapping rather than a scalar oracle only.",
+      "gate": "All512 small-ring outputs and all-input bound still pass; native physical work is demonstrably removed with no extra full plane; sum encoding/restore costs must be below removed work before GPU submission.",
+      "ceiling_note": "1/124=0.806% of inverse channels is not0.806% total time; no1ms speedup claim.",
+      "status": "exact integer/small-ring model only; physical warp/MMA removal unproven"
+    }
+  ],
+  "deprioritized": [
+    {
+      "method": "Generic conv transpose elimination",
+      "reason": "conv_owner already assigned two complete primes per warp, removed pair barriers, preserved loader and current mirror output, and measured+674..766us. No new complete ownership map presently exists. New shuffle/read/store cost must be proven before another variant."
+    },
+    {
+      "method": "Generic partial T4 residency/private intermediate/copy cooperation",
+      "reason": "reuse+resident+register/cooperative sources cover full/partial T4 residency, late addresses,512/576 threads; selected0spill variants still+705..1606us. Need an identified remaining reread without lengthening live values, not a repeated instruction to keep data close."
+    },
+    {
+      "method": "Static stage0 phase folding",
+      "reason": "4471a18 reduced duplicatedB table and gained~46us; laterconv_owner folded/table-single forms both lost. Reversing this without a new table-lifetime or byte-layout saving has no justification."
+    },
+    {
+      "method": "Generic f2/i1 transpose or extra planes",
+      "reason": "row-to-column f2 sector16to32 trades i1 sector32to16; four-plane+7031us and five-plane~21ms failed. Existing three-plane ready-tile approach has no complete producer set/progress proof yet."
+    },
+    {
+      "method": "FP16 or auxiliary-RNS local arithmetic",
+      "reason": "CPU identity only. Correct fixed-matrix comparison is8 INT8 versus9 FP16 logical MMA, not16 versus9. No exact production fragment packing/reconstruction cost or SM120 native validation; not prioritized over concrete gates."
+    },
+    {
+      "method": "CPU AMX or CPU2 repetition",
+      "reason": "CPU2 12.332..12.394ms misses10.5ms gate; AMX1 7.813ms vsIFMA6.216ms. Stage-cost and same-run completion timestamps are absent. CPU1 latency improvement need not alter GPU127-limited full time."
+    },
+    {
+      "method": "Green Context, toolchain256bit loads, TMA retry",
+      "reason": "Functionality/version/alignment evidence is not a new application schedule; resource/data-dependency or available server-toolchain contracts remain unproven. No evidence justifies immediate runtime sweep."
+    }
+  ],
+  "completion_gaps": [
+    "46 is the maintained catalog count of selected method/experiment sections; this audit did not re-read46 full texts or search all research.",
+    "WAIFI body missing; PtNTT and When NTT Meets Karatsuba remain citation/abstract-level; TensorNTT native instruction/range/normalization/toolchain data insufficient.",
+    "FFNT/Klemsa is already in papers.md §3.1; absence from the latest46 table does not make it a new discovery.",
+    "Old four-digit twisted-DFT source was not recovered in the review, so equality to new layouts is unverified.",
+    "Review §6 has not mapped all later conv_owner/cooperative/four/five-plane outcomes back to every proposed gate; algorithm_coverage eight-digit row still sayspending despite16.769ms result in currentplan/HANDOFF.",
+    "Address and static instruction models do not provide executed sector, cache-miss, stall or overlap attribution; profiler permissions remain unknown.",
+    "No presently untested method outsideeight has established full warm-run speedup; local verification, GPU correctness and measured improvement remain different evidence levels."
+  ],
+  "read_evidence_sha256": {
+    "docs/gpu_literature_catalog_20261123.md": "799547cae3c8d4d49b2c18a74f76b6979d67537bf7f7663d0adef7c127e20493",
+    "docs/gpu_literature_review_20261123.md": "b584e529926a96939af3284d5494f3f8d6b9c08285bd98b43cfe09d84b48d005",
+    "docs/algorithm_coverage_20261122.md": "288322d22d66dca109a98b1938d0d3c4db41e5c3b586f20816cfd396c9c148a5",
+    "docs/optimization_plan_20261123.md": "80bb2a087794b291d45113fe6017ec14192e06b5b0f4fb65c19a3527825b1251",
+    "docs/conv_owner_20261123.md": "09e844bd9489af67ac601166f6410044176040988a8cdc949caab11e42e2e834",
+    "docs/digit_reuse_20261123.md": "b769d8609ba7169e13b3488ceef45fbe7ec2886002725687a491f48c284c4341",
+    "docs/digit_cooperative_20261123.md": "1d0a237096e37f9fa2e2eea7289ceb15e863c8f96f3dc11919eb6200dfbe56a0",
+    "docs/memory_layout_20261123.md": "41e4bdda061290a9c4d2a0f5a159e92cd49d11cb0f51f7655234695ff25dafb2",
+    "docs/hybrid_guide_20261123.md": "ffc207db1fb353a18a23aba29d534d78da1cecf726e2fb361091e137baa24275",
+    "docs/data/eight_digit_crt_assignment_review_20261123.json": "34c85c5b8afac0f1a38624d9800e749bbde12559ed5231bc9e2146c6fbbb1904",
+    "work/eight_digit/crt_schedule_generate.py": "10bbec8f90667924573f4b805d081506ba52f58ae77a9f62497e064de44021d4",
+    "work/eight_digit/review_stash_crt_assignment.py": "fa65576360f79de9672368e028d3acfdb889e0f62378f1c9bcf4c2f2ced97760",
+    "work/tools/literature_exactness.py": "427de45a54bf294d7e46c13e3fc60b272a7e2df60f6b9c6358af2a469fab7d5a",
+    "docs/papers.md": "374c8d19204208ad3aa5ffd86aa09b2062c5c69483a464422f710fc34c71df03"
+  },
+  "mutations": {
+    "plan_HANDOFF_experiment_queue_modified": false,
+    "committed": false,
+    "pushed": false,
+    "GPU_submitted": false,
+    "adopted": false,
+    "owned_audit_MD_and_JSON_only": true
+  }
+}

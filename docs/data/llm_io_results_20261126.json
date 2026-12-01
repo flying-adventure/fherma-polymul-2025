@@ -1,0 +1,760 @@
+{
+  "checked_at_utc": "2026-11-26T15:43:10.823629+00:00",
+  "baseline_commit": "86bee6c26e7f77954545cb479767000a03e84619",
+  "baseline_output_sha_by_seed": {
+    "0": [
+      "6ed75ff80e0681caa08c7db1fd5328df01c7a3904e1249a45fadb002192b1984"
+    ],
+    "1": [
+      "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+    ],
+    "2": [
+      "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+    ],
+    "3": [
+      "0ef6a38d1ca057cc6ada482cdb5df1295780bf669ff2d98df92147ad7a044f6e"
+    ],
+    "4": [
+      "112a605bf95186d68f419fa6850268ae86d65e8da51c3f3a9a36921bc3dff7de"
+    ],
+    "5": [
+      "af070b54835da0a2534d09e09bf8e4ad830821607678712641c6250e5d645678"
+    ],
+    "6": [
+      "779b1d44b950cc36e78388d8762574735006bef09c35912743279c4886e6cd27"
+    ],
+    "7": [
+      "3f0aba6fe6a4de83e497c81d5b445092d75afb2e450cba44585349d2051228ae"
+    ],
+    "8": [
+      "ec6d42af3dfc0b96fbd9b54997a51387bb91759d10875726ad283307cf37a2ca"
+    ],
+    "9": [
+      "f263c79542b284ad97b9ed06172093544f62c13b8273eab6b349ad71e6ce0a1b"
+    ],
+    "10": [
+      "695c924f4f60b382c08b2e2506ad156577d51a765684cd0881a6efce1830c622"
+    ],
+    "11": [
+      "aefc7806ff7d857da0f0e9639022f110d13ba13a1ecb884c8bdc7572d79bf0ae"
+    ]
+  },
+  "experiments": {
+    "crt_swizzle": {
+      "commit": "661a665ff48911eecc3784ef413b5c05d3ff0479",
+      "status": "finished",
+      "GPU_correctness_verified": true,
+      "GPU_speed_gain_verified": false,
+      "submission_id": "6b082168b63eb7cba0043281",
+      "jobs": [
+        {
+          "id": "6b082168b63eb7cba00432b7",
+          "status": "done",
+          "reason": "manual",
+          "fanout": 1,
+          "points": 1,
+          "runners": [],
+          "challenge": null,
+          "created_at": "2026-11-26T12:09:12.838Z"
+        }
+      ],
+      "run": {
+        "id": "6b082378b63eb7cba0046469",
+        "job_id": "6b082168b63eb7cba00432b7",
+        "status": "finished",
+        "cases": 3,
+        "passed": 2,
+        "points": [
+          {
+            "point": "B128-N65536-W1747",
+            "seeds": 3,
+            "passed": 2,
+            "unjudged": 0,
+            "lost": 1,
+            "seconds": {
+              "min": 0.011125776,
+              "median": 0.0111264895,
+              "mean": 0.0111264895,
+              "max": 0.011127203
+            },
+            "memory_mb": {
+              "min": 19633.4,
+              "median": 19633.4,
+              "max": 19633.4
+            },
+            "metrics": {
+              "gpu_mem_mb": {
+                "min": 33165,
+                "max": 33165
+              },
+              "gpu_power_w": {
+                "min": 468.7,
+                "max": 468.7
+              },
+              "gpu_util_pct": {
+                "min": 100,
+                "max": 100
+              },
+              "gpu_mem_util_pct": {
+                "min": 78,
+                "max": 78
+              },
+              "gpu_sm_clock_mhz": {
+                "min": 2422,
+                "max": 2422
+              },
+              "gpu_mem_clock_mhz": {
+                "min": 12481,
+                "max": 12481
+              },
+              "gpu_temp_c": {
+                "min": 64,
+                "max": 64
+              }
+            },
+            "stages": {
+              "h2d_s": {
+                "median": 0.081610983,
+                "total": 0.163221966
+              },
+              "d2h_s": {
+                "median": 0.07003909550000001,
+                "total": 0.14007819100000002
+              }
+            },
+            "cases": [
+              {
+                "seed": 0,
+                "status": "crashed",
+                "seconds": null,
+                "memory_mb": 19633.4,
+                "passed": false,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": null,
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11190 c=11200 s=11177 r2=11196 c2=11213 s2=11167 n=48 cmp=0/0/0/0/0",
+                "output_sha": null
+              },
+              {
+                "seed": 1,
+                "status": "ok",
+                "seconds": 0.011125776,
+                "memory_mb": 19633.4,
+                "passed": true,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": {
+                  "h2d_s": 0.081989096,
+                  "d2h_s": 0.070003627
+                },
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": null,
+                "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+              },
+              {
+                "seed": 2,
+                "status": "ok",
+                "seconds": 0.011127203,
+                "memory_mb": 19633.4,
+                "passed": true,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": {
+                  "h2d_s": 0.08123287,
+                  "d2h_s": 0.070074564
+                },
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": null,
+                "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+              }
+            ]
+          }
+        ],
+        "started_at": "2026-11-26T12:18:02.949Z",
+        "finished_at": "2026-11-26T12:22:56.403Z",
+        "failure": null
+      },
+      "notes": [
+        "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11190 c=11200 s=11177 r2=11196 c2=11213 s2=11167 n=48 cmp=0/0/0/0/0"
+      ],
+      "normal_output_hashes_match_baseline": true,
+      "diagnostic_passed": true,
+      "timings_upper_median_us": {
+        "r": 11190,
+        "c": 11200,
+        "s": 11177,
+        "r2": 11196,
+        "c2": 11213,
+        "s2": 11167
+      },
+      "duplicate_spread_eta_us": 13,
+      "candidate_minus_references_us": {
+        "min": -46,
+        "max": -13
+      },
+      "mean_candidate_minus_mean_references_us": -27.75,
+      "reference_spread_us": 23,
+      "observed_candidate_all_faster": true,
+      "GPU_speed_measured": true,
+      "decision": "improvement_observed_needs_repeat",
+      "scope": "동일 실행의48회 상위 중앙값. 차이 범위는 중복 조합이며 신뢰구간이 아니다."
+    },
+    "input_mask": {
+      "commit": "71f2442906c68dffaa67d0f0c52e4679c9063b3a",
+      "status": "finished",
+      "GPU_correctness_verified": true,
+      "GPU_speed_gain_verified": false,
+      "submission_id": "6b0824c6b63eb7cba00478dc",
+      "jobs": [
+        {
+          "id": "6b08272db63eb7cba004a164",
+          "status": "done",
+          "reason": "manual",
+          "fanout": 1,
+          "points": 1,
+          "runners": [],
+          "challenge": null,
+          "created_at": "2026-11-26T12:33:49.688Z"
+        }
+      ],
+      "run": {
+        "id": "6b0831a6b63eb7cba00582d9",
+        "job_id": "6b08272db63eb7cba004a164",
+        "status": "finished",
+        "cases": 3,
+        "passed": 2,
+        "points": [
+          {
+            "point": "B128-N65536-W1747",
+            "seeds": 3,
+            "passed": 2,
+            "unjudged": 0,
+            "lost": 1,
+            "seconds": {
+              "min": 0.011121914,
+              "median": 0.0111282055,
+              "mean": 0.0111282055,
+              "max": 0.011134497
+            },
+            "memory_mb": {
+              "min": 19662.7,
+              "median": 19662.7,
+              "max": 19662.7
+            },
+            "metrics": {
+              "gpu_mem_mb": {
+                "min": 33165,
+                "max": 33165
+              },
+              "gpu_power_w": {
+                "min": 468.2,
+                "max": 468.2
+              },
+              "gpu_util_pct": {
+                "min": 100,
+                "max": 100
+              },
+              "gpu_mem_util_pct": {
+                "min": 57,
+                "max": 57
+              },
+              "gpu_sm_clock_mhz": {
+                "min": 2422,
+                "max": 2422
+              },
+              "gpu_mem_clock_mhz": {
+                "min": 12481,
+                "max": 12481
+              },
+              "gpu_temp_c": {
+                "min": 64,
+                "max": 64
+              }
+            },
+            "stages": {
+              "h2d_s": {
+                "median": 0.0829430125,
+                "total": 0.165886025
+              },
+              "d2h_s": {
+                "median": 0.070624985,
+                "total": 0.14124997
+              }
+            },
+            "cases": [
+              {
+                "seed": 0,
+                "status": "crashed",
+                "seconds": null,
+                "memory_mb": 19662.7,
+                "passed": false,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": null,
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11208 c=11221 s=11201 r2=11211 c2=11232 s2=11178 n=48 cmp=0/0/0/0/0",
+                "output_sha": null
+              },
+              {
+                "seed": 1,
+                "status": "ok",
+                "seconds": 0.011121914,
+                "memory_mb": 19662.7,
+                "passed": true,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": {
+                  "h2d_s": 0.082127583,
+                  "d2h_s": 0.070738694
+                },
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": null,
+                "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+              },
+              {
+                "seed": 2,
+                "status": "ok",
+                "seconds": 0.011134497,
+                "memory_mb": 19662.7,
+                "passed": true,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": {
+                  "h2d_s": 0.083758442,
+                  "d2h_s": 0.070511276
+                },
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": null,
+                "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+              }
+            ]
+          }
+        ],
+        "started_at": "2026-11-26T13:18:32.044Z",
+        "finished_at": "2026-11-26T13:23:26.315Z",
+        "failure": null
+      },
+      "notes": [
+        "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11208 c=11221 s=11201 r2=11211 c2=11232 s2=11178 n=48 cmp=0/0/0/0/0"
+      ],
+      "normal_output_hashes_match_baseline": true,
+      "diagnostic_passed": true,
+      "timings_upper_median_us": {
+        "r": 11208,
+        "c": 11221,
+        "s": 11201,
+        "r2": 11211,
+        "c2": 11232,
+        "s2": 11178
+      },
+      "duplicate_spread_eta_us": 23,
+      "candidate_minus_references_us": {
+        "min": -54,
+        "max": -7
+      },
+      "mean_candidate_minus_mean_references_us": -28.5,
+      "reference_spread_us": 24,
+      "observed_candidate_all_faster": true,
+      "GPU_speed_measured": true,
+      "decision": "improvement_observed_needs_repeat",
+      "scope": "동일 실행의48회 상위 중앙값. 차이 범위는 중복 조합이며 신뢰구간이 아니다."
+    },
+    "input_mask_repeat": {
+      "commit": "252419e693b22e7b6d34ee94fa977f0b9e196cce",
+      "status": "finished",
+      "GPU_correctness_verified": true,
+      "GPU_speed_gain_verified": false,
+      "submission_id": "6b083a9ab63eb7cba0069dc2",
+      "jobs": [
+        {
+          "id": "6b083a9ab63eb7cba0069de0",
+          "status": "done",
+          "reason": "manual",
+          "fanout": 1,
+          "points": 1,
+          "runners": [],
+          "challenge": null,
+          "created_at": "2026-11-26T13:56:42.630Z"
+        }
+      ],
+      "run": {
+        "id": "6b084469b63eb7cba007bc93",
+        "job_id": "6b083a9ab63eb7cba0069de0",
+        "status": "finished",
+        "cases": 3,
+        "passed": 2,
+        "points": [
+          {
+            "point": "B128-N65536-W1747",
+            "seeds": 3,
+            "passed": 2,
+            "unjudged": 0,
+            "lost": 1,
+            "seconds": {
+              "min": 0.011131582,
+              "median": 0.011139337499999999,
+              "mean": 0.011139337499999999,
+              "max": 0.011147093
+            },
+            "memory_mb": {
+              "min": 19662.9,
+              "median": 19662.9,
+              "max": 19662.9
+            },
+            "metrics": {
+              "gpu_mem_mb": {
+                "min": 33165,
+                "max": 33165
+              },
+              "gpu_power_w": {
+                "min": 467.6,
+                "max": 467.6
+              },
+              "gpu_util_pct": {
+                "min": 99,
+                "max": 99
+              },
+              "gpu_mem_util_pct": {
+                "min": 39,
+                "max": 39
+              },
+              "gpu_sm_clock_mhz": {
+                "min": 2422,
+                "max": 2422
+              },
+              "gpu_mem_clock_mhz": {
+                "min": 12481,
+                "max": 12481
+              },
+              "gpu_temp_c": {
+                "min": 64,
+                "max": 64
+              }
+            },
+            "stages": {
+              "h2d_s": {
+                "median": 0.0814482355,
+                "total": 0.162896471
+              },
+              "d2h_s": {
+                "median": 0.070081858,
+                "total": 0.140163716
+              }
+            },
+            "cases": [
+              {
+                "seed": 0,
+                "status": "crashed",
+                "seconds": null,
+                "memory_mb": 19662.9,
+                "passed": false,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": null,
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11201 c=11244 s=11216 r2=11218 c2=11232 s2=11213 n=48 cmp=0/0/0/0/0",
+                "output_sha": null
+              },
+              {
+                "seed": 1,
+                "status": "ok",
+                "seconds": 0.011131582,
+                "memory_mb": 19662.9,
+                "passed": true,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": {
+                  "h2d_s": 0.081799913,
+                  "d2h_s": 0.070358801
+                },
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": null,
+                "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+              },
+              {
+                "seed": 2,
+                "status": "ok",
+                "seconds": 0.011147093,
+                "memory_mb": 19662.9,
+                "passed": true,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": {
+                  "h2d_s": 0.081096558,
+                  "d2h_s": 0.069804915
+                },
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": null,
+                "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+              }
+            ]
+          }
+        ],
+        "started_at": "2026-11-26T14:38:33.873Z",
+        "finished_at": "2026-11-26T14:43:30.046Z",
+        "failure": null
+      },
+      "notes": [
+        "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11201 c=11244 s=11216 r2=11218 c2=11232 s2=11213 n=48 cmp=0/0/0/0/0"
+      ],
+      "normal_output_hashes_match_baseline": true,
+      "diagnostic_passed": true,
+      "timings_upper_median_us": {
+        "r": 11201,
+        "c": 11244,
+        "s": 11216,
+        "r2": 11218,
+        "c2": 11232,
+        "s2": 11213
+      },
+      "duplicate_spread_eta_us": 17,
+      "candidate_minus_references_us": {
+        "min": -31,
+        "max": 15
+      },
+      "mean_candidate_minus_mean_references_us": -9.25,
+      "reference_spread_us": 43,
+      "observed_candidate_all_faster": false,
+      "GPU_speed_measured": true,
+      "decision": "no_clear_gain",
+      "scope": "동일 실행의48회 상위 중앙값. 차이 범위는 중복 조합이며 신뢰구간이 아니다."
+    },
+    "twiddle_shared": {
+      "commit": "159b57372d3d4f1fc2c1154a63ec7810f1f629dd",
+      "status": "finished",
+      "GPU_correctness_verified": true,
+      "GPU_speed_gain_verified": false,
+      "submission_id": "6b0845a6b63eb7cba007dd78",
+      "jobs": [
+        {
+          "id": "6b084806b63eb7cba00841a8",
+          "status": "done",
+          "reason": "manual",
+          "fanout": 1,
+          "points": 1,
+          "runners": [],
+          "challenge": null,
+          "created_at": "2026-11-26T14:53:58.474Z"
+        }
+      ],
+      "run": {
+        "id": "6b08525bb63eb7cba00964fe",
+        "job_id": "6b084806b63eb7cba00841a8",
+        "status": "finished",
+        "cases": 3,
+        "passed": 2,
+        "points": [
+          {
+            "point": "B128-N65536-W1747",
+            "seeds": 3,
+            "passed": 2,
+            "unjudged": 0,
+            "lost": 1,
+            "seconds": {
+              "min": 0.011240192,
+              "median": 0.011244147999999999,
+              "mean": 0.011244147999999999,
+              "max": 0.011248104
+            },
+            "memory_mb": {
+              "min": 19662.6,
+              "median": 19662.6,
+              "max": 19662.6
+            },
+            "metrics": {
+              "gpu_mem_mb": {
+                "min": 33165,
+                "max": 33165
+              },
+              "gpu_power_w": {
+                "min": 468,
+                "max": 468
+              },
+              "gpu_util_pct": {
+                "min": 100,
+                "max": 100
+              },
+              "gpu_mem_util_pct": {
+                "min": 35,
+                "max": 35
+              },
+              "gpu_sm_clock_mhz": {
+                "min": 2422,
+                "max": 2422
+              },
+              "gpu_mem_clock_mhz": {
+                "min": 12481,
+                "max": 12481
+              },
+              "gpu_temp_c": {
+                "min": 64,
+                "max": 64
+              }
+            },
+            "stages": {
+              "h2d_s": {
+                "median": 0.081341954,
+                "total": 0.162683908
+              },
+              "d2h_s": {
+                "median": 0.0711250925,
+                "total": 0.142250185
+              }
+            },
+            "cases": [
+              {
+                "seed": 0,
+                "status": "crashed",
+                "seconds": null,
+                "memory_mb": 19662.6,
+                "passed": false,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": null,
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11221 c=11228 s=11326 r2=11212 c2=11237 s2=11316 n=48 cmp=0/0/0/0/0",
+                "output_sha": null
+              },
+              {
+                "seed": 1,
+                "status": "ok",
+                "seconds": 0.011240192,
+                "memory_mb": 19662.6,
+                "passed": true,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": {
+                  "h2d_s": 0.081423416,
+                  "d2h_s": 0.070529797
+                },
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": null,
+                "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+              },
+              {
+                "seed": 2,
+                "status": "ok",
+                "seconds": 0.011248104,
+                "memory_mb": 19662.6,
+                "passed": true,
+                "encoding_s": null,
+                "encrypt_s": null,
+                "decrypt_s": null,
+                "decoding_s": null,
+                "stages": {
+                  "h2d_s": 0.081260492,
+                  "d2h_s": 0.071720388
+                },
+                "result_level": null,
+                "ciphertexts_in": null,
+                "ciphertexts_out": null,
+                "note": null,
+                "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+              }
+            ]
+          }
+        ],
+        "started_at": "2026-11-26T15:38:03.601Z",
+        "finished_at": "2026-11-26T15:43:00.503Z",
+        "failure": null
+      },
+      "notes": [
+        "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11221 c=11228 s=11326 r2=11212 c2=11237 s2=11316 n=48 cmp=0/0/0/0/0"
+      ],
+      "normal_output_hashes_match_baseline": true,
+      "diagnostic_passed": true,
+      "timings_upper_median_us": {
+        "r": 11221,
+        "c": 11228,
+        "s": 11326,
+        "r2": 11212,
+        "c2": 11237,
+        "s2": 11316
+      },
+      "duplicate_spread_eta_us": 10,
+      "candidate_minus_references_us": {
+        "min": 79,
+        "max": 114
+      },
+      "mean_candidate_minus_mean_references_us": 96.5,
+      "reference_spread_us": 25,
+      "observed_candidate_all_faster": false,
+      "GPU_speed_measured": true,
+      "decision": "slower_beyond_duplicate_spread",
+      "scope": "동일 실행의48회 상위 중앙값. 차이 범위는 중복 조합이며 신뢰구간이 아니다."
+    }
+  },
+  "adopted": false,
+  "input_repeat_comparison": {
+    "status": "completed",
+    "scope": "서로 다른 두 실행의 관찰이다. 각 실행 안에서 후보와 동일 기계어 기준의 중앙값을 비교한다.",
+    "same_compute_sources": true,
+    "repeat_reversed_allocation_order": true,
+    "candidate_faster_than_all_references_in_both_runs": false,
+    "candidate_minus_references_us": {
+      "input_mask": {
+        "min": -54,
+        "max": -7
+      },
+      "input_mask_repeat": {
+        "min": -31,
+        "max": 15
+      }
+    },
+    "mean_candidate_minus_mean_references_us": {
+      "input_mask": -28.5,
+      "input_mask_repeat": -9.25
+    },
+    "duplicate_spread_eta_us": {
+      "input_mask": 23,
+      "input_mask_repeat": 17
+    },
+    "statistical_confidence_interval_calculated": false,
+    "repeat_requested_completed": true
+  }
+}

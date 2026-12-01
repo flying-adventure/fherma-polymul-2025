@@ -1,0 +1,219 @@
+{
+  "candidate_commit": "40b8192eec5320ac9b6c93a2c5311d376997e11a",
+  "bench_commit": "c2178a49dcdec2e456b7f6873a6dd482bdcef962",
+  "queued_after": "bench-cpu-amx",
+  "standalone": [
+    {
+      "mask": 0,
+      "GPU_instruction_encodings_identical_to_D1a": true,
+      "kernels": {
+        "k_crt8": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2",
+        "k_crt": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "k_i1": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "k_f2": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "k_conv": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      },
+      "resource_usage": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solve.cu\nptxasOptions =  --generate-line-info \n"
+    },
+    {
+      "mask": 4,
+      "GPU_instruction_encodings_identical_to_D1a": true,
+      "kernels": {
+        "k_crt8": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2",
+        "k_crt": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "k_i1": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "k_f2": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "k_conv": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      },
+      "resource_usage": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solve.cu\nptxasOptions =  --generate-line-info \n"
+    },
+    {
+      "mask": 31,
+      "GPU_instruction_encodings_identical_to_D1a": true,
+      "kernels": {
+        "k_crt8": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2",
+        "k_crt": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3",
+        "k_i1": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d",
+        "k_f2": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb",
+        "k_conv": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      },
+      "resource_usage": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__0f693348_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solve.cu\nptxasOptions =  --generate-line-info \n"
+    }
+  ],
+  "bench": {
+    "GPU_kernel_count": 30,
+    "all_encodings_equal_to_D1a": true,
+    "all_stack_local_zero": true,
+    "green_driver_symbols": [
+      "cuGraphAddKernelNode_v2",
+      "cuGraphInstantiateWithFlags",
+      "cuMemAlloc_v2",
+      "cuMemcpyDtoH_v2",
+      "cuMemFree_v2"
+    ],
+    "green_PTX": "ptxas sm_120 pass, 14 regs, stack/spills 0, no barriers",
+    "green_runtime": "not executed locally",
+    "namespace_masks": {
+      "r": 0,
+      "i": 4,
+      "a": 31,
+      "a2": 31,
+      "i2": 4,
+      "r2": 0
+    },
+    "kernel_hashes": [
+      {
+        "name": "_ZN22v_candidate_carveout_a58_GLOBAL__N__db7df59b_25_v_candidate_carveout_a_cu_a1dd01266k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+        "kernel": "k_crt8",
+        "hash": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_a58_GLOBAL__N__db7df59b_25_v_candidate_carveout_a_cu_a1dd01265k_crtILi0EEEvPKjPjPK5uint2i",
+        "kernel": "k_crt",
+        "hash": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_a58_GLOBAL__N__db7df59b_25_v_candidate_carveout_a_cu_a1dd01264k_i1ILi0EEEvPjPK5uint2",
+        "kernel": "k_i1",
+        "hash": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_a58_GLOBAL__N__db7df59b_25_v_candidate_carveout_a_cu_a1dd01264k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+        "kernel": "k_f2",
+        "hash": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_a58_GLOBAL__N__db7df59b_25_v_candidate_carveout_a_cu_a1dd01266k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+        "kernel": "k_conv",
+        "hash": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_r58_GLOBAL__N__99d10dea_25_v_candidate_carveout_r_cu_759b67706k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+        "kernel": "k_crt8",
+        "hash": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_r58_GLOBAL__N__99d10dea_25_v_candidate_carveout_r_cu_759b67705k_crtILi0EEEvPKjPjPK5uint2i",
+        "kernel": "k_crt",
+        "hash": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_r58_GLOBAL__N__99d10dea_25_v_candidate_carveout_r_cu_759b67704k_i1ILi0EEEvPjPK5uint2",
+        "kernel": "k_i1",
+        "hash": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_r58_GLOBAL__N__99d10dea_25_v_candidate_carveout_r_cu_759b67704k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+        "kernel": "k_f2",
+        "hash": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_r58_GLOBAL__N__99d10dea_25_v_candidate_carveout_r_cu_759b67706k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+        "kernel": "k_conv",
+        "hash": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_i58_GLOBAL__N__1ec9dd74_25_v_candidate_carveout_i_cu_42c935726k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+        "kernel": "k_crt8",
+        "hash": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_i58_GLOBAL__N__1ec9dd74_25_v_candidate_carveout_i_cu_42c935725k_crtILi0EEEvPKjPjPK5uint2i",
+        "kernel": "k_crt",
+        "hash": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_i58_GLOBAL__N__1ec9dd74_25_v_candidate_carveout_i_cu_42c935724k_i1ILi0EEEvPjPK5uint2",
+        "kernel": "k_i1",
+        "hash": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_i58_GLOBAL__N__1ec9dd74_25_v_candidate_carveout_i_cu_42c935724k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+        "kernel": "k_f2",
+        "hash": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+      },
+      {
+        "name": "_ZN22v_candidate_carveout_i58_GLOBAL__N__1ec9dd74_25_v_candidate_carveout_i_cu_42c935726k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+        "kernel": "k_conv",
+        "hash": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_a259_GLOBAL__N__eb7e1e64_26_v_candidate_carveout_a2_cu_0ac4a1b46k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+        "kernel": "k_crt8",
+        "hash": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_a259_GLOBAL__N__eb7e1e64_26_v_candidate_carveout_a2_cu_0ac4a1b45k_crtILi0EEEvPKjPjPK5uint2i",
+        "kernel": "k_crt",
+        "hash": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_a259_GLOBAL__N__eb7e1e64_26_v_candidate_carveout_a2_cu_0ac4a1b44k_i1ILi0EEEvPjPK5uint2",
+        "kernel": "k_i1",
+        "hash": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_a259_GLOBAL__N__eb7e1e64_26_v_candidate_carveout_a2_cu_0ac4a1b44k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+        "kernel": "k_f2",
+        "hash": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_a259_GLOBAL__N__eb7e1e64_26_v_candidate_carveout_a2_cu_0ac4a1b46k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+        "kernel": "k_conv",
+        "hash": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_i259_GLOBAL__N__db0e55a5_26_v_candidate_carveout_i2_cu_6621206d6k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+        "kernel": "k_crt8",
+        "hash": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_i259_GLOBAL__N__db0e55a5_26_v_candidate_carveout_i2_cu_6621206d5k_crtILi0EEEvPKjPjPK5uint2i",
+        "kernel": "k_crt",
+        "hash": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_i259_GLOBAL__N__db0e55a5_26_v_candidate_carveout_i2_cu_6621206d4k_i1ILi0EEEvPjPK5uint2",
+        "kernel": "k_i1",
+        "hash": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_i259_GLOBAL__N__db0e55a5_26_v_candidate_carveout_i2_cu_6621206d4k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+        "kernel": "k_f2",
+        "hash": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_i259_GLOBAL__N__db0e55a5_26_v_candidate_carveout_i2_cu_6621206d6k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+        "kernel": "k_conv",
+        "hash": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_r259_GLOBAL__N__cc3ef336_26_v_candidate_carveout_r2_cu_881813136k_crt8ILi0EEEvPKjPjPK5uint2iS3_",
+        "kernel": "k_crt8",
+        "hash": "fc1ba62029eb72ab219f4f4eb6fe922c7b20781ef1cbec30bf00b8f71448bdc2"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_r259_GLOBAL__N__cc3ef336_26_v_candidate_carveout_r2_cu_881813135k_crtILi0EEEvPKjPjPK5uint2i",
+        "kernel": "k_crt",
+        "hash": "6ef8e6ee6ef710c8aca64c7c445616ece7d50ef71b149fe63da1c4f994ad88a3"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_r259_GLOBAL__N__cc3ef336_26_v_candidate_carveout_r2_cu_881813134k_i1ILi0EEEvPjPK5uint2",
+        "kernel": "k_i1",
+        "hash": "8f8b72d506fadedd947464c81d550a35238e6d71341d7e59db63b09b9deebe8d"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_r259_GLOBAL__N__cc3ef336_26_v_candidate_carveout_r2_cu_881813134k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_",
+        "kernel": "k_f2",
+        "hash": "4fb937781f5ac8c788fc3c90eb9c1bbee3e2726fee113c4ad6b61fbb33764ebb"
+      },
+      {
+        "name": "_ZN23v_candidate_carveout_r259_GLOBAL__N__cc3ef336_26_v_candidate_carveout_r2_cu_881813136k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i",
+        "kernel": "k_conv",
+        "hash": "4583d43fe4201601345ae20d2074b8fd0d40431ff577543a4afd11f1af66f728"
+      }
+    ]
+  },
+  "correctness_and_speed": "server not run yet",
+  "registration": false
+}

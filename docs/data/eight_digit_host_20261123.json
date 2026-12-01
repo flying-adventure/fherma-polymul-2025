@@ -1,0 +1,10 @@
+{
+  "source_sha256": "3c27d96ff29229fd6e42128deeb4fa1c12118632b77e20a46897fc431c1b7155",
+  "host_cpp_sha256": "7b227dc60a702bcb3c8253586834ee12a8eb5b8989bd281d5b682dca84a5228d",
+  "ASan_UBSan": "pass",
+  "decoded_conversion_weights": 8192,
+  "decoded_CRT_matrix_bytes": 121856,
+  "bounded_pointwise_outputs": 262144,
+  "actual_initialization_and_CRT_table_checks": "pass",
+  "GPU_correctness_verified": false
+}

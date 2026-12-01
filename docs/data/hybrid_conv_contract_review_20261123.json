@@ -1,0 +1,347 @@
+{
+  "date": "2026-11-23",
+  "status": "SPEC_CONDITIONALLY_COMPATIBLE_IMPLEMENTATION_GATES_OPEN",
+  "conclusion_ko": "고정 H0 명세는 기존 전체 N 오차 계약과 조건부로 양립한다. 현재 명세에서 추가 차단 반례를 찾지 못했으나 실제 CUDA·오류 그래프·자원·GPU 정답·속도는 미검증이다.",
+  "baseline_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "baseline_source_sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+  "spec_frozen_before_final_review": true,
+  "files_reviewed": [
+    {
+      "path": "docs/hybrid_conv_contract_20261123.md",
+      "sha256": "acd972ea58f255031898e529044531ea459bb96c442a7ba3d4c93db79c780388"
+    },
+    {
+      "path": "docs/data/hybrid_conv_contract_20261123.json",
+      "sha256": "c686a57fb9c2dfeb87e5122fd5bab34da9bb5adaf9c3a975c2abcd5fd13d9a74"
+    },
+    {
+      "path": "work/hybrid_guide/conv_contract.py",
+      "sha256": "029a53c10a4a0afc0658501a887dc84f808213d6f2fb1531d6bd7c043cc4b630"
+    },
+    {
+      "path": "work/hybrid_guide/review_conv_contract.py",
+      "sha256": "e2296cc051560cb68222ad3a56cf667c3fa89fcc133816c8478e578d4e844450"
+    },
+    {
+      "path": "work/hybrid_guide/guide.cu",
+      "sha256": "71dd4e16af5864eb92aad6d4350632c32d7756779d996b0933551fc2e33f41e2"
+    },
+    {
+      "path": "docs/data/hybrid_lift_research_20261123.json",
+      "sha256": "c6d6c755a28d8dffea92c561b75d87c7ca0ea1985f5d6b619508f3b3eaaa5274"
+    },
+    {
+      "path": "docs/data/hybrid_lift_certificate_20261123.json",
+      "sha256": "2ca8d9f4d270d1948bab995c890dffeb9b8919636f743b411335dc8fc37fa1fe"
+    },
+    {
+      "path": "docs/data/hybrid_twiddles_20261123.json",
+      "sha256": "eb9fb37683d5b5f7edd69a5e30b5ccb143c2600443053ce378c49257dfc7f3de"
+    },
+    {
+      "path": "docs/data/literature_exactness_20261123.json",
+      "sha256": "4967da2afd7e712598791700f39ed7ad124821fa6130f4def354fdf297df0289"
+    }
+  ],
+  "original_report_hashes_independently_verified": [
+    {
+      "path": "/tmp/fherma-hybrid-lift-research-20261123/d51164c4fe4859b5afbc93944dbeca1d8efc2963dc92eb8779230ec3deba1468.md",
+      "sha256": "d51164c4fe4859b5afbc93944dbeca1d8efc2963dc92eb8779230ec3deba1468",
+      "manifest_sha256_matches": true
+    },
+    {
+      "path": "/tmp/fherma-hybrid-lift-research-20261123/3ab5c63b1d332741dbcce08818dca5474104c39b8f5c817fac58f92a2c18db85.md",
+      "sha256": "3ab5c63b1d332741dbcce08818dca5474104c39b8f5c817fac58f92a2c18db85",
+      "manifest_sha256_matches": true
+    },
+    {
+      "path": "/tmp/fherma-hybrid-lift-research-20261123/c4aeace23f0429bb640655e1b860f917daf5fcd7a1a89e0066b8f53f53dad982.md",
+      "sha256": "c4aeace23f0429bb640655e1b860f917daf5fcd7a1a89e0066b8f53f53dad982",
+      "manifest_sha256_matches": true
+    },
+    {
+      "path": "<local>",
+      "sha256": "f85a9f4593160ba5c5c841751bf0bbf0deeab579dd8f48fdad9bee692fd8270f",
+      "manifest_sha256_matches": true
+    }
+  ],
+  "standalone_guide_is_not_H0": {
+    "standalone_complex_length": 32768,
+    "H0_complex_length": 65536,
+    "standalone_resources_or_speed_inherited": false
+  },
+  "independent_checks": {
+    "source_sha256": "e2296cc051560cb68222ad3a56cf667c3fa89fcc133816c8478e578d4e844450",
+    "actual_guide_source_sha256": "71dd4e16af5864eb92aad6d4350632c32d7756779d996b0933551fc2e33f41e2",
+    "input_contract": "half-up to fixed grid2^-24; not relative-error conversion or mandatory RN-even of original437-bit value",
+    "actual_extraction_widths": [
+      25,
+      25,
+      25,
+      24
+    ],
+    "global_input_cases": 2123,
+    "all_single_bit_inputs": 1747,
+    "midpoint_plus_minus_one_inputs": 120,
+    "sticky_only_pairs": 80,
+    "digit_extraction_and_error_checks": 8492,
+    "half_up_differs_from_nearest_even_ties": 20,
+    "nonzero_basis_digits_quantized_to_zero": 1648,
+    "all_input_absolute_error_proof": "25th bit chooses grid interval; lower412bits residual endpoints within±2^412; centering shifts an integer number of grid steps",
+    "input_grid_error_at_most": "2^-25",
+    "smallest_nonzero_A": "2^-24",
+    "smallest_nonzero_B_operand": "2^-40",
+    "input_grid_values_are_normal_or_exact_zero": true,
+    "no_FTZ_assumption_relaxation_for_later_FFT": true,
+    "input_quantization_term": "Q=N*(d+d^2), d=2^-25",
+    "omitted_input_correction_separate_bound": "N*(1+3gamma)*(epsilon+epsilon^2)<2^-371, epsilon=delta/B",
+    "full_guide_error_over_M": 0.42002714300493765,
+    "full_guide_plus_rank_reserve": 0.43565214300493765,
+    "merged_guide_error_over_M": 0.4007154071351336,
+    "old_d3_loader_first_word": 41,
+    "required_new_d3_loader_first_word": 40,
+    "old_d3_address_mutant_missing_global_bit": 1311,
+    "old_d3_address_mutant_wrong_prime_residues": 30,
+    "loader_and_CV_FILL0_both_require_new_digit_start": true,
+    "independent_foundations": {
+      "frozen_contract_json_sha256": "c686a57fb9c2dfeb87e5122fd5bab34da9bb5adaf9c3a975c2abcd5fd13d9a74",
+      "prime_count": 30,
+      "M_bits": 900,
+      "max_abs_coefficient_over_M": 17999.570360592435,
+      "signed_rank_envelope": [
+        -18000,
+        18120
+      ],
+      "unsigned_complement_range": [
+        0,
+        36120
+      ],
+      "independent_coefficient_reconstructions": 4096,
+      "independent_four_digit_q_results": 1024,
+      "matrix_sha256": "304072cf15ef08966dbd4e423d1db01f22b63a4595515bd4f9d82aeceeaf5be9",
+      "matrix_logical_tiles": 243,
+      "max_INT32_column_sum": 8992575,
+      "scalar_sum_bound_bits": 1783,
+      "k_delta_bound_bits": 60,
+      "f2_layout_unique_scalar_addresses": [
+        2048,
+        2048,
+        2048
+      ],
+      "paired_complex_coordinates": 3072,
+      "conv_compute_mask": "0xcccccccc",
+      "conv_store_mask": "0xff00ff00",
+      "original_report_hashes_verified": 4,
+      "certified_twiddle_sha256": "f1f76ba5cc613e8fd6819996caf9e53db0cc88de492dc2194a08e0ec8712d545",
+      "scope": "독립 정수·유리수·byte 행렬·주소 모형; 실제 CUDA·GPU 실행 아님"
+    },
+    "scope": "exact integer/rational and CPU float representation checks; no new CUDA implementation or GPU execution"
+  },
+  "error_contract": {
+    "full_N": 65536,
+    "B": "2^437",
+    "q": "2^1747-9699327",
+    "gamma": 19398654,
+    "normalization": "A=m*2^-24; B_operand=m*2^-40; inverse unnormalized; result c/B^2",
+    "full_old_K_exponents": [
+      99,
+      52
+    ],
+    "full_merged_K_exponents": [
+      96,
+      49
+    ],
+    "half_old_K_exponents": [
+      93,
+      49
+    ],
+    "half_split_K_exponents": [
+      96,
+      52
+    ],
+    "full_old_guide_error_over_M": 0.42002714300493765,
+    "full_merged_guide_error_over_M": 0.4007154071351336,
+    "full_old_plus_rank_reserve": 0.43565214300493765,
+    "rank_FP32_arithmetic_reserve": "1/64",
+    "input_conversion": "fixed grid half-up; absolute error<=2^-25; original-integer RN-even not required",
+    "omitted_carry_correction": "N*(1+3gamma)*(delta/B+(delta/B)^2)<2^-371 normalized",
+    "underflow_reserve": "2^-32",
+    "primitive_graph_count_claim": 72089600,
+    "primitive_budget": 1073741824,
+    "required_conditions": [
+      "certified complex twiddle error<=u",
+      "4 separate RN real products and2 RN add/sub per complex multiply",
+      "separate RN butterfly additions",
+      "FTZ off",
+      "no FMA contraction or reassociation",
+      "specified four-term fold path",
+      "all16 complex stages",
+      "imaginary retained through GS0",
+      "exact1/N once on B input"
+    ],
+    "actual_instruction_graph_verified": false
+  },
+  "findings_resolved_in_frozen_spec": [
+    {
+      "id": "input-half-up",
+      "source": "docs/hybrid_conv_contract_20261123.md:46",
+      "condition": "relative-error/RN-even assumption replaced by exact fixed-grid absolute bound",
+      "GPU_code_verified": false
+    },
+    {
+      "id": "d3-word40",
+      "source": "docs/hybrid_conv_contract_20261123.md:40",
+      "condition": "both loader and CV_FILL0 require word41->40",
+      "mutant_input": "1<<1311",
+      "wrong_prime_residues": 30,
+      "classification": "필수 구현 조건, 현재 운영 코드의 버그 아님"
+    },
+    {
+      "id": "component-masks",
+      "source": "docs/hybrid_conv_contract_20261123.md:84",
+      "condition": "compute0xCCCCCCCC/XOR1; store0xFF00FF00; whole-warp matrix operations;64thread named barrier"
+    },
+    {
+      "id": "new-f2-helper",
+      "source": "docs/hybrid_conv_contract_20261123.md:118",
+      "condition": "new paired component ownership requires new scalar/vector addresses; no unchanged F2Rows helper reuse"
+    },
+    {
+      "id": "real-imag-lifetime",
+      "source": "work/hybrid_guide/conv_contract.py:684",
+      "condition": "both components remain through inverse; shared read completion before reuse; allAread+CTAbar before PDL trigger"
+    },
+    {
+      "id": "M30-positive-complement",
+      "source": "docs/hybrid_conv_contract_20261123.md:159",
+      "condition": "regenerate gb/M30; prefetch guideP30 despitekp30; integerloop30; complement18120-k; positiveG;negativeCfix;fullP31u32defined"
+    }
+  ],
+  "builder_checks_reviewed_not_counted_as_independent_GPU_evidence": {
+    "CPU_numerical": {
+      "conv_cases": [
+        {
+          "case": 0,
+          "bitwise_equal_complex_outputs": 768
+        },
+        {
+          "case": 1,
+          "bitwise_equal_complex_outputs": 768
+        }
+      ],
+      "full_size_conv_outputs": 65536,
+      "full_16_stage_bitwise_outputs": 65536,
+      "independent_complex128_DFT_max_abs_difference": 5.383914365550326e-06,
+      "full_inverse_max_abs_difference": 3.725290298461914e-08,
+      "scope": "deterministic CPU floating graph and source-bound ownership model; no GPU execution"
+    },
+    "input_and_integer": {
+      "input_cases": 4061,
+      "actual_packed_row_high_digit_cases": 16244,
+      "loader_word15_reuse_and_flags_cases": 16244,
+      "explicit_input_quantization_contract": {
+        "explicit_round_grid_boundary_cases": 150,
+        "sticky_only_pairs": 50,
+        "ties_where_half_up_differs_from_RN_even": 30,
+        "low_single_bits_quantized_to_zero": 1648,
+        "rounding_rule": "floor((centered_digit+2^412)/2^413); fixed2^-24 grid, half-up, not integer-to-float RN-even",
+        "input_error_model": "absolute <=2^-25 relative to centered_digit/B; no relative-error assumption for small digits",
+        "input_A_smallest_nonzero": 5.960464477539063e-08,
+        "input_B_smallest_nonzero": 9.094947017729282e-13,
+        "input_subnormal_count_by_construction": 0,
+        "intermediate_subnormals_tested_exhaustively": false
+      },
+      "input_layouts": [
+        {
+          "first_word": 0,
+          "first_byte_in_row": 0,
+          "input_bytes": 55,
+          "low_bit_offset": 0,
+          "digit_bits": 437
+        },
+        {
+          "first_word": 13,
+          "first_byte_in_row": 2,
+          "input_bytes": 56,
+          "low_bit_offset": 5,
+          "digit_bits": 437
+        },
+        {
+          "first_word": 27,
+          "first_byte_in_row": 1,
+          "input_bytes": 55,
+          "low_bit_offset": 2,
+          "digit_bits": 437
+        },
+        {
+          "first_word": 40,
+          "first_byte_in_row": 3,
+          "input_bytes": 56,
+          "low_bit_offset": 7,
+          "digit_bits": 436
+        }
+      ],
+      "small_exact_integer_ring_coefficients": 80,
+      "small_four_digit_guide_and_M30_rank_checks": 320,
+      "small_max_guide_error_over_M": 2.466692061095357e-07,
+      "small_max_rank_rounding_error": 7.79467137861928e-06,
+      "double_inverse_normalization_mutants_detected": 31,
+      "new_CRT_scalar_byte_matrix_outputs": 80,
+      "missing_high_rank_byte_mutants": 80,
+      "missing_Cfix_mutants": 80,
+      "input_function_source_sha256": "f920cd9aa5928d05558b40d656d3b17155c8bd760f5994d2014451839d52260d"
+    },
+    "cross_stage_ownership": {
+      "conv_f2_i1_input_scalar_addresses_per_digit": 131072,
+      "i1_real_output_addresses_per_digit": 65536,
+      "actual_PS_stride": 34,
+      "f2_guide_CTAs": 64,
+      "f2_exact_CTAs": 960,
+      "f2_combined_grid": [
+        32,
+        32
+      ],
+      "i1_combined_grid": [
+        16,
+        31
+      ],
+      "guide_f2_layout_unique_scalar_addresses": [
+        2048,
+        2048,
+        2048
+      ],
+      "four_guide_exchange_buffers_bytes": 32768,
+      "i1_existing_shared_reused_componentwise_bytes": 8192,
+      "i1_source_formula_shared_permutation_words": 512,
+      "i1_component_reuse_required_order": "storeR;syncwarp;readR;syncwarp;storeI;syncwarp;readI;syncwarp for each of two exchanges",
+      "cross_CTA_input_output_overlap_in_same_column_ownership": 0,
+      "scope": "proposed mixed ownership, not compiled memory instructions or occupancy evidence"
+    },
+    "review_method": "actual source and frozen result inspected; not a CUDA kernel execution; reviewer independent tests kept separate"
+  },
+  "implementation_gates_open": [
+    "actual loader and CV_FILL0 helpers, masks, raw signs and shuffle participation",
+    "actual q7 mixed-path matrix participation, named barriers and certified twiddle indexing",
+    "actual RN/FTZ/FMA operation graph, overflow/underflow and1/64 rank arithmetic bound",
+    "native/PTX register count, spills and occupancy resources",
+    "new f2 shared helpers, both-component lifetimes and PDL graph ordering",
+    "i1 shared reuse, no guide next-column prefetch, GS0 imaginary lifetime and full dependency wait",
+    "M30 host constants, byte-fragment ownership, carry and final q reduction",
+    "128 products and repeated-call GPU correctness plus measured performance"
+  ],
+  "costs_not_speed_predictions": {
+    "complex_butterflies_per_product": 6291456,
+    "complex_butterflies_per128_products": 805306368,
+    "additional_logical_global_traffic_bytes_per128_products": 805306368,
+    "conv_INT8_MMA_removed": false,
+    "CRT243_is_logical_tiles_not_native_count": true
+  },
+  "GPU_submitted": false,
+  "leaderboard_adopted": false,
+  "new_CUDA_implementation_created_by_reviewer": false,
+  "reproduce_independent": "python3 -B work/hybrid_guide/review_conv_contract.py",
+  "review_document": {
+    "path": "docs/hybrid_conv_contract_review_20261123.md",
+    "sha256": "724290872f2e78d099e714b830ea29fbbaebcdd47f3e706c10c660b22e864ebd"
+  }
+}

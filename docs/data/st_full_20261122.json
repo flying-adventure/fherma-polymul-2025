@@ -1,0 +1,268 @@
+{
+  "run": {
+    "id": "6b03009c539d6349959bdf4c",
+    "status": "finished",
+    "cases": 7,
+    "passed": 5,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 7,
+        "passed": 5,
+        "unjudged": 0,
+        "lost": 2,
+        "seconds": {
+          "min": 0.011324706,
+          "median": 0.011356145,
+          "mean": 0.0113596062,
+          "max": 0.011387764
+        },
+        "memory_mb": {
+          "min": 25092,
+          "median": 25092,
+          "max": 25092
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 6299,
+            "max": 6299
+          },
+          "gpu_power_w": {
+            "min": 610.2,
+            "max": 610.2
+          },
+          "gpu_util_pct": {
+            "min": 99,
+            "max": 99
+          },
+          "gpu_mem_util_pct": {
+            "min": 32,
+            "max": 32
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 68,
+            "max": 68
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.082505463,
+            "total": 0.412118152
+          },
+          "d2h_s": {
+            "median": 0.070390589,
+            "total": 0.35554026600000005
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "ok",
+            "seconds": 0.011324706,
+            "memory_mb": 25092,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082204801,
+              "d2h_s": 0.070728805
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "6ed75ff80e0681caa08c7db1fd5328df01c7a3904e1249a45fadb002192b1984"
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011350433,
+            "memory_mb": 25092,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082663064,
+              "d2h_s": 0.070338916
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011356145,
+            "memory_mb": 25092,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082505463,
+              "d2h_s": 0.073933195
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          },
+          {
+            "seed": 3,
+            "status": "ok",
+            "seconds": 0.011378983,
+            "memory_mb": 25092,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082550544,
+              "d2h_s": 0.070390589
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0ef6a38d1ca057cc6ada482cdb5df1295780bf669ff2d98df92147ad7a044f6e"
+          },
+          {
+            "seed": 4,
+            "status": "ok",
+            "seconds": 0.011387764,
+            "memory_mb": 25092,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.08219428,
+              "d2h_s": 0.070148761
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "112a605bf95186d68f419fa6850268ae86d65e8da51c3f3a9a36921bc3dff7de"
+          },
+          {
+            "seed": 5,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 25092,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: N 74:84093/1081.9 75:0/0.0 77:0/0.0 78:313/0.0 79:344/0.0 80:84987/1119.3 81:0/0.0 ok7f ps0 n7",
+            "output_sha": null
+          },
+          {
+            "seed": 6,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 25092,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: S 55,2378,23,11247;61,2369,23,11295;64,2360,21,11326;66,2361,21,11330;67,2355,19,11354;68,2355,20,11360;68,2351,18,11374;68,2353,15,11370;F107 G110 L13 W0/0 X4",
+            "output_sha": null
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T14:49:18.157Z",
+    "finished_at": "2026-11-22T14:55:10.747Z"
+  },
+  "commit": "4424362b7d26788f3642e158d24c50db25d656c3",
+  "label": "st-full",
+  "job_id": "6b030078539d6349959bdb9a",
+  "state_diagnostics": [
+    {
+      "temp_C": 55,
+      "clock_MHz": 2378,
+      "clock_delta_MHz": 23,
+      "inner_us": 11247
+    },
+    {
+      "temp_C": 61,
+      "clock_MHz": 2369,
+      "clock_delta_MHz": 23,
+      "inner_us": 11295
+    },
+    {
+      "temp_C": 64,
+      "clock_MHz": 2360,
+      "clock_delta_MHz": 21,
+      "inner_us": 11326
+    },
+    {
+      "temp_C": 66,
+      "clock_MHz": 2361,
+      "clock_delta_MHz": 21,
+      "inner_us": 11330
+    },
+    {
+      "temp_C": 67,
+      "clock_MHz": 2355,
+      "clock_delta_MHz": 19,
+      "inner_us": 11354
+    },
+    {
+      "temp_C": 68,
+      "clock_MHz": 2355,
+      "clock_delta_MHz": 20,
+      "inner_us": 11360
+    },
+    {
+      "temp_C": 68,
+      "clock_MHz": 2351,
+      "clock_delta_MHz": 18,
+      "inner_us": 11374
+    },
+    {
+      "temp_C": 68,
+      "clock_MHz": 2353,
+      "clock_delta_MHz": 15,
+      "inner_us": 11370
+    }
+  ],
+  "source_configuration": {
+    "DIAG_STATE": 1,
+    "WARM_HOT_MS": 0,
+    "WARM_SLEEP_US": 0
+  },
+  "scope": "old release state diagnostic with unlimited warm duty,not current best code;first diagnostic includes harness warmup",
+  "decision": "warming above60C yields no new speed improvement;retain existing temperature policy;no new temperature experiment",
+  "adopted": false,
+  "all5_passed_case_SHA_match_GPU_table2": true
+}

@@ -1,0 +1,150 @@
+{
+  "candidate": "7e496f5783c6062047fa1dea53541180cf8caf5e",
+  "bench_commit": "92c07d37f907b0040a387ef75f1f9ba75684e254",
+  "run": {
+    "id": "6b02ec55539d634995999a54",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011539,
+          "median": 0.011539487000000001,
+          "mean": 0.011539487000000001,
+          "max": 0.011539974
+        },
+        "memory_mb": {
+          "min": 19648.5,
+          "median": 19648.5,
+          "max": 19648.5
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 11345,
+            "max": 11345
+          },
+          "gpu_power_w": {
+            "min": 603.8,
+            "max": 603.8
+          },
+          "gpu_util_pct": {
+            "min": 99,
+            "max": 99
+          },
+          "gpu_mem_util_pct": {
+            "min": 50,
+            "max": 50
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 59,
+            "max": 59
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0808333175,
+            "total": 0.161666635
+          },
+          "d2h_s": {
+            "median": 0.0697968005,
+            "total": 0.139593601
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19648.5,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: E p0=0/0/0 p1=0/0/0 p2=0/0/0 p3=0/0/0 p4=0 p5=0 T r=58/41/16/31 h=57/43/16/29",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011539974,
+            "memory_mb": 19648.5,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081191388,
+              "d2h_s": 0.070136182
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011539,
+            "memory_mb": 19648.5,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080475247,
+              "d2h_s": 0.069457419
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T13:21:26.403Z",
+    "finished_at": "2026-11-22T13:24:56.661Z"
+  },
+  "all_extreme_patterns_match": true,
+  "normal_case_SHA_matches_GPU_reference": true,
+  "standalone_stage_us": {
+    "reference": [
+      58,
+      41,
+      16,
+      31
+    ],
+    "candidate": [
+      57,
+      43,
+      16,
+      29
+    ]
+  },
+  "timing_scope": "5 warmup,31 sample medians,cache-hot fake single product,no prefetch;not128-product PDL decomposition or measured mixed residency",
+  "decision": "reject32-register one-column inverse follow-up burst/scored6;no regression-cause attribution from standalone diagnostic",
+  "adopted": false
+}

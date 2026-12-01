@@ -1,0 +1,12 @@
+{
+  "label": "bench-conv-owner",
+  "commit": "31b5ea63114cadde6289f2c08dffcc80db76669b",
+  "branch": "bench-conv-owner",
+  "seeds": 3,
+  "remote_verified": true,
+  "adopted": false,
+  "queued": true,
+  "queued_at": "2026-11-23T16:08:59.219526+09:00",
+  "runner_was_running": true,
+  "runner_restarted": false
+}

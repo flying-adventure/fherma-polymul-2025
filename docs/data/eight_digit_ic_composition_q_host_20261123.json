@@ -1,0 +1,17 @@
+{
+  "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+  "host_cpp_sha256": "19f2ebad07d7b7fd8edb3a6811e6dd3ab0ae5921113aa011e13d3dbe08f589c1",
+  "ASan_UBSan": "pass",
+  "extracted_CUDA_arithmetic": "pointwise=262144 quadratic_boundary_outputs=839808 dft4_outputs=65536 cv=3200000 final=36864 overflow_mutants=16",
+  "decoded_input_weights": 8192,
+  "decoded_CRT_bytes": 121856,
+  "decoded_roots_and_Shoup_companions": 96,
+  "cv_quotient_error_bound": 0.024967954515993786,
+  "cv_output_over_p_range": [
+    0.47503204548400624,
+    1.5249679545159938
+  ],
+  "actual_unsigned_scope": "A<p,B<2p; sumA<2p,sumB reduced<2p; t0,t1,t2<2p; both output coordinates<4p; spatial inverse inputs reduced<2p",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

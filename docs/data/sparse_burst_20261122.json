@@ -1,0 +1,189 @@
+{
+  "bench_commit": "cc5f1076f510f53ef455067b14d55a27fb6095cd",
+  "run": {
+    "id": "6b02e403539d63499597e113",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.010972542,
+          "median": 0.010984556999999999,
+          "mean": 0.010984556999999999,
+          "max": 0.010996572
+        },
+        "memory_mb": {
+          "min": 19649.5,
+          "median": 19649.5,
+          "max": 19649.5
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 6299,
+            "max": 6299
+          },
+          "gpu_power_w": {
+            "min": 607.7,
+            "max": 607.7
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 61,
+            "max": 61
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 58,
+            "max": 58
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.081498717,
+            "total": 0.162997434
+          },
+          "d2h_s": {
+            "median": 0.070629473,
+            "total": 0.141258946
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19649.5,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: S r=64/180 s=185/673 k=369/1402 r2=64/180 s2=185/673 k2=369/1402 c0 n36 o2/2",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.010972542,
+            "memory_mb": 19649.5,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081488109,
+              "d2h_s": 0.070394083
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.010996572,
+            "memory_mb": 19649.5,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081509325,
+              "d2h_s": 0.070864863
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T12:45:55.771Z",
+    "finished_at": "2026-11-22T12:49:06.993Z"
+  },
+  "same_run_us": {
+    "r": [
+      64,
+      180
+    ],
+    "s": [
+      185,
+      673
+    ],
+    "k": [
+      369,
+      1402
+    ],
+    "r2": [
+      64,
+      180
+    ],
+    "s2": [
+      185,
+      673
+    ],
+    "k2": [
+      369,
+      1402
+    ]
+  },
+  "duplicate_noise_us_rounded": [
+    0,
+    0
+  ],
+  "speed_ratio_to_reference": {
+    "s": [
+      2.890625,
+      3.738888888888889
+    ],
+    "k": [
+      5.765625,
+      7.788888888888889
+    ]
+  },
+  "passes": {
+    "s": [
+      false,
+      false
+    ],
+    "k": [
+      false,
+      false
+    ]
+  },
+  "all_GPU_arithmetic_outputs_correct": 3809280,
+  "normal_SHA_matches_GPU_reference": true,
+  "occupancy_api_min_max": [
+    2,
+    2
+  ],
+  "decision": "reject these runtime4-term sparse Shoup and K2RED implementations;no full NTT integration or scored6",
+  "scope": "1024 repeated constant products,1/4 chains,36 balanced rounds;not whole NTT or application speed",
+  "adopted": false
+}

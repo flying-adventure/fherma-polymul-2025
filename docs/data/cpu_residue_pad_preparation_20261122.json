@@ -1,0 +1,161 @@
+{
+  "base": "01e50ca9970ea92d95744abe9e55d7c23ed8b79a",
+  "source_sha256": "ea5c720b90134ce513150c74454c522d45cb133b8a866c61f86655362f8fd32b",
+  "pad_u64": 8,
+  "native_ptx_cmake_link": true,
+  "off_cpu_object_exact_parent": true,
+  "builds": [
+    {
+      "variant": "on",
+      "gpu5_exact": true,
+      "all_stack_local_zero": true,
+      "kernel_hashes": {
+        "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+        "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+        "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+      },
+      "resources": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n"
+    },
+    {
+      "variant": "off",
+      "gpu5_exact": true,
+      "all_stack_local_zero": true,
+      "kernel_hashes": {
+        "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+        "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+        "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+      },
+      "resources": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n"
+    }
+  ],
+  "layouts": [
+    {
+      "logn": 4,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 5,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 6,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 7,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 8,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 9,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 10,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 11,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 12,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 13,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 14,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 15,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    },
+    {
+      "logn": 16,
+      "planes": 160,
+      "all_64B_aligned": true,
+      "disjoint": true,
+      "extra_bytes_per_product": 10240
+    }
+  ],
+  "address_classes": [
+    {
+      "pad_u64": 0,
+      "all80_distinct_offsets_mod4096": 1,
+      "all80_max_multiplicity": 80,
+      "one_digit_10_primes_distinct_offsets_mod4096": 1,
+      "one_digit_max_multiplicity": 10,
+      "a_to_b_offset_mod4096": 0
+    },
+    {
+      "pad_u64": 8,
+      "all80_distinct_offsets_mod4096": 64,
+      "all80_max_multiplicity": 2,
+      "one_digit_10_primes_distinct_offsets_mod4096": 8,
+      "one_digit_max_multiplicity": 2,
+      "a_to_b_offset_mod4096": 1024
+    }
+  ],
+  "small_schoolbook_cases": 70,
+  "small_asan_ubsan_pass": true,
+  "canary_calls": 3,
+  "canary_products_per_call": 3,
+  "untouched_canary_words": 3840,
+  "full_N": 65536,
+  "full_products": 8,
+  "full_threads": 12,
+  "full_bytes": 115343360,
+  "full_sha256": "8565ee3932cdb3961823f7fc02d575414b6712c0e9163737878fdd135fff6dfe",
+  "full_compared_to_existing_verified_cpu_output": true,
+  "fresh_official_oracle": false,
+  "native_cpu_speed_measured": false,
+  "queued": false,
+  "candidate_commit": "75bff28abe919ab242a4ff01e9767724b9355773"
+}

@@ -1,0 +1,23 @@
+{
+  "source_sha256": "b4e94e9b709b2f90607e60dc1a1a8d87036154567fa1cfb4ed177d38dcd4bff3",
+  "extracted_cpp_sha256": "03e02e578c451cdc82f0242dc6d8eb7785b621fe449de8e294971ae93999f622",
+  "ASan_UBSan": "pass",
+  "source_functions_unchanged_from_carry_reference": [
+    "void fherma_h2d(",
+    "fherma::Outputs fherma_d2h(",
+    "k_i1(",
+    "k_crt(",
+    "k_crt8("
+  ],
+  "barrier_calls_identical": true,
+  "work_buffer_allocation_identical": true,
+  "all_jobs_once": 16384,
+  "shared_read_addresses_match_original_layout": 2048,
+  "input_tail_bytes": 8,
+  "allocated_input_padding_bytes": 256,
+  "fixed_grid_mutant_caught": true,
+  "stdout": "jobs=16384 addresses=2048 extra_bytes=8",
+  "host_rejects_other_grids_and_prime_counts": true,
+  "scope": "actual schedule and address expressions; unchanged shared layout and barriers; not GPU lane execution or race checking",
+  "GPU_correctness_verified": false
+}

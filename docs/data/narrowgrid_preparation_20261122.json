@@ -1,0 +1,100 @@
+{
+  "baseline": "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc",
+  "kernel_hashes": {
+    "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+    "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+    "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+    "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+    "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+  },
+  "all_5_equal_baseline": true,
+  "all_stack_local_zero": true,
+  "resources": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _ZN5bench14compare_outputEPKjS1_mPy:\n  REG:18 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:928 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN9benchfill6k_fillEPjyj:\n  REG:12 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:916 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/solve.cu\nptxasOptions =  --generate-line-info \n\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf6k_crt8ILi0EEEvPKjPjPK5uint2iS3_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf5k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf4k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf4k_f2ILi0EEEvPKjPjS3_PK5uint2S3_S7_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN42v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc78_GLOBAL__N__96401069_45_v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc_cu_bace21cf6k_convILi0EEEvPKjS3_PjS4_PK5uint2S7_S7_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc.cu\nptxasOptions =  --generate-line-info \n",
+  "layout": [
+    {
+      "grid": 256,
+      "pairs_per_block": {
+        "8": 256
+      },
+      "coefficients": 65536,
+      "prefetch_lines": 112640
+    },
+    {
+      "grid": 264,
+      "pairs_per_block": {
+        "7": 64,
+        "8": 200
+      },
+      "coefficients": 65536,
+      "prefetch_lines": 112640
+    },
+    {
+      "grid": 272,
+      "pairs_per_block": {
+        "7": 128,
+        "8": 144
+      },
+      "coefficients": 65536,
+      "prefetch_lines": 112640
+    },
+    {
+      "grid": 280,
+      "pairs_per_block": {
+        "7": 192,
+        "8": 88
+      },
+      "coefficients": 65536,
+      "prefetch_lines": 112640
+    },
+    {
+      "grid": 288,
+      "pairs_per_block": {
+        "7": 256,
+        "8": 32
+      },
+      "coefficients": 65536,
+      "prefetch_lines": 112640
+    },
+    {
+      "grid": 292,
+      "pairs_per_block": {
+        "7": 288,
+        "8": 4
+      },
+      "coefficients": 65536,
+      "prefetch_lines": 112640
+    },
+    {
+      "grid": 296,
+      "pairs_per_block": {
+        "6": 24,
+        "7": 272
+      },
+      "coefficients": 65536,
+      "prefetch_lines": 112640
+    },
+    {
+      "grid": 320,
+      "pairs_per_block": {
+        "6": 192,
+        "7": 128
+      },
+      "coefficients": 65536,
+      "prefetch_lines": 112640
+    },
+    {
+      "grid": 376,
+      "pairs_per_block": {
+        "5": 208,
+        "6": 168
+      },
+      "coefficients": 65536,
+      "prefetch_lines": 112640
+    }
+  ],
+  "gpu_validation": false,
+  "bench_commit": "c2f632bea7cfa75181c9ca0d8f5964704cda4927",
+  "queued": true,
+  "queue_order": "after bench-carveout",
+  "backup": "queue.tsv.before-narrowgrid-priority-20261122-174848"
+}

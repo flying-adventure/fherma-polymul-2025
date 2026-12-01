@@ -1,0 +1,178 @@
+{
+  "scope": "CPU complex64 radix2 full65536/packed32768 FFT graphs with separately rounded operations, quantized24-bit balanced digits; exact3-prime reference; finite tests do NOT prove a universal FFT bound or GPU accuracy/performance",
+  "numpy_version": "2.5.5",
+  "source_sha256": "d2f9d54eb841da044fec81e1f048300776946298410341e70f90a879a87f6664",
+  "certified_twiddle_table_sha256": "f1f76ba5cc613e8fd6819996caf9e53db0cc88de492dc2194a08e0ec8712d545",
+  "degree": 65536,
+  "input_digit_fraction_bits": 24,
+  "input_quantization_error_tested": false,
+  "reference_primes": [
+    1073479681,
+    1071513601,
+    1070727169
+  ],
+  "reference_product_exceeds_twice_exact_bound": true,
+  "reference_extreme_closed_forms_checked": 524288,
+  "cases": [
+    {
+      "pattern": "random_balanced",
+      "path": "full_complex",
+      "complex_transform_length": 65536,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        1.8241159773680916e-05,
+        8.818418095363519e-06,
+        3.324958397095216e-06,
+        1.0262485836176548e-12
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "random_balanced",
+      "path": "half_complex",
+      "complex_transform_length": 32768,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        2.2471918726423794e-05,
+        1.203158963214036e-05,
+        4.121859048047214e-06,
+        1.2087836167712158e-12
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "random_balanced",
+      "path": "half_split_256_128",
+      "complex_transform_length": 32768,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        2.107170265255033e-05,
+        1.2071031543303788e-05,
+        5.607684080040481e-06,
+        1.5037831451562839e-12
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "constant_maximum",
+      "path": "full_complex",
+      "complex_transform_length": 65536,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        0.0051637611705823445,
+        0.002722821388058978,
+        0.0010138728098561497,
+        5.389732857516396e-10
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "constant_maximum",
+      "path": "half_complex",
+      "complex_transform_length": 32768,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        0.005159843751032279,
+        0.002720955149545128,
+        0.0010114198898945317,
+        5.087043023153275e-10
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "constant_maximum",
+      "path": "half_split_256_128",
+      "complex_transform_length": 32768,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        0.005179843208735244,
+        0.0027304827882737304,
+        0.0010138834285572823,
+        5.106891536882004e-10
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "alternating_maximum",
+      "path": "full_complex",
+      "complex_transform_length": 65536,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        0.0051637611705823445,
+        0.002722821388058978,
+        0.0010138728098561497,
+        5.389732857516396e-10
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "alternating_maximum",
+      "path": "half_complex",
+      "complex_transform_length": 32768,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        0.005159843751032279,
+        0.002720955149545128,
+        0.0010114198898945317,
+        5.087043023153275e-10
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "alternating_maximum",
+      "path": "half_split_256_128",
+      "complex_transform_length": 32768,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        0.005179843208735244,
+        0.0027304827882737304,
+        0.0010138834285572823,
+        5.106891536882004e-10
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "last_coefficient_impulse",
+      "path": "full_complex",
+      "complex_transform_length": 65536,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        1.070391161104633e-07,
+        6.487538205902377e-08,
+        2.1501209014302924e-08,
+        7.141839011160003e-15
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "last_coefficient_impulse",
+      "path": "half_complex",
+      "complex_transform_length": 32768,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        1.338025339829733e-07,
+        7.65735500226259e-08,
+        2.7449555836671734e-08,
+        8.714551569250061e-15
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    },
+    {
+      "pattern": "last_coefficient_impulse",
+      "path": "half_split_256_128",
+      "complex_transform_length": 32768,
+      "exact_outputs_checked": 262144,
+      "max_guide_error_over_M_per_digit": [
+        1.4434804977494418e-07,
+        8.433907452338864e-08,
+        2.756503162733113e-08,
+        1.0297735247009443e-14
+      ],
+      "passes_31_over_64_budget_for_this_input": true
+    }
+  ],
+  "outputs_checked": 3145728,
+  "FFT_error_bound_proved": false,
+  "GPU_implemented": false,
+  "GPU_speed_verified": false
+}

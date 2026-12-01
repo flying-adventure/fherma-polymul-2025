@@ -1,0 +1,164 @@
+{
+  "status": "PASS_LOCAL_BENCH_REVIEW_GPU_GATE_REQUIRED",
+  "artifact": "/tmp/fherma-eight-sign-bench-20261124",
+  "source_sha256": "551d51297744ac8180c29247f4841f2dacb20d3ddc6d721674d3fc6f13ae4792",
+  "manifest_sha256": "397af91f6bfce200a1b536793aa0bb6af753333a1d7f5df87b7c66213d930622",
+  "binary_sha256": "4f6ca7fb2f67b3f4d46f76ce9827e7cb5489a5faca23895580c4d3c597a40780",
+  "source_files_verified": {
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.inc": "59a8fbb7d9162e6e7e9ea9d5a2ef8f7bcdb1127778bbd29c7c37199a46021060",
+    "CMakeLists.txt": "0c302d13975a27c7e94434ad85d0e5c42967d3cceafe4bc41328831b28e5c5c9",
+    "v_74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad.inc": "e883f746e2664f73a9eccc20668746fe7d8a11dfa755d07e806acd92c8757972",
+    "v_bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64.cu": "229dad50859dfeec632169b4013e6eb4f153e36de0f7caac2e2c12f1e1bd612f",
+    "fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+    "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+    "mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "v_bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64.inc": "99c25ef2a807e965aaf25c7d3ca594172219972ab9503567ce83e6b61319f2c7",
+    "README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+    "solve.cu": "551d51297744ac8180c29247f4841f2dacb20d3ddc6d721674d3fc6f13ae4792",
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.cu": "3988acb2a3c5ce349b02822db67aab2a26afba7b3112f3a30dd59f18ff3dde33",
+    "v_74c94c1897a6355781fb0cf401eb984d3a6d582f1d7f70a3a006e50a2927ebad.cu": "f7723def7809fcfe93ea79563bb81e354f49130975eba616f74161fa3f3c2093",
+    "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457"
+  },
+  "original_commits_verified": [
+    "07df798f15e4f64431f964e65b5b5a370c061d68",
+    "6e58dcf40266cd4c5ab6af06f33ba222aff255b2",
+    "df45f452a71b95655da8edb6989f7a6fbce73ce1"
+  ],
+  "all_15_raw_kernels_match": true,
+  "independent_native": {
+    "r": {
+      "k_crt8": {
+        "words": 6912,
+        "sha256": "7dce14cf5e09a160dc898dd102e16e297747e126b6a93ac387d0b2d607e1897c"
+      },
+      "k_crt": {
+        "words": 11344,
+        "sha256": "a3034aa1b79417525958e7231846f69ebd07481d8c30a31d019aa5d25fc681e3"
+      },
+      "k_i1": {
+        "words": 768,
+        "sha256": "dac2a10141d14f383c6c2f5449a33602be3bc1e59a1a1c6c7c4bd2687c3314a7"
+      },
+      "k_f2": {
+        "words": 7392,
+        "sha256": "404e1497cdd1f6f4205d5b63025977608661012d6403b7bb099a8facd603081f"
+      },
+      "k_conv": {
+        "words": 3072,
+        "sha256": "a91e45d0ea53d22312a6355a15ee10748c5a9a32b1c6b9bbf4f21c80c3c7fd1d"
+      }
+    },
+    "t": {
+      "k_crt8": {
+        "words": 5904,
+        "sha256": "a011256411ae6f98f5666e440da8275504f8808890c3c439bca87a6e841f21bf"
+      },
+      "k_crt": {
+        "words": 11568,
+        "sha256": "e720bc0864eda0d65223bfdbf93e4f19598ce6938b6fbb757e7a716b76996f5b"
+      },
+      "k_i1": {
+        "words": 816,
+        "sha256": "eeeb948b7abdb2e8b55410aa5145f4518d43ac77ffc9018db64bc6bccd3c237a"
+      },
+      "k_f2": {
+        "words": 17600,
+        "sha256": "87db28d85b6daeb2a28260cb80ebce46b7f61489966ee6a044923f784ac644bf"
+      },
+      "k_conv": {
+        "words": 7072,
+        "sha256": "ada8bfddb91912466238fdac0738914bbe247e0eaaf34c0af7e1a218fbec9be2"
+      }
+    },
+    "s": {
+      "k_crt8": {
+        "words": 5904,
+        "sha256": "a011256411ae6f98f5666e440da8275504f8808890c3c439bca87a6e841f21bf"
+      },
+      "k_crt": {
+        "words": 11568,
+        "sha256": "e720bc0864eda0d65223bfdbf93e4f19598ce6938b6fbb757e7a716b76996f5b"
+      },
+      "k_i1": {
+        "words": 816,
+        "sha256": "eeeb948b7abdb2e8b55410aa5145f4518d43ac77ffc9018db64bc6bccd3c237a"
+      },
+      "k_f2": {
+        "words": 17600,
+        "sha256": "87db28d85b6daeb2a28260cb80ebce46b7f61489966ee6a044923f784ac644bf"
+      },
+      "k_conv": {
+        "words": 5824,
+        "sha256": "a3db49b96acbdafa16484cb48463c75ef4998ace724b029d8320c75e39e7c605"
+      }
+    }
+  },
+  "all_inc_reconstructed_with_only_allowed_init_changes": true,
+  "actual_state_configurations_checked": true,
+  "schedule_rounds": 48,
+  "position_counts": [
+    {
+      "0": 8,
+      "1": 8,
+      "2": 8,
+      "3": 8,
+      "4": 8,
+      "5": 8
+    },
+    {
+      "1": 8,
+      "2": 8,
+      "3": 8,
+      "4": 8,
+      "5": 8,
+      "0": 8
+    },
+    {
+      "2": 8,
+      "3": 8,
+      "4": 8,
+      "5": 8,
+      "0": 8,
+      "1": 8
+    },
+    {
+      "3": 8,
+      "4": 8,
+      "5": 8,
+      "0": 8,
+      "1": 8,
+      "2": 8
+    },
+    {
+      "4": 8,
+      "5": 8,
+      "0": 8,
+      "1": 8,
+      "2": 8,
+      "3": 8
+    },
+    {
+      "5": 8,
+      "0": 8,
+      "1": 8,
+      "2": 8,
+      "3": 8,
+      "4": 8
+    }
+  ],
+  "known_device_bytes": 34108494592,
+  "minimum_free_bytes": 35182236416,
+  "note_limit_characters": 127,
+  "normal_variant": "QICT-sign",
+  "correctness_or_timing_error_invalidates_burst": true,
+  "limitations": [
+    "180-second checkpoint budget cannot abort an in-flight CUDA call.",
+    "Partial candidate init before returning State may not be recovered by outer cleanup.",
+    "Inherited init softens persisting-L2 configuration failure; do not claim identical init error handling.",
+    "Initial guard fill differs from standalone; valid inputs are replaced and guards must not affect outputs."
+  ],
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued": false,
+  "adopted": false
+}

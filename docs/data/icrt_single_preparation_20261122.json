@@ -1,0 +1,204 @@
+{
+  "parent": "130e89586f96bf31370b39f764cee639dc914269",
+  "native_ptx_cmake_link": true,
+  "all_stack_local_zero": true,
+  "off_all6_exact_parent": true,
+  "on_other5_exact_parent": true,
+  "registers": {
+    "on": {
+      "k_crt8": 128,
+      "k_crt": 122,
+      "k_i1": 72,
+      "k_f2": 116,
+      "k_conv": 96,
+      "k_icrt64": 124
+    },
+    "off": {
+      "k_crt8": 128,
+      "k_crt": 122,
+      "k_i1": 72,
+      "k_f2": 116,
+      "k_conv": 96,
+      "k_icrt64": 121
+    }
+  },
+  "static_shared_includes_reserved": {
+    "on": {
+      "k_crt8": 1024,
+      "k_crt": 1024,
+      "k_i1": 9216,
+      "k_f2": 17472,
+      "k_conv": 1056,
+      "k_icrt64": 1024
+    },
+    "off": {
+      "k_crt8": 1024,
+      "k_crt": 1024,
+      "k_i1": 9216,
+      "k_f2": 17472,
+      "k_conv": 1056,
+      "k_icrt64": 1024
+    }
+  },
+  "static_kernels": {
+    "parent": {
+      "k_crt8": {
+        "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "instructions": 3520,
+        "shfl": 60,
+        "imad_hi": 2
+      },
+      "k_crt": {
+        "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "instructions": 5672,
+        "shfl": 194,
+        "imad_hi": 6
+      },
+      "k_i1": {
+        "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+        "instructions": 336,
+        "shfl": 0,
+        "imad_hi": 24
+      },
+      "k_f2": {
+        "sha256": "3888646849d96254c9dc0e31cc8de703def38f97e43d7f18bb142d56eb1f3de8",
+        "instructions": 4112,
+        "shfl": 32,
+        "imad_hi": 488
+      },
+      "k_conv": {
+        "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "instructions": 1536,
+        "shfl": 0,
+        "imad_hi": 70
+      },
+      "k_icrt64": {
+        "sha256": "bbbfba8e82b87abbd15732ca4f20786e084a35686d1d09ffa44f9f3fcaa057ed",
+        "instructions": 6360,
+        "shfl": 256,
+        "imad_hi": 176
+      }
+    },
+    "on": {
+      "k_crt8": {
+        "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "instructions": 3520,
+        "shfl": 60,
+        "imad_hi": 2
+      },
+      "k_crt": {
+        "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "instructions": 5672,
+        "shfl": 194,
+        "imad_hi": 6
+      },
+      "k_i1": {
+        "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+        "instructions": 336,
+        "shfl": 0,
+        "imad_hi": 24
+      },
+      "k_f2": {
+        "sha256": "3888646849d96254c9dc0e31cc8de703def38f97e43d7f18bb142d56eb1f3de8",
+        "instructions": 4112,
+        "shfl": 32,
+        "imad_hi": 488
+      },
+      "k_conv": {
+        "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "instructions": 1536,
+        "shfl": 0,
+        "imad_hi": 70
+      },
+      "k_icrt64": {
+        "sha256": "374587cb008b68bc292c659670048cae01e65039bf6a3fa9f6cbf7cb864875ba",
+        "instructions": 5040,
+        "shfl": 160,
+        "imad_hi": 88
+      }
+    }
+  },
+  "resources": {
+    "on": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:72 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:116 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e38k_icrt64EPKjPjPK5uint2S5_iS1_:\n  REG:124 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:40 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n",
+    "off": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:72 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:116 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e38k_icrt64EPKjPjPK5uint2S5_iS1_:\n  REG:121 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n"
+  },
+  "model": {
+    "source_sha256": "d4fd45801b3cec12805d0107f50e7f89a844e9afb4871b8131f216034488e2fc",
+    "exact_lazy_residues": 2126848,
+    "mutants_detected": {
+      "no_init": true,
+      "old_tw": true,
+      "old_store": true
+    },
+    "plane_unique_load_words": 65536,
+    "shared_unique_words": 8192,
+    "zero_prime31_words": 256,
+    "grid_ownership": {
+      "128": {
+        "jobs": 1024,
+        "output_coefficients": 65536,
+        "prefetch_lines": 112640
+      },
+      "188": {
+        "jobs": 1024,
+        "output_coefficients": 65536,
+        "prefetch_lines": 112640
+      },
+      "256": {
+        "jobs": 1024,
+        "output_coefficients": 65536,
+        "prefetch_lines": 112640
+      },
+      "272": {
+        "jobs": 1024,
+        "output_coefficients": 65536,
+        "prefetch_lines": 112640
+      },
+      "376": {
+        "jobs": 1024,
+        "output_coefficients": 65536,
+        "prefetch_lines": 112640
+      },
+      "512": {
+        "jobs": 1024,
+        "output_coefficients": 65536,
+        "prefetch_lines": 112640
+      },
+      "1024": {
+        "jobs": 1024,
+        "output_coefficients": 65536,
+        "prefetch_lines": 112640
+      }
+    },
+    "load_useful_bytes_per_warp": 128,
+    "load_sector_bytes": 512,
+    "read_request_ratio": 4,
+    "parent_read_request_ratio": 2,
+    "producer_request_ratio": 2,
+    "request_sum_new_vs_parent": 1.5,
+    "scalar_load_instructions_vs_parent_vector": 2,
+    "twiddle_load_instructions_vs_parent": 2,
+    "arithmetic_and_shuffle_count_vs_parent": 1,
+    "GPU_runtime_verified": false
+  },
+  "dynamic_shared_bytes": 47616,
+  "threads": 256,
+  "registers_per_block": 32768,
+  "resource_upper_bound_blocks_per_SM": 2,
+  "one_fused_plus_one_f2": {
+    "registers": 63488,
+    "shared_including_reserved": 98880,
+    "threads": 512,
+    "warps": 16,
+    "capacity_fits": true,
+    "concurrent_scheduling_measured": false
+  },
+  "GPU_runtime_verified": false,
+  "queued": false,
+  "candidate_commit": "5196e8ac51bac3540572c0ff28b8531ebf5e29e7",
+  "candidate_branch": "candidate-icrt-single",
+  "prepared_at": "2026-11-22T19:06:40",
+  "artifact_root": "/tmp/fherma-icrt-single-20261122",
+  "correctness_rejected": true,
+  "rejection": "In-place f2 output layout crosses CTA input ownership; see f2_inplace_ownership_20261122.json"
+}

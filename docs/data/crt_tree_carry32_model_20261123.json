@@ -1,0 +1,16 @@
+{
+  "header_sha256": "6f12e1d4c5633d09e3401c41fe4cb63bdfa8d4b8ec06fc2b4e24e116b474ae29",
+  "translated_header_sha256": "3cdf864f6bd25b27d64d00e8eb068e3ad0405b6a51db6f37e0eaac6449464339",
+  "actual_generated_PTX_blocks": {
+    "blocks": 556,
+    "carry_in_blocks": 126,
+    "instructions": 6686
+  },
+  "all_inputs_read_before_output_operands_written": true,
+  "ASan_UBSan_passed": true,
+  "exact_numerator_outputs": 5022,
+  "missing_carry_mutant_detected_vectors": 354,
+  "scope": "actual PTX strings interpreted under documented u32 carry semantics;not GPU execution",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

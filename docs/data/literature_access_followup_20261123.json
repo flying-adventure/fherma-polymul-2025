@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-11-23T21:51:22.289559+09:00",
+  "scope": "WAIFI body retry and three referenced works; not an exhaustive new search or a count of all project papers",
+  "report": {
+    "local_path": "<local>",
+    "sha256": "d1ed4dc8bba11952a6b17e1b243580254a7ce350d3751cb252d0bae629219b0f"
+  },
+  "access": {
+    "WAIFI_body": false,
+    "modified_DGT_body": false,
+    "Springer_Nature_Link_institutional_auth_requested": true,
+    "library_subscription_absence_proven": false
+  },
+  "papers": [
+    {
+      "title": "Fast and Energy-Efficient Polynomial Multiplication Using FFT, FFNT, and NTT on GPUs for Fully Homomorphic Encryption",
+      "doi": "10.1007/978-3-032-27574-5_19",
+      "level": "abstract, public notes, references and erratum only"
+    },
+    {
+      "title": "Fast and Error-Free Negacyclic Integer Convolution using Extended Fourier Transform",
+      "url": "https://crypto.fit.cvut.cz/sites/default/files/publications/fulltexts/ffnt.pdf",
+      "file": "Klemsa-2021-Extended-Fourier.pdf",
+      "level": "sections3.1-3.2, Algorithm1, section4 Proposition1/Corollary1, sections5.1-5.3",
+      "previous_project_review": "docs/papers.md section3.1; not a new discovery",
+      "local_path": "<local>",
+      "bytes": 486278,
+      "sha256": "6e0b894d0238b2c61ff6c20be7799c1d2b08dfcecc7bb0a71f1f1319f3d30f39"
+    },
+    {
+      "title": "Efficient Polynomial Multiplication via Modified Discrete Galois Transform and Negacyclic Convolution",
+      "doi": "10.1007/978-3-030-03402-3_47",
+      "level": "abstract, bibliographic record and author talk introduction only"
+    },
+    {
+      "title": "Efficient RNS bases for Cryptography",
+      "url": "https://webusers.imj-prg.fr/~jean-claude.bajard/MesPublis/IMACS2005.pdf",
+      "file": "Bajard-Meloni-Plantard-IMACS2005.pdf",
+      "level": "sectionsI-V, equations1-6, algorithms1-5",
+      "current_constraint": "For p=2^k-c congruent1mod131072 with k30..32, c>=131071; the paper small-offset condition t<(k-1)/2 does not permit this c.",
+      "local_path": "<local>",
+      "bytes": 175057,
+      "sha256": "381bb3e67f13197f7773054fdbbee45e0b52a68f25faa64d6a0062dc10e701e4"
+    }
+  ],
+  "new_GPU_experiment_justified": false,
+  "catalog_46_count_changed": false,
+  "adopted": false
+}

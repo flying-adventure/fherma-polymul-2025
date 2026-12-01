@@ -1,0 +1,11 @@
+{
+  "candidate_commit": "fe514e94fda2b8cc3d08632ab80838a5267a7e6a",
+  "branch": "mine/eight-quartic-input-crt",
+  "source_sha256": "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef",
+  "remote_branch_verified": true,
+  "local_composition_review": "PASS_LOCAL_COMPOSITION_REVIEW_GPU_GATE_REQUIRED",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued": false,
+  "adopted": false
+}

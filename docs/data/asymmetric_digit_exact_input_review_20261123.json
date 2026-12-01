@@ -1,0 +1,317 @@
+{
+  "date": "2026-11-23",
+  "status": "PASS_LOCAL_EXACT_INPUT_REVIEW_GPU_GATE_REQUIRED",
+  "scope": "31소수·네 역변환·원래 CRT를 유지한 정확4분할 입력1단계의 고정 소스 검토",
+  "source_sha256": "56f542637d34a275bbc278b7508c6b9ef021b287784629763942a576eb0d5cdd",
+  "base_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "blocking_defects_found": [],
+  "independent_checks": {
+    "source_sha256": "56f542637d34a275bbc278b7508c6b9ef021b287784629763942a576eb0d5cdd",
+    "review_script_sha256": "9bc04beedf44120c89bd0f024a7254176a88591b84d5430434fa5192486a8d9a",
+    "source_starts": [
+      0,
+      13,
+      27,
+      40
+    ],
+    "source_shifts": [
+      0,
+      21,
+      10,
+      31
+    ],
+    "digit_bits": [
+      437,
+      437,
+      437,
+      436
+    ],
+    "symbolic_unique_input_bits": 1747,
+    "symbolic_guard_dependencies": 0,
+    "own_finite_input_cases": 2811,
+    "own_guard_bit_mutants_ignored": 64,
+    "wrong_d3_start41_mutants_detected": 1470,
+    "loader_and_cold_word_maps": [
+      8192,
+      8192
+    ],
+    "shared_map_bytes": 32768,
+    "grid_job_ownership": {
+      "128": {
+        "unique_unit_jobs": 16384,
+        "unit_segments_per_block_range": [
+          8,
+          8
+        ]
+      },
+      "188": {
+        "unique_unit_jobs": 16384,
+        "unit_segments_per_block_range": [
+          6,
+          7
+        ]
+      }
+    },
+    "compute_NTT_store_source_identical": true,
+    "old_prime_and_CRT_dump_identical": true,
+    "actual_host_B_byte_coefficients_checked": 65536,
+    "actual_host_B_scalar_weights_checked": 16384,
+    "actual_host_conversion_cases_independently_rechecked": 3799,
+    "actual_host_residues_independently_rechecked": 942152,
+    "source_warp_participation": "slice unconditionally called by every lane; all enclosing branches warp-uniform; mask calculation reconverges before native shuffle",
+    "PTX_fullmask_unpredicated_width16_shuffles": 48,
+    "native_static_SHFL_DOWN": 96,
+    "native_static_WARPSYNC_COLLECTIVE": 48,
+    "native_static_BRA_DIV": 2,
+    "native_fast_and_collective_alternatives_not_both_per_execution": true,
+    "native_unchanged_kernels": [
+      "k_crt",
+      "k_crt8",
+      "k_f2",
+      "k_i1"
+    ],
+    "cv_mod_lo_hi_conservative_bound": 1069531200,
+    "Q48_integrated": false,
+    "inverse_omission_integrated": false,
+    "GPU_correctness_verified": false,
+    "GPU_speed_verified": false,
+    "source_artifacts": {
+      "/tmp/fherma-asymmetric-exact-input-20261123/host/tables.bin": "9cb5ac3bf55a5cf41829f2442f67a85aff1b196e3ade7ae10f73252916c2d5af",
+      "/tmp/fherma-asymmetric-exact-input-20261123/host/conversion.cpp": "76322372c0c1747a6d9f1936a849eadb074d3e568c42fbd3dd208ad91061b996",
+      "/tmp/fherma-asymmetric-exact-input-20261123/host/conversion-input.bin": "b239f1f771536aaac53ea2cd4ff1797be5fa6b05016439a68f9b09fb7cbfddab",
+      "/tmp/fherma-asymmetric-exact-input-20261123/host/conversion-output.bin": "c0b1df632bdbfa9aa431a775eb20b1eedea979acbbff12abda657c67cb4105ae",
+      "/tmp/fherma-asymmetric-exact-input-20261123/sass.txt": "b73a4bdbd4a046b68ff755fa8935bd30ec01f9398fdc2cc81c48ca688bd810ec",
+      "/tmp/fherma-asymmetric-exact-input-20261123/ptx.txt": "ae79fec368db4e9ad79d80345f8f78ac6a5038008cb082e8f38d122163e0a086",
+      "/tmp/fherma-asymmetric-exact-input-20261123/resources.txt": "24a1cc74f4e13503d38398563c9bab0d1ea87fec95bc445ebf033868409616e3",
+      "/tmp/fherma-asymmetric-exact-input-20261123/build/solution": "4eada6ccba8fa36e6e093a6dac41090ff1b799ae6878d4018804c227a307e5e1",
+      "/tmp/fherma-asymmetric-exact-input-20261123/baseline/src/solve.cu": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10",
+      "/tmp/fherma-asymmetric-exact-input-20261123/baseline/sass.txt": "02fc68cc29f628df29ab1335f37af87b4e791e3757ed2fd39b0ac4651c72163c"
+    }
+  },
+  "native_resources": {
+    "k_crt8": {
+      "REG": 124,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "k_crt": {
+      "REG": 122,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "k_i1": {
+      "REG": 80,
+      "STACK": 0,
+      "SHARED": 9216,
+      "LOCAL": 0
+    },
+    "k_f2": {
+      "REG": 123,
+      "STACK": 0,
+      "SHARED": 17472,
+      "LOCAL": 0
+    },
+    "k_conv": {
+      "REG": 96,
+      "STACK": 0,
+      "SHARED": 1056,
+      "LOCAL": 0
+    }
+  },
+  "native_conv_static_nonNOP": [
+    1473,
+    1943
+  ],
+  "frozen_files": [
+    {
+      "path": "docs/asymmetric_digit_exact_input_20261123.md",
+      "sha256": "327a1f7bb18becdeb37a6dab6ff4f1771cc37a9d56aef5b314bdaeddae58cf05"
+    },
+    {
+      "path": "docs/data/asymmetric_digit_exact_input_20261123.json",
+      "sha256": "7a7536f136b9b12b4b2d2a2002e7cd071de08c828685bf0d3c46e98c425bfed8"
+    },
+    {
+      "path": "work/asymmetric_digit/exact_input_generate.py",
+      "sha256": "dd4a34a9481c50a1c7ac25092df4ac74a0b3cce8ad7a883cdf198580250917f2"
+    },
+    {
+      "path": "work/asymmetric_digit/exact_input_verify.py",
+      "sha256": "5001c2554885a2cf6eea0aea561012f1281689b53c5ccc52ba070eafd82f0379"
+    },
+    {
+      "path": "work/asymmetric_digit/review_exact_input.py",
+      "sha256": "9bc04beedf44120c89bd0f024a7254176a88591b84d5430434fa5192486a8d9a"
+    }
+  ],
+  "limits": [
+    "GPU128곱·정답·반복호출·속도 미검증",
+    "static SHFL96 includes fast48 andcollective alternative48; not96 executedperpath",
+    "one guard word read within+256B allocation, zero usefuloutput dependence",
+    "source bounds andfinite hostconversion do notreplace GPU checks",
+    "Q48/M30 andinverseomission notintegrated",
+    "future M30mixedtable fallback mustbeblocked orimplemented"
+  ],
+  "priority_stop": "검토와 산출물 고정까지만; QICT의 같은실행 R 대비 결과 전 추가 D3/H0 구현·실험 없음",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued_by_reviewer": false,
+  "adopted": false,
+  "review_document": {
+    "path": "docs/asymmetric_digit_exact_input_review_20261123.md",
+    "sha256": "ae708eec0a60c5e5e88c865241051a6294d7d86d663ad04dcb1f371f808071ea"
+  },
+  "builder_checks_read_not_counted_as_independent_GPU": {
+    "addresses": {
+      "loader_word_stores_per_unit": 8192,
+      "CV_FILL0_word_stores_per_unit": 8192,
+      "producer_store_maps_identical": true,
+      "shared_bytes_per_unit": 32768,
+      "maximum_input_word_offset": 3604480,
+      "allocated_guard_words": 64,
+      "one_guard_word_read_on_last_coefficient": true,
+      "unit_ownership_cases": 1024,
+      "compute_GEMM_NTT_store_body_source_identical": true,
+      "source_first_words": [
+        0,
+        13,
+        27,
+        40
+      ],
+      "source_right_shifts": [
+        0,
+        21,
+        10,
+        31
+      ],
+      "actual_segment_job_ownership_by_grid": {
+        "64": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1024,
+          "cold_segments": 64,
+          "loader_segments": 960,
+          "shuffle_warp_calls_per_product": 262144
+        },
+        "128": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1024,
+          "cold_segments": 128,
+          "loader_segments": 896,
+          "shuffle_warp_calls_per_product": 262144
+        },
+        "140": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1152,
+          "cold_segments": 140,
+          "loader_segments": 1012,
+          "shuffle_warp_calls_per_product": 294912
+        },
+        "148": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1160,
+          "cold_segments": 148,
+          "loader_segments": 1012,
+          "shuffle_warp_calls_per_product": 296960
+        },
+        "160": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1152,
+          "cold_segments": 160,
+          "loader_segments": 992,
+          "shuffle_warp_calls_per_product": 294912
+        },
+        "188": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1200,
+          "cold_segments": 188,
+          "loader_segments": 1012,
+          "shuffle_warp_calls_per_product": 307200
+        },
+        "192": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1152,
+          "cold_segments": 192,
+          "loader_segments": 960,
+          "shuffle_warp_calls_per_product": 294912
+        },
+        "256": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1024,
+          "cold_segments": 256,
+          "loader_segments": 768,
+          "shuffle_warp_calls_per_product": 262144
+        },
+        "512": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1024,
+          "cold_segments": 512,
+          "loader_segments": 512,
+          "shuffle_warp_calls_per_product": 262144
+        },
+        "1024": {
+          "compute_jobs": 16384,
+          "loaded_segments": 1024,
+          "cold_segments": 1024,
+          "loader_segments": 0,
+          "shuffle_warp_calls_per_product": 262144
+        }
+      },
+      "partial_tail_units_can_load_more_than_once": true
+    },
+    "native_shuffle_paths": {
+      "PTX_shuffle_sites": 48,
+      "native_static_SHFL": 96,
+      "alternative_paths": [
+        {
+          "guard_address": "0x14d0",
+          "fallback_start": "0x61c0",
+          "join_address": "0x1ac0",
+          "shuffle_sites": 32,
+          "fast_transform_instructions_including_two_shared": 96,
+          "shared_tail_transform_addresses": [
+            "0x1ae0",
+            "0x1b50"
+          ],
+          "fallback_block_instructions": 231,
+          "fallback_is_alternative_not_additive": true,
+          "common_address_mask_preparation_and_guard_excluded": true
+        },
+        {
+          "guard_address": "0x2240",
+          "fallback_start": "0x7030",
+          "join_address": "0x2530",
+          "shuffle_sites": 16,
+          "fast_transform_instructions_including_two_shared": 48,
+          "shared_tail_transform_addresses": [
+            "0x2580",
+            "0x25e0"
+          ],
+          "fallback_block_instructions": 113,
+          "fallback_is_alternative_not_additive": true,
+          "common_address_mask_preparation_and_guard_excluded": true
+        }
+      ],
+      "both_producers_call_full_32lane_warps": true,
+      "digit0_shift0_still_shuffles": true,
+      "GPU_path_frequency_not_measured": true
+    },
+    "host_initialization_log": "KP 31 crt8 1 (init check passed) tight 1 pairs 256 crt_load 68",
+    "input_cases": 3799,
+    "cv_mod_residue_outputs_checked": 942152,
+    "ASan_UBSan": true,
+    "actual_helper_mutants": {
+      "missing_top_mask": {
+        "coefficient_cases": 5,
+        "wrong_converted_residues": 558,
+        "scope": "actual extracted helper altered, actual cv_mod and host B unchanged"
+      },
+      "untransformed_producer": {
+        "coefficient_cases": 5,
+        "wrong_converted_residues": 744,
+        "scope": "actual extracted helper altered, actual cv_mod and host B unchanged"
+      }
+    }
+  }
+}

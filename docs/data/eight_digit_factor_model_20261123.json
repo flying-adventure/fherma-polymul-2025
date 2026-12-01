@@ -1,0 +1,208 @@
+{
+  "source_sha256": "472a97be847d87206b6d7cf544a31cd30e2e921e8d133c4adf812c81c05dc56b",
+  "scope": "exact mixed-prime/full digit factorization and u32 arithmetic model; no CUDA implementation or GPU speed claim",
+  "small_eighth_root_primes": [
+    1070727169,
+    1065484289,
+    1062862849,
+    1060765697,
+    1048707073,
+    1034813441,
+    1015283713,
+    1010565121,
+    999161857,
+    985661441,
+    958922753,
+    924844033,
+    922877953,
+    911081473,
+    899678209,
+    844234753
+  ],
+  "small16_product_bits": 478.03361881680604,
+  "small16_H_over_M": 0.7766120759523023,
+  "small16_attainable_constant_input_C0_over_M": 0.7766120759523023,
+  "quartic16_primes": [
+    1071513601,
+    1070727169,
+    1065484289,
+    1062862849,
+    1060765697,
+    1048707073,
+    1043464193,
+    1042415617,
+    1038745601,
+    1036779521,
+    1034813441,
+    1032192001,
+    1026162689,
+    1016463361,
+    1015283713,
+    1010565121
+  ],
+  "quartic16_H_over_M": 0.32054691098964566,
+  "mixed15small1large_primes": [
+    1070727169,
+    1065484289,
+    1062862849,
+    1060765697,
+    1048707073,
+    1034813441,
+    1015283713,
+    1010565121,
+    999161857,
+    985661441,
+    958922753,
+    924844033,
+    922877953,
+    911081473,
+    899678209,
+    2147352577
+  ],
+  "mixed_product_bits": 479.3804617813845,
+  "mixed_H_over_M": 0.3053261542333154,
+  "mixed_rank_error_bound": 7.629398851351378e-05,
+  "mixed_half_integer_margin": 0.19459755177817112,
+  "roots": [
+    {
+      "p": 1070727169,
+      "theta": 953250637,
+      "omega8": 677433188
+    },
+    {
+      "p": 1065484289,
+      "theta": 753335844,
+      "omega8": 696827271
+    },
+    {
+      "p": 1062862849,
+      "theta": 130725805,
+      "omega8": 419281921
+    },
+    {
+      "p": 1060765697,
+      "theta": 52015005,
+      "omega8": 101840634
+    },
+    {
+      "p": 1048707073,
+      "theta": 787455576,
+      "omega8": 1017222969
+    },
+    {
+      "p": 1034813441,
+      "theta": 977928724,
+      "omega8": 885758939
+    },
+    {
+      "p": 1015283713,
+      "theta": 326265774,
+      "omega8": 90037685
+    },
+    {
+      "p": 1010565121,
+      "theta": 835192352,
+      "omega8": 249772156
+    },
+    {
+      "p": 999161857,
+      "theta": 228766504,
+      "omega8": 974063825
+    },
+    {
+      "p": 985661441,
+      "theta": 546309575,
+      "omega8": 347485208
+    },
+    {
+      "p": 958922753,
+      "theta": 823534215,
+      "omega8": 473233585
+    },
+    {
+      "p": 924844033,
+      "theta": 774929026,
+      "omega8": 488754607
+    },
+    {
+      "p": 922877953,
+      "theta": 265274183,
+      "omega8": 289008743
+    },
+    {
+      "p": 911081473,
+      "theta": 6366449,
+      "omega8": 354660060
+    },
+    {
+      "p": 899678209,
+      "theta": 784737613,
+      "omega8": 824923212
+    },
+    {
+      "p": 2147352577,
+      "theta": 2119017313,
+      "omega8": 324740324
+    }
+  ],
+  "weighted_digit_product_outputs": 16384,
+  "canonical_u32_butterfly_boundaries": 3136,
+  "fused_inverse_scale_pairs": 3136,
+  "raw_scalar_pointwise_products_per_frequency_before_after": [
+    1024,
+    128
+  ],
+  "nontrivial_digit_FFT_Shoup_per_frequency": 240,
+  "inverse_scale_extra_Shoup_per_output_coefficient": "up to7/2 per prime when fused into final GS butterfly",
+  "input_K_bytes": 32,
+  "physical_transform_channels": 128,
+  "actual_CRT_constants": {
+    "K_bytes": 544,
+    "K_steps": 17,
+    "n_tile_masks": [
+      126979,
+      114691,
+      114691,
+      114703,
+      114703,
+      65551,
+      65599,
+      65599,
+      65596,
+      65596,
+      65788,
+      65776,
+      65776,
+      66544,
+      66544,
+      66496,
+      66496,
+      69568,
+      69376,
+      69376,
+      81664,
+      81664,
+      80896,
+      130048,
+      130048,
+      126976,
+      126976,
+      126976
+    ],
+    "nonzero_m16n8k32_pairs_per16coefficients": 166,
+    "worst_unreduced_sum_bits": 1783,
+    "correction_Kstep_included": true,
+    "signed_q_reduction_words_sufficient": 56
+  },
+  "needed_changes": [
+    "large prime needs canonical U/V in CT, GS and folded stage0",
+    "digit FFT8 forward twice/inverse once",
+    "new primes and all twiddles/preconditioners",
+    "B factor1/8",
+    "per-digit output scale must affect residues before rank",
+    "large-prime cv_mod and instruction resource verification"
+  ],
+  "GPU_implemented": false,
+  "GPU_speed_verified": false,
+  "additional_experiment_queued": false
+}

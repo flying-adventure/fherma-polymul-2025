@@ -1,0 +1,55 @@
+{
+  "source_sha256": "1c04c55ffda14213b4445cfd715d2ee09427de79b436d2ea6fc43a5d79f783d1",
+  "actual_extracted_address_CXX": true,
+  "ASan_UBSan": true,
+  "unit": "one digit/prime plane,65536 uint32 words",
+  "variants": {
+    "row": {
+      "f2_store": {
+        "warp_instructions": 512,
+        "unique_32B_sector_addresses_per_warp_summed": 8192,
+        "unique_32B_sector_addresses_per8_lanes_summed": 16384,
+        "unique_128B_line_addresses_per_warp_summed": 4096,
+        "useful_bytes": 262144
+      },
+      "i1_load": {
+        "warp_instructions": 512,
+        "unique_32B_sector_addresses_per_warp_summed": 16384,
+        "unique_32B_sector_addresses_per8_lanes_summed": 16384,
+        "unique_128B_line_addresses_per_warp_summed": 8192,
+        "useful_bytes": 262144
+      },
+      "i1_store": {
+        "warp_instructions": 512,
+        "unique_32B_sector_addresses_per_warp_summed": 8192,
+        "unique_32B_sector_addresses_per8_lanes_summed": 8192,
+        "unique_128B_line_addresses_per_warp_summed": 4096,
+        "useful_bytes": 262144
+      }
+    },
+    "column": {
+      "f2_store": {
+        "warp_instructions": 512,
+        "unique_32B_sector_addresses_per_warp_summed": 16384,
+        "unique_32B_sector_addresses_per8_lanes_summed": 16384,
+        "unique_128B_line_addresses_per_warp_summed": 16384,
+        "useful_bytes": 262144
+      },
+      "i1_load": {
+        "warp_instructions": 512,
+        "unique_32B_sector_addresses_per_warp_summed": 8192,
+        "unique_32B_sector_addresses_per8_lanes_summed": 8192,
+        "unique_128B_line_addresses_per_warp_summed": 2048,
+        "useful_bytes": 262144
+      },
+      "i1_store": {
+        "warp_instructions": 512,
+        "unique_32B_sector_addresses_per_warp_summed": 8192,
+        "unique_32B_sector_addresses_per8_lanes_summed": 8192,
+        "unique_128B_line_addresses_per_warp_summed": 4096,
+        "useful_bytes": 262144
+      }
+    }
+  },
+  "scope": "static address-set counts,not observed sectors,cache misses,DRAM traffic or speed;8-lane grouping is a separate hypothetical model"
+}

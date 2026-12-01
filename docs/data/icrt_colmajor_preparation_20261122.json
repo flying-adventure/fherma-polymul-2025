@@ -1,0 +1,164 @@
+{
+  "parent": "d18ad9116d807a4780333e364fc72290e10abe5c",
+  "native_ptx_cmake_link": true,
+  "all_stack_local_zero": true,
+  "off_all6_exact_parent": true,
+  "on_other4_exact_parent": true,
+  "registers": {
+    "on": {
+      "k_crt8": 128,
+      "k_crt": 122,
+      "k_i1": 72,
+      "k_f2": 116,
+      "k_conv": 96,
+      "k_icrt64": 121
+    },
+    "off": {
+      "k_crt8": 128,
+      "k_crt": 122,
+      "k_i1": 72,
+      "k_f2": 122,
+      "k_conv": 96,
+      "k_icrt64": 120
+    }
+  },
+  "static_kernels": {
+    "parent": {
+      "k_crt8": {
+        "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "instructions": 3520,
+        "shfl": 60,
+        "ldg64": 304,
+        "stg128": 0
+      },
+      "k_crt": {
+        "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "instructions": 5672,
+        "shfl": 194,
+        "ldg64": 73,
+        "stg128": 0
+      },
+      "k_i1": {
+        "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+        "instructions": 336,
+        "shfl": 0,
+        "ldg64": 18,
+        "stg128": 0
+      },
+      "k_f2": {
+        "sha256": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644",
+        "instructions": 4104,
+        "shfl": 32,
+        "ldg64": 75,
+        "stg128": 8
+      },
+      "k_conv": {
+        "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "instructions": 1536,
+        "shfl": 0,
+        "ldg64": 66,
+        "stg128": 4
+      },
+      "k_icrt64": {
+        "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+        "instructions": 6176,
+        "shfl": 224,
+        "ldg64": 352,
+        "stg128": 0
+      }
+    },
+    "on": {
+      "k_crt8": {
+        "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+        "instructions": 3520,
+        "shfl": 60,
+        "ldg64": 304,
+        "stg128": 0
+      },
+      "k_crt": {
+        "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+        "instructions": 5672,
+        "shfl": 194,
+        "ldg64": 73,
+        "stg128": 0
+      },
+      "k_i1": {
+        "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+        "instructions": 336,
+        "shfl": 0,
+        "ldg64": 18,
+        "stg128": 0
+      },
+      "k_f2": {
+        "sha256": "3888646849d96254c9dc0e31cc8de703def38f97e43d7f18bb142d56eb1f3de8",
+        "instructions": 4112,
+        "shfl": 32,
+        "ldg64": 75,
+        "stg128": 8
+      },
+      "k_conv": {
+        "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+        "instructions": 1536,
+        "shfl": 0,
+        "ldg64": 66,
+        "stg128": 4
+      },
+      "k_icrt64": {
+        "sha256": "bbbfba8e82b87abbd15732ca4f20786e084a35686d1d09ffa44f9f3fcaa057ed",
+        "instructions": 6360,
+        "shfl": 256,
+        "ldg64": 360,
+        "stg128": 0
+      }
+    }
+  },
+  "resources": {
+    "on": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:72 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:116 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e38k_icrt64EPKjPjPK5uint2S5_iS1_:\n  REG:121 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n",
+    "off": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:72 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:122 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e38k_icrt64EPKjPjPK5uint2S5_iS1_:\n  REG:120 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n"
+  },
+  "model": {
+    "source_sha256": "bb7c6743a88173d4932e770db8f6ee244c4af0ebf8f978bb48b2fd6c497de13f",
+    "exact_lazy_residues": 2126848,
+    "mutants_detected": {
+      "no_init": true,
+      "old_tw": true,
+      "old_store": true
+    },
+    "f2_unique_plane_words": 65536,
+    "shared_unique_words": 16384,
+    "store_vector_alignment": 16,
+    "load_vector_alignment": 8,
+    "f2_store_useful_bytes_per_warp": 512,
+    "f2_store_sector_bytes": 1024,
+    "inverse_load_useful_bytes_per_warp": 256,
+    "inverse_load_sector_bytes": 512,
+    "request_ratio_old": {
+      "producer": 1,
+      "consumer": 4
+    },
+    "request_ratio_new": {
+      "producer": 2,
+      "consumer": 2
+    },
+    "request_sum_ratio_new_to_old": 0.8,
+    "shoup_groups_per_qpart": 6,
+    "shuffle_groups_per_qpart": 6,
+    "gpu_verified": false
+  },
+  "dynamic_shared_bytes": 95232,
+  "threads": 512,
+  "resident_blocks_per_SM": 1,
+  "allocated_registers_per_fused_block": {
+    "on": 65536,
+    "off": 61440
+  },
+  "GPU_runtime_verified": false,
+  "queued": false,
+  "candidate_commit": "130e89586f96bf31370b39f764cee639dc914269",
+  "candidate_branch": "candidate-icrt-colmajor",
+  "prepared_at": "2026-11-22T18:57:37",
+  "artifact_root": "/tmp/fherma-icrt-colmajor-20261122",
+  "followup_gate": "Read local2 edge correctness, operating time and T stage probe before queueing",
+  "correctness_rejected": true,
+  "rejection": "In-place f2 output layout crosses CTA input ownership; see f2_inplace_ownership_20261122.json"
+}

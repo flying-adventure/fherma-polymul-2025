@@ -1,0 +1,76 @@
+{
+  "source": "CUDA 12.8.1 installed cuda_occupancy.h, executed as standalone CPU code",
+  "source_url": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cudart/linux-x86_64/cuda_cudart-linux-x86_64-12.8.57-archive.tar.xz",
+  "header_sha256": "d076afacc2165c6c48ba36aaef6897df5fbbdd9a6bc7458161d8a59f764d3f6c",
+  "official_header_output": "units 256 4 128\nkernel 96 576 55296 1\nkernel 48 128 6144 10\nkernel 40 128 5120 12\nkernel 32 128 4096 16\n",
+  "official_single_kernel_register_calculations": {
+    "96": {
+      "threads": 576,
+      "allocated_registers": 55296,
+      "homogeneous_register_only_max_blocks": 1
+    },
+    "48": {
+      "threads": 128,
+      "allocated_registers": 6144,
+      "homogeneous_register_only_max_blocks": 10
+    },
+    "40": {
+      "threads": 128,
+      "allocated_registers": 5120,
+      "homogeneous_register_only_max_blocks": 12
+    },
+    "32": {
+      "threads": 128,
+      "allocated_registers": 4096,
+      "homogeneous_register_only_max_blocks": 16
+    }
+  },
+  "conv_hardware_CTA_launch_check_registers": 61440,
+  "hardware_CTA_check_is_not_actual_allocation": true,
+  "mixed_cases": {
+    "48": {
+      "aggregate_active_registers": 61440,
+      "minimum_worst_partition_registers": 16896,
+      "partition_register_limit": 16384,
+      "fits_balanced_partition_model": false,
+      "example_partition_registers": [
+        16896,
+        16896,
+        13824,
+        13824
+      ]
+    },
+    "40": {
+      "aggregate_active_registers": 60416,
+      "minimum_worst_partition_registers": 16640,
+      "partition_register_limit": 16384,
+      "fits_balanced_partition_model": false,
+      "example_partition_registers": [
+        16640,
+        16640,
+        13568,
+        13568
+      ]
+    },
+    "32": {
+      "aggregate_active_registers": 59392,
+      "minimum_worst_partition_registers": 16384,
+      "partition_register_limit": 16384,
+      "fits_balanced_partition_model": true,
+      "example_partition_registers": [
+        16384,
+        16384,
+        13312,
+        13312
+      ]
+    }
+  },
+  "shared_bytes_rounded_128": {
+    "conv": 99456,
+    "inverse": 1024,
+    "sum": 100480
+  },
+  "assumption": "18 conv warps assigned5/5/4/4 and4 inverse warps1/1/1/1 across SMSPs; all cyclic rotations enumerated. CUDA does not contractually guarantee this mixed-CTA placement.",
+  "GPU_mixed_residency_verified": false,
+  "decision": "Withdraw aggregate-only co-residency inference for48-register warp4.32 registers passes balanced arithmetic only; hardware admission and speed still require measurement."
+}

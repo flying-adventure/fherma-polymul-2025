@@ -1,0 +1,188 @@
+{
+  "run": {
+    "id": "6b02f62e539d6349959afc15",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.010956327,
+          "median": 0.010958500999999999,
+          "mean": 0.010958500999999999,
+          "max": 0.010960675
+        },
+        "memory_mb": {
+          "min": 20430.1,
+          "median": 20430.1,
+          "max": 20430.1
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 6299,
+            "max": 6299
+          },
+          "gpu_power_w": {
+            "min": 611.8,
+            "max": 611.8
+          },
+          "gpu_util_pct": {
+            "min": 99,
+            "max": 99
+          },
+          "gpu_mem_util_pct": {
+            "min": 52,
+            "max": 52
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 57,
+            "max": 57
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0814160845,
+            "total": 0.162832169
+          },
+          "d2h_s": {
+            "median": 0.069923946,
+            "total": 0.139847892
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 20430.1,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: J r=6418/12332/18232 l=7955/15734/23370 a=6940/13594/20539 r2=6466/12394/18149 l2=7922/15661/23419 a2=6913/13667/20576 c0 g0 e0 n36 w23/12 T24/12/1/g0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.010956327,
+            "memory_mb": 20430.1,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081513705,
+              "d2h_s": 0.06994469
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.010960675,
+            "memory_mb": 20430.1,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081318464,
+              "d2h_s": 0.069903202
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T14:03:28.849Z",
+    "finished_at": "2026-11-22T14:06:42.847Z"
+  },
+  "normal_case_SHA_matches_GPU_reference": true,
+  "adopted": false,
+  "benchmark_commit": "59915c6ab21a6fa610ac80660f7ed3ae70d13de0",
+  "label": "bench-cpu-padthreads",
+  "cpu_us": {
+    "r": [
+      6418,
+      12332,
+      18232
+    ],
+    "l": [
+      7955,
+      15734,
+      23370
+    ],
+    "a": [
+      6940,
+      13594,
+      20539
+    ],
+    "r2": [
+      6466,
+      12394,
+      18149
+    ],
+    "l2": [
+      7922,
+      15661,
+      23419
+    ],
+    "a2": [
+      6913,
+      13667,
+      20576
+    ]
+  },
+  "duplicate_noise_us": [
+    48,
+    73,
+    83
+  ],
+  "CPU_outputs_match": true,
+  "GPU_three_products_match": true,
+  "affinity_set_and_readback_succeeded": true,
+  "measurements_per_label": 36,
+  "topology": {
+    "logical_cpus": 24,
+    "physical_cores": 12,
+    "NUMA_nodes": 1,
+    "GPU_NUMA_node": 0
+  },
+  "decision": "keep23-worker padded reference;12-worker unbound/pinned lose;CPU_K2 remains above10500us gate;no CPU2 scored follow-up for these configurations",
+  "ordinary_case_timing_scope": "unchanged GPU table2,not CPU parallel score",
+  "transport_recovery": {
+    "original_runner_failure": "network",
+    "job_id": "6b02f445539d6349959aafde",
+    "same_job_completed": true,
+    "resubmitted": false
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "all_11_compute_kernels_exact": true,
+  "all_stack_local_zero": true,
+  "kernels": [
+    {
+      "group": "warp4",
+      "kernel": "k_crt8",
+      "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850"
+    },
+    {
+      "group": "warp4",
+      "kernel": "k_crt",
+      "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021"
+    },
+    {
+      "group": "warp4",
+      "kernel": "k_i1",
+      "sha256": "b829d6197418ab89824e95a573feae29957148d70634fb7fd8364832b1caef2f"
+    },
+    {
+      "group": "warp4",
+      "kernel": "k_f2",
+      "sha256": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644"
+    },
+    {
+      "group": "warp4",
+      "kernel": "k_conv",
+      "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+    },
+    {
+      "group": "warp4",
+      "kernel": "k_icrt64",
+      "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137"
+    },
+    {
+      "group": "base",
+      "kernel": "k_crt8",
+      "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850"
+    },
+    {
+      "group": "base",
+      "kernel": "k_crt",
+      "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021"
+    },
+    {
+      "group": "base",
+      "kernel": "k_i1",
+      "sha256": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8"
+    },
+    {
+      "group": "base",
+      "kernel": "k_f2",
+      "sha256": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be"
+    },
+    {
+      "group": "base",
+      "kernel": "k_conv",
+      "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+    }
+  ],
+  "note": "E six patterns plus cache-hot standalone T timings; production primary is 796ddcd",
+  "source_sha256": {
+    "v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc.inc": "62c307bdbfa526425b67b983e9f8e33a1369985b1755b9041dc24053a2082a2c",
+    "v_796ddcdf5022dda6fae4430873baf1bb25b66827.cu": "69cdadc9311a1246982e51718646ec0765bedad2779a84d41dba8b9f06be0716",
+    "v_796ddcdf5022dda6fae4430873baf1bb25b66827.inc": "f2208502921f1abf8ca2a9f49fba72edbbcf158b7cec052df073bbc7aff403f2",
+    "solve.cu": "791c462ab4d630917fced4a592d370564033728c423d120d76b018594fb65e28",
+    "v_6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc.cu": "737eb4299f4605f7f48bf7474c7570ddbd67d3d40dd82628bb0b2ab23c7b7534"
+  },
+  "queued": true,
+  "benchmark_branch": "bench-i1-warp4",
+  "benchmark_commit": "f9638a2d963f0e7fa3f5ec5d06e1ab61edc79280",
+  "candidate_commit": "796ddcdf5022dda6fae4430873baf1bb25b66827",
+  "queued_at_kst": "2026-11-22 20:30:11",
+  "GPU_runtime_verified": false,
+  "decision_basis": "local2 fused edge passed correctness but regressed to 14.284183 ms; test separate warp4 with smaller resources"
+}

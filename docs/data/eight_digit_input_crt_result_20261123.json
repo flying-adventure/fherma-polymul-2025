@@ -1,0 +1,185 @@
+{
+  "label": "bench-eight-input-crt",
+  "commit": "42ea3076abfcecae11d7dbbe6f147f2acce9a3b3",
+  "candidate_commit": "ef054de48f019788aaa99529eca9e27696bf7a9f",
+  "job_id": "6b043757539d634995c942a1",
+  "run": {
+    "id": "6b043c95539d634995ca4ab9",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.015447043,
+          "median": 0.015462130000000001,
+          "mean": 0.015462130000000001,
+          "max": 0.015477217
+        },
+        "memory_mb": {
+          "min": 19670.2,
+          "median": 19670.2,
+          "max": 19670.2
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43895,
+            "max": 43895
+          },
+          "gpu_power_w": {
+            "min": 413.7,
+            "max": 413.7
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 47,
+            "max": 47
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 63,
+            "max": 63
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0815126025,
+            "total": 0.163025205
+          },
+          "d2h_s": {
+            "median": 0.0708589025,
+            "total": 0.141717805
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19670.2,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U s=16815 i=15957 c=17066 ic=15515 s2=16791 i2=15963 c2=17043 ic2=15421 n=48 cmp=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.015477217,
+            "memory_mb": 19670.2,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082067891,
+              "d2h_s": 0.069938051
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.015447043,
+            "memory_mb": 19670.2,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.080957314,
+              "d2h_s": 0.071779754
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T13:16:09.642Z",
+    "finished_at": "2026-11-23T13:21:53.214Z",
+    "failure": null
+  },
+  "diagnostic_note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U s=16815 i=15957 c=17066 ic=15515 s2=16791 i2=15963 c2=17043 ic2=15421 n=48 cmp=0/0/0/0/0/0/0",
+  "measurements_us": {
+    "S": [
+      16815,
+      16791
+    ],
+    "I": [
+      15957,
+      15963
+    ],
+    "C": [
+      17066,
+      17043
+    ],
+    "IC": [
+      15515,
+      15421
+    ]
+  },
+  "eta_us": 94,
+  "difference_ranges_us": {
+    "I_minus_S": [
+      -858,
+      -828
+    ],
+    "C_minus_S": [
+      228,
+      275
+    ],
+    "IC_minus_S": [
+      -1394,
+      -1276
+    ],
+    "IC_minus_I": [
+      -542,
+      -442
+    ]
+  },
+  "interaction_IC_minus_I_minus_C_plus_S_us": [
+    -817,
+    -670
+  ],
+  "range_definition": "Full cross-product of duplicate medians; not statistical confidence intervals.",
+  "edge_patterns": 6,
+  "independent_oracle_checks": 4,
+  "whole_output_comparisons": 7,
+  "all_diagnostic_correctness_differences_zero": true,
+  "normal_case_SHA_matches_verified_baseline": true,
+  "normal_cases_are": "IC; median15.462130ms; this bench contains no R, so do not infer a same-run IC/R difference.",
+  "interpretation": "I improves S. C alone is slower, but IC improves I and S beyond eta. Preserve IC based on this measured interaction. Check actual new-prime masks/weights before combining IC with F/FM/Q. Do not add gains from separate runs.",
+  "adopted": false
+}

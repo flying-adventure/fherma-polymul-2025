@@ -1,0 +1,42 @@
+{
+  "label": "bench-asymmetric",
+  "commit": "5bbe85f228c4712bffdbb312c98ea0d8c9e4fb9f",
+  "remote_branch": "mine/bench-asymmetric",
+  "remote_hash_verified_before_queue": true,
+  "seeds": 3,
+  "queued_at_kst": "2026-11-24T00:31:32.682972+09:00",
+  "status": "finished",
+  "candidates": {
+    "r": {
+      "commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+      "source_sha256": "a3284910b4a8091e81b1029e759c6362066c6b5b91e288cc870bd08c5176af10"
+    },
+    "x": {
+      "commit": "c4adfa62f7d3bd32484a1fb1d1451477e5e277a8",
+      "source_sha256": "491b1fe3a9e30314fd7b0cdfe5b6a34d7d03a185fe857e209295a3bf2893b977"
+    },
+    "d": {
+      "commit": "f76e156b2e73e27db040e84a50f0dcab160d2740",
+      "source_sha256": "28aaec06466f04c0f2cd9f88990e962261e8168efbc9457590603634466ea217"
+    }
+  },
+  "normal_candidate": "D3",
+  "harness_source_sha256": "cf687a34ce953e9e696489abbd6733412cfab6278e27334613b388debaad789c",
+  "binary_sha256": "c4fc09e4a9f1059dd999d954c0b1d793d6a39cb79d9b500155e0d9a47e28ed79",
+  "full_candidate_independent_review_passed": true,
+  "bench_independent_review_passed": true,
+  "full_review_JSON_sha256": "e96dc59ef1f9bf202d97ed02e68454b74c4f10460f512b3790f5391bace4620f",
+  "bench_review_JSON_sha256": "a25d409a44542901b11f6e181740e2fb1f1ce6de27af85a7b3dba8c4ddb4041c",
+  "GPU_correctness_verified": true,
+  "GPU_speed_verified": true,
+  "adopted": false,
+  "runner_preserved": 28328,
+  "job_id": "6b045c7d539d634995cf3265",
+  "run_id": "6b045c95539d634995cf355e",
+  "started_at": "2026-11-23T15:32:40.849Z",
+  "last_observed_status": "finished",
+  "last_observed_at_kst": "2026-11-24T00:40:35.440397+09:00",
+  "finished_at": "2026-11-23T15:37:16.068Z",
+  "GPU_speed_gain_verified": false,
+  "result_file": "docs/data/asymmetric_digit_result_20261124.json"
+}

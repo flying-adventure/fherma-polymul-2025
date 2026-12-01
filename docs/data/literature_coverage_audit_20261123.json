@@ -1,0 +1,2845 @@
+{
+  "audit_date": "2026-11-23",
+  "snapshot_time_kst": "21:37",
+  "scope": "2026-11-23 최신카탈로그46편의증거감사; 프로젝트과거전체문헌총수조사는범위밖",
+  "summary": {
+    "scope": "2026-11-23 최신카탈로그46편의증거감사; 프로젝트과거전체문헌총수조사는범위밖",
+    "catalog_entries": 46,
+    "unique_normalized_titles": 46,
+    "valid_pdf_research_works": 34,
+    "preserved_body_text_only_works": 12,
+    "entries_with_section_and_application_notes": 46,
+    "all_pages_read_proven": 0,
+    "official_document_groups": 4,
+    "manifest_pdf_subset": 9,
+    "manifest_library_pdf_subset": 5,
+    "manifest_public_pdf_subset": 4,
+    "old_inventory_url_count": 212,
+    "old_inventory_document_count": 11,
+    "related_local_sessions_scanned": 24,
+    "project_total_unique_papers": "not_established_not_equal_to46",
+    "whole_literature_exhaustiveness": "not_established"
+  },
+  "methodology": [
+    "관련24개로컬Aside세션의도구응답·실제PDF·저장본문과기존6검토보고서를대사했다.",
+    "PDF는pdfinfo로형식을검사하고해시와제목을대조했다. 확장자만으로세지않았다.",
+    "본문확보+검토절+구체적적용메모가있는것을원문검토기록으로분류했다. 다운로드만으로읽었다고추론하지않았다.",
+    "이번작업에서46개본문을전페이지다시읽은것은아니다. 저장기록에있는검토증거를감사했고일부실제표/페이지를재확인했다.",
+    "구문서전체DOI/논문수는전수추가집계하지않았다. 목록212는URL수다.",
+    "외부브라우저·새검색·GPU구현·접수·순위표등록없음. 구독PDF본문은저장소에복사하지않음."
+  ],
+  "report_artifacts": [
+    {
+      "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+      "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+      "bytes": 26668
+    },
+    {
+      "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+      "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+      "bytes": 26253
+    },
+    {
+      "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+      "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+      "bytes": 23349
+    },
+    {
+      "path": "/tmp/fherma-literature-review-20261123/library-consolidated-report.md",
+      "sha256": "2cb6fdc19c94a0aee91a94d1c644b396d4d6b91849c9993378ba980554cb30af",
+      "bytes": 17154
+    },
+    {
+      "path": "/tmp/fherma-literature-review-20261123/arithmetic-latest-correction.md",
+      "sha256": "bd543d99d611d1cbcb01b59a158e3e24d01f8405c9c6f849bbc6786743884bac",
+      "bytes": 7515
+    },
+    {
+      "path": "/tmp/fherma-literature-review-20261123/library-latest-correction.md",
+      "sha256": "81afe2016ecf9c78d8d4babf27f72dc264d8076dbc566ab42d78a21c34312e75",
+      "bytes": 8405
+    }
+  ],
+  "sources": [
+    {
+      "id": "A01",
+      "bibliography_markdown": "David Harvey, **Faster arithmetic for number-theoretic transforms**, 2014; [arXiv v2, 2013](https://arxiv.org/html/1205.2926v2)",
+      "read_sections": "§§2–4, Algorithms 2–5 및 증명; §5/Table 1",
+      "decision": "지연 축소의 범위 계약이 핵심이다. 현재 Shoup 방식의 근거이며 새로 발견한 가속이 아니다. CPU N=2048 결과를 GPU로 환산하지 않는다.",
+      "primary_urls": [
+        "https://arxiv.org/html/1205.2926v2"
+      ],
+      "title": "Faster arithmetic for number-theoretic transforms",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 137289,
+          "valid_pdf": true,
+          "sha256": "01a90bf4832684fa8479caa91847e1673e5fa13dec13fc1e9c96cdd5d6d9a083",
+          "title": "Subject:         ",
+          "pages": 9,
+          "catalog_ids": [
+            "A01"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 377
+        }
+      ],
+      "method_ids": [
+        "M01"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "atXRRodxYYvVPSD8",
+          "message_line": 113,
+          "url": "https://arxiv.org/html/1205.2926v2",
+          "title": "Faster arithmetic for number-theoretic transforms",
+          "body_bytes": 20493,
+          "cache_path": null,
+          "body_sha256": "0309fe8ee40250c81a970a8379ebee49540ebcaec7796002f12ccf0229210b5c",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "atXRRodxYYvVPSD8",
+          "message_line": 374,
+          "url": "https://arxiv.org/html/1205.2926v2",
+          "title": "Faster arithmetic for number-theoretic transforms",
+          "body_bytes": 20493,
+          "cache_path": null,
+          "body_sha256": "363dd64185b40d18ae7e212420fe0515d11b64f00f4adfe216a2ae9c11950683",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "S8nq8gG4LQskEYhl",
+          "message_line": 18,
+          "url": "https://arxiv.org/html/1205.2926v2",
+          "title": "Faster arithmetic for number-theoretic transforms",
+          "body_bytes": 20493,
+          "cache_path": null,
+          "body_sha256": "67f04b1a8fe6312fd1740d0d4dcb8a5932f1292ca9028929ac31578db3a9f71b",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A02",
+      "bibliography_markdown": "Erdem Alkım 외, **Compact and Simple RLWE Based Key Encapsulation Mechanism**, LATINCRYPT 2019, [DOI](https://doi.org/10.1007/978-3-030-30530-7_12)",
+      "read_sections": "§§2.3–3, pp.241–248/Algorithms 3–5; §§4–5/Table 6",
+      "decision": "불완전 NTT는 생략한 변환 대신 작은 다항식 곱을 요구한다. Skylake의 전체 KEM 비교에는 법·샘플링 변경도 들어 있다.",
+      "primary_urls": [
+        "https://doi.org/10.1007/978-3-030-30530-7_12"
+      ],
+      "title": "Compact and Simple RLWE Based Key Encapsulation Mechanism",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 423334,
+          "valid_pdf": true,
+          "sha256": "7b9057e6cd7252daab69b656ea3e096ed6a557ce8841e78dc3cec061d7d134d4",
+          "title": "Compact and Simple RLWE Based Key Encapsulation Mechanism",
+          "pages": 20,
+          "catalog_ids": [
+            "A02"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 380
+        }
+      ],
+      "method_ids": [
+        "M03"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "atXRRodxYYvVPSD8",
+          "message_line": 123,
+          "url": "https://link.springer.com/chapter/10.1007/978-3-030-30530-7_12",
+          "title": "Compact and Simple RLWE Based Key Encapsulation Mechanism",
+          "body_bytes": 47563,
+          "cache_path": "<local>",
+          "body_sha256": "2ade90eac28dd2d231c8f2f8c7a4a0b9016310904736beb1569266e0e22704c4",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "OpmsZALL03vpMudH",
+          "message_line": 24,
+          "url": "https://link.springer.com/chapter/10.1007/978-3-030-30530-7_12",
+          "title": "Compact and Simple RLWE Based Key Encapsulation Mechanism",
+          "body_bytes": 47563,
+          "cache_path": "<local>",
+          "body_sha256": "de8b436cc5b167e149c12be0aa03c2ea83efe2e1dd18f39ef84927114e8bfb1e",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A03",
+      "bibliography_markdown": "Fabian Boemer 외, **Intel HEXL: Accelerating Homomorphic Encryption with Intel AVX512-IFMA52**, WAHC 2021, [원문](https://arxiv.org/html/2103.16400v3)",
+      "read_sections": "§4.1/Algorithms 6–7; §6/Tables 1–4",
+      "decision": "IFMA는 곱의 선택한 절반을 64비트 누산기에 더한다. 104비트 누산기나 CUDA 명령으로 취급하지 않는다. 50비트 소수·N≤16384의 단일 CPU 코어 평가다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2103.16400v3"
+      ],
+      "title": "Intel HEXL: Accelerating Homomorphic Encryption with Intel AVX512-IFMA52",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 383
+        },
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 137
+        }
+      ],
+      "method_ids": [
+        "M01",
+        "M11"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "GKSIDYm6iZ6emss9",
+          "message_line": 18,
+          "url": "https://arxiv.org/html/2103.16400v3",
+          "title": "Intel HEXL: Accelerating Homomorphic Encryption with Intel AVX512-IFMA52",
+          "body_bytes": 66683,
+          "cache_path": "<local>",
+          "body_sha256": "cb1731ad6207dec84700aae4d607499d82f24be74295b285d4fad5bb78b74227",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "atXRRodxYYvVPSD8",
+          "message_line": 122,
+          "url": "https://arxiv.org/html/2103.16400v3",
+          "title": "Intel HEXL: Accelerating Homomorphic Encryption with Intel AVX512-IFMA52",
+          "body_bytes": 66683,
+          "cache_path": "<local>",
+          "body_sha256": "912e7a112eb784c85868059ccf33436a5ab3bb1512f0c905966443bbf6f07a15",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A04",
+      "bibliography_markdown": "Kaustubh Shivdikar 외, **Accelerating Polynomial Multiplication for Homomorphic Encryption on GPUs**, SEED 2022, [저자 원고](https://arxiv.org/pdf/2209.01290v1)",
+      "read_sections": "§III.B/Eqs.3–4/Algorithms 7–8; 구현 및 §VI.B",
+      "decision": "마지막 정방향·점별곱·첫 역방향 융합은 이미 있다. V100 국소 8.5→6.5µs와 N65536 전체 2.4%를 구분한다.",
+      "primary_urls": [
+        "https://arxiv.org/pdf/2209.01290v1"
+      ],
+      "title": "Accelerating Polynomial Multiplication for Homomorphic Encryption on GPUs",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 1602894,
+          "valid_pdf": true,
+          "sha256": "171da07cc197f1b5275d15b60d4535b21942b8eb7f6f9ffde361523b45c4aacb",
+          "title": "Accelerating Polynomial Multiplication for Homomorphic Encryption on GPUs",
+          "pages": 12,
+          "catalog_ids": [
+            "A04"
+          ]
+        },
+        {
+          "path": "<local>",
+          "bytes": 1184748,
+          "valid_pdf": true,
+          "sha256": "c9487ab69e3c2158f061f8e1c25aac10d82cc944cff33a058f076c563ff05e8c",
+          "title": "Subject:         ",
+          "pages": 13,
+          "catalog_ids": [
+            "A04"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 386
+        }
+      ],
+      "method_ids": [
+        "M01",
+        "M04"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "pQjMUSZMYEiqRBKu",
+          "message_line": 33,
+          "url": "https://arxiv.org/html/2209.01290v1",
+          "title": "Accelerating Polynomial Multiplication for Homomorphic Encryption on GPUs",
+          "body_bytes": 70925,
+          "cache_path": "<local>",
+          "body_sha256": "081c87b61775d6cb72069c06bddd2a71a749713721d237dc79f6265a3c2fa2d2",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "atXRRodxYYvVPSD8",
+          "message_line": 13,
+          "url": "https://arxiv.org/html/2209.01290v1",
+          "title": "Accelerating Polynomial Multiplication for Homomorphic Encryption on GPUs",
+          "body_bytes": 70925,
+          "cache_path": "<local>",
+          "body_sha256": "3160f546a04341662233039995b0e8f7588e8fb656334bf445ee0a091acb8d45",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "Zc6IINsSAm7CIrMD",
+          "message_line": 18,
+          "url": "https://arxiv.org/html/2209.01290v1",
+          "title": "Accelerating Polynomial Multiplication for Homomorphic Encryption on GPUs",
+          "body_bytes": 70925,
+          "cache_path": "<local>",
+          "body_sha256": "ad53e4cc0334b069ef57efe916e830216f383fa28998b9cc7247e48492291f8e",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A05",
+      "bibliography_markdown": "Junhao Huang 외, **Improved Plantard Arithmetic for Lattice-based Cryptography**, TCHES 2022(4), [수정 저자 원고](https://junhaohuang.github.io/assets/paper/TCHES2022.pdf)",
+      "read_sections": "§§3–4/Algorithms 10–11/Theorem 1; Table 1; 2026-02 정정",
+      "decision": "Cortex-M4 반워드 명령에 맞춘 산술이다. 부호 범위·합동값과 정규화된 나머지의 차이를 증명해야 한다. 현재 30비트 GPU Shoup를 곧바로 대체할 근거는 없다.",
+      "primary_urls": [
+        "https://junhaohuang.github.io/assets/paper/TCHES2022.pdf"
+      ],
+      "title": "Improved Plantard Arithmetic for Lattice-based Cryptography",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 551305,
+          "valid_pdf": true,
+          "sha256": "7539759dc820780618961ad38bb112febebe9a30e609eaa8bf349217aa0437b3",
+          "title": "Improved Plantard Arithmetic for Lattice-based Cryptography",
+          "pages": 24,
+          "catalog_ids": [
+            "A05"
+          ]
+        },
+        {
+          "path": "<local>",
+          "bytes": 551305,
+          "valid_pdf": true,
+          "sha256": "7539759dc820780618961ad38bb112febebe9a30e609eaa8bf349217aa0437b3",
+          "title": "Improved Plantard Arithmetic for Lattice-based Cryptography",
+          "pages": 24,
+          "catalog_ids": [
+            "A05"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 389
+        }
+      ],
+      "method_ids": [
+        "M02"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A06",
+      "bibliography_markdown": "Guang Fan 외, **Towards Faster Fully Homomorphic Encryption Implementation with Integer and Floating-point Computing Power of GPUs**, IPDPS 2023, [저자 PDF](https://zhengfangyu.github.io/assets/papers/IPDPS2023.pdf)",
+      "read_sections": "§§III–V, pp.800–807/Eqs.3–5/Algorithms 1–2/Tables II–IV",
+      "decision": "정수·FP64·4단계 재귀 NTT 비교. P100/A100에서의 선택이 FP64 처리량이 낮은 SM120에서도 같다는 증거는 없다.",
+      "primary_urls": [
+        "https://zhengfangyu.github.io/assets/papers/IPDPS2023.pdf"
+      ],
+      "title": "Towards Faster Fully Homomorphic Encryption Implementation with Integer and Floating-point Computing Power of GPUs",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 1057027,
+          "valid_pdf": true,
+          "sha256": "ee8e1ee075c6e26ed5d66ce204ef3f955bd40263e1fbd4877686c6ec1b516ea2",
+          "title": "Towards Faster Fully Homomorphic Encryption Implementation with Integer and Floating-point Computing Power of GPUs",
+          "pages": 11,
+          "catalog_ids": [
+            "A06"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 392
+        }
+      ],
+      "method_ids": [
+        "M01"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A07",
+      "bibliography_markdown": "Neal Livesay 외, **Accelerating Finite Field Arithmetic for Homomorphic Encryption on GPUs**, IEEE Micro 2023, [저자 원고](https://bu-icsg.github.io/publications/2023/livesay_micro_2023.pdf)",
+      "read_sections": "pp.3–5/Algorithms 2–5/Eqs.2–3; pp.6–9/Figs.4–6",
+      "decision": "BetterBarrett·소수 선택·지연 축소. 정규화된 두 피연산자의 증명을 임의의 4p 입력에 적용하면 안 된다. 의사코드보다 실제 전체 곱·보정 비용을 비교한다.",
+      "primary_urls": [
+        "https://bu-icsg.github.io/publications/2023/livesay_micro_2023.pdf"
+      ],
+      "title": "Accelerating Finite Field Arithmetic for Homomorphic Encryption on GPUs",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 781210,
+          "valid_pdf": true,
+          "sha256": "e763793af45919a750274d4354f6a0081e7daeeea0398ac1397f474fb0caceb7",
+          "title": "Accelerating Finite Field Arithmetic for Homomorphic Encryption on GPUs",
+          "pages": 9,
+          "catalog_ids": [
+            "A07"
+          ]
+        },
+        {
+          "path": "<local>",
+          "bytes": 781210,
+          "valid_pdf": true,
+          "sha256": "e763793af45919a750274d4354f6a0081e7daeeea0398ac1397f474fb0caceb7",
+          "title": "Accelerating Finite Field Arithmetic for Homomorphic Encryption on GPUs",
+          "pages": 9,
+          "catalog_ids": [
+            "A07"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 395
+        }
+      ],
+      "method_ids": [
+        "M02"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A08",
+      "bibliography_markdown": "Juran Ding 외, **NTTSuite: Number Theoretic Transform Benchmarks for Accelerating Encrypted Computation**, 2024 프리프린트, [원문](https://arxiv.org/html/2405.11353v1)",
+      "read_sections": "§§II–III 접근 패턴; §IV 실험 방법·결과",
+      "decision": "DIT/DIF/Pease/Stockham/six-step 비교. 30% 수치는 FPGA Pease 결과다. 기존 GPU에 전역 왕복 버퍼를 추가하자는 근거가 아니다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2405.11353v1"
+      ],
+      "title": "NTTSuite: Number Theoretic Transform Benchmarks for Accelerating Encrypted Computation",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 398
+        }
+      ],
+      "method_ids": [
+        "M07"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "atXRRodxYYvVPSD8",
+          "message_line": 40,
+          "url": "https://arxiv.org/html/2405.11353v1",
+          "title": "NTTSuite: Number Theoretic Transform Benchmarks for Accelerating Encrypted Computation",
+          "body_bytes": 42983,
+          "cache_path": "<local>",
+          "body_sha256": "47f546b4fc22cd90ed5190cfe8367ac999deb30d8c50cd4ada332a7c0397e599",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A09",
+      "bibliography_markdown": "Naifeng Zhang·Franz Franchetti, **Code Generation for Cryptographic Kernels using Multi-word Modular Arithmetic on GPU**, CGO 2025, [저자 PDF](https://users.ece.cmu.edu/~franzf/papers/2025_CGO_MoMA.pdf)",
+      "read_sections": "§§3–4/Listings 1–4; §§5.1–5.4/Figs.3–5",
+      "decision": "상수·다중 워드 곱의 불필요한 항을 생성 단계에서 제거한다. V100/4090/H100의 배치별 최소 상각 시간과 우리 전체 실행을 구분한다. Karatsuba도 폭에 따라 손해다.",
+      "primary_urls": [
+        "https://users.ece.cmu.edu/~franzf/papers/2025_CGO_MoMA.pdf"
+      ],
+      "title": "Code Generation for Cryptographic Kernels using Multi-word Modular Arithmetic on GPU",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 3048421,
+          "valid_pdf": true,
+          "sha256": "fc34096cbf6229003a478bddf51a2cb9a99dfa9ac5e871cc5008521ed24390d3",
+          "title": "Code Generation for Cryptographic Kernels using Multi-word Modular Arithmetic on GPU",
+          "pages": 17,
+          "catalog_ids": [
+            "A09"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 401
+        }
+      ],
+      "method_ids": [
+        "M13"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A10",
+      "bibliography_markdown": "Muhammad Asfand Hafeez 외, **Parallel Optimization of NTT for Kyber Key Encapsulation Mechanism Using GPU-Accelerated Plantard Arithmetic**, IEEE ESL 2025 선공개 원고, [PDF](https://ai-security.github.io/publication/pdfs/LES3598726.pdf)",
+      "read_sections": "pp.2–4/Algorithms 1–2/검증식/Tables II–III",
+      "decision": "RTX4080의 Kyber 소수·작은 변환. 곱에서 뽑는 비트 위치와 검증식을 독립 재유도해야 하며 현재 법에 그대로 옮기지 않는다.",
+      "primary_urls": [
+        "https://ai-security.github.io/publication/pdfs/LES3598726.pdf"
+      ],
+      "title": "Parallel Optimization of NTT for Kyber Key Encapsulation Mechanism Using GPU-Accelerated Plantard Arithmetic",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 3549637,
+          "valid_pdf": true,
+          "sha256": "58ea0db71637c4ebd56438beb7099784dbd2411432ad5ab83287a743205d3f8b",
+          "title": "Subject:         ",
+          "pages": 5,
+          "catalog_ids": [
+            "A10"
+          ]
+        },
+        {
+          "path": "<local>",
+          "bytes": 3549637,
+          "valid_pdf": true,
+          "sha256": "58ea0db71637c4ebd56438beb7099784dbd2411432ad5ab83287a743205d3f8b",
+          "title": "Subject:         ",
+          "pages": 5,
+          "catalog_ids": [
+            "A10"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 404
+        }
+      ],
+      "method_ids": [
+        "M02"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A11",
+      "bibliography_markdown": "Supriya Adhikary 외, **cuTraNTT: GPU-based transposed number theoretic transform with low latency homomorphic encryption for IoT applications**, Cluster Computing 29:493, 2026-07-14, [출판 원문](https://doi.org/10.1007/s10586-026-06260-0)",
+      "read_sections": "§§4.1–4.3/Algorithms 9–10; §§5.1–5.3/Tables 2–4",
+      "decision": "radix-4 두 수준을 생략하고 Toom-4 길이16 곱을 한다. RTX4060의 NTT 절약과 점별곱 증가를 함께 봐야 한다. 앞선 프리프린트와 중복 계산하지 않는다.",
+      "primary_urls": [
+        "https://doi.org/10.1007/s10586-026-06260-0"
+      ],
+      "title": "cuTraNTT: GPU-based transposed number theoretic transform with low latency homomorphic encryption for IoT applications",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 1937683,
+          "valid_pdf": true,
+          "sha256": "0658868cb4d1e0c9be1cd36e7d74adc475f0f178b4d02f4ce060e85e127353c2",
+          "title": "",
+          "pages": 20,
+          "catalog_ids": [
+            "A11"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 407
+        }
+      ],
+      "method_ids": [
+        "M03"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "atXRRodxYYvVPSD8",
+          "message_line": 121,
+          "url": "https://link.springer.com/article/10.1007/s10586-026-06260-0",
+          "title": "cuTraNTT: GPU-based transposed number theoretic transform with low latency homomorphic encryption for IoT applications",
+          "body_bytes": 70795,
+          "cache_path": "<local>",
+          "body_sha256": "5760bfed2e8d9d8a56727fb776e625c1795ae830522f4a8dd52afc8097ce8da4",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "OpmsZALL03vpMudH",
+          "message_line": 30,
+          "url": "https://link.springer.com/article/10.1007/s10586-026-06260-0",
+          "title": "cuTraNTT: GPU-based transposed number theoretic transform with low latency homomorphic encryption for IoT applications",
+          "body_bytes": 70795,
+          "cache_path": "<local>",
+          "body_sha256": "e42eaeb75bdeda39448d179d2b2ebc8b802c1422b4ca2939b3704ddf259f10d7",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A12",
+      "bibliography_markdown": "Ruwei Huang 외, **GPU-oriented implementation and optimization of Karatsuba–NTT polynomial multiplication**, 2026-05-07, [출판 PDF](https://link.springer.com/content/pdf/10.1007/s44443-026-00722-6.pdf)",
+      "read_sections": "§3.2, pp.6–9/Eqs.8–12/Algorithms 3–4; pp.10–14 실험",
+      "decision": "RTX4060의 분할·Karatsuba 비교. 낮은 절반만 남기는 식은 고차항 손실을 점검해야 한다. 겹친 계수의 합산·음수 감기를 포함한 정답 모형이 선행한다.",
+      "primary_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s44443-026-00722-6.pdf"
+      ],
+      "title": "GPU-oriented implementation and optimization of Karatsuba–NTT polynomial multiplication",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 718102,
+          "valid_pdf": true,
+          "sha256": "c02285589a4e8dd9d890c93f0550768877897a448a77d4ce4baf2ef6ee83a445",
+          "title": "Subject:         ",
+          "pages": 16,
+          "catalog_ids": [
+            "A12"
+          ]
+        },
+        {
+          "path": "<local>",
+          "bytes": 718102,
+          "valid_pdf": true,
+          "sha256": "c02285589a4e8dd9d890c93f0550768877897a448a77d4ce4baf2ef6ee83a445",
+          "title": "Subject:         ",
+          "pages": 16,
+          "catalog_ids": [
+            "A12"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 410
+        }
+      ],
+      "method_ids": [
+        "M03"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A13",
+      "bibliography_markdown": "Masato Kamba, **FoldNTT: A Multiplier- and Twiddle-Lean NTT Core with Formally Verified Arithmetic for Proth Primes**, 2026-09-06 프리프린트, [원문](https://arxiv.org/html/2609.06412v1)",
+      "read_sections": "§§3–5 검증·구조; §6 평가; §8 한계",
+      "decision": "Falcon 법·Artix-7 합성 결과다. GPU 실측이 아니며 큰 소수 확장은 분석이다. 우리 미러 표와 느렸던 런타임 K²RED를 새 이득으로 제안하지 않는다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2609.06412v1"
+      ],
+      "title": "FoldNTT: A Multiplier- and Twiddle-Lean NTT Core with Formally Verified Arithmetic for Proth Primes",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 413
+        }
+      ],
+      "method_ids": [
+        "M02"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "atXRRodxYYvVPSD8",
+          "message_line": 68,
+          "url": "https://arxiv.org/html/2609.06412v1",
+          "title": "FoldNTT: A Multiplier- and Twiddle-Lean NTT Core with Formally Verified Arithmetic for Proth Primes",
+          "body_bytes": 63156,
+          "cache_path": "<local>",
+          "body_sha256": "5370ac3309b2691aef4102184bb1b4b3beeed06aab9581b084261e1b76e52295",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "A14",
+      "bibliography_markdown": "Zhiwei Wang 외, **Maverick: Rethinking TFHE Bootstrapping on GPUs via Algorithm-Hardware Co-Design**, ASPLOS 2026, pp.1168–1184, [DOI·원문](https://dl.acm.org/doi/10.1145/3779212.3790186)",
+      "read_sections": "§§6.1–6.3, pp.1175–1176; §7; §§8.1–8.2, pp.1177–1180/Figs.15–17",
+      "decision": "공개 ACM 원문 확보. N2048에서 11단계 중 6단계 실행, 즉 5단계 생략·잔여차수32다. 고정 키의 오프라인 재배치와 배치16384 이득을 두 입력이 매번 다른 우리 곱에 적용하지 않는다.",
+      "primary_urls": [
+        "https://dl.acm.org/doi/10.1145/3779212.3790186"
+      ],
+      "title": "Maverick: Rethinking TFHE Bootstrapping on GPUs via Algorithm-Hardware Co-Design",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 6560323,
+          "valid_pdf": true,
+          "sha256": "1e14002935cdc347806c572dec4d9f66c828bb63c8cee1cb70260266a286e662",
+          "title": "Maverick: Rethinking TFHE Bootstrapping on GPUs via Algorithm-Hardware Co-Design",
+          "pages": 17,
+          "catalog_ids": [
+            "A14"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 416
+        },
+        {
+          "path": "/tmp/fherma-literature-review-20261123/library-consolidated-report.md",
+          "sha256": "2cb6fdc19c94a0aee91a94d1c644b396d4d6b91849c9993378ba980554cb30af",
+          "line": 83
+        }
+      ],
+      "method_ids": [
+        "M03"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B01",
+      "bibliography_markdown": "Shengyu Fan 외, **TensorFHE: Achieving Practical Computation on Encrypted Data Using GPGPU**, HPCA 2023, pp.922–934, [원문](https://arxiv.org/pdf/2212.14191)",
+      "read_sections": "§§IV-B–E,V–VI, PDF pp.6–11/Eqs.7–10",
+      "decision": "A100/CUDA11, 기본 N65536·배치128·44limb. 두 밀집 행렬 단계와 16바이트쌍 곱이다. N4096 INTT 처리량을 N65536 전체 곱으로 인용하지 않는다.",
+      "primary_urls": [
+        "https://arxiv.org/pdf/2212.14191"
+      ],
+      "title": "TensorFHE: Achieving Practical Computation on Encrypted Data Using GPGPU",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 1771267,
+          "valid_pdf": true,
+          "sha256": "464554cc0edb854e19fd1b93d8ad64864499eb4dbc46fdf395573f959c3ce24b",
+          "title": "Subject:         ",
+          "pages": 13,
+          "catalog_ids": [
+            "B01"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 206
+        }
+      ],
+      "method_ids": [
+        "M04"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "KV9P5ifkKDAKoQF6",
+          "message_line": 27,
+          "url": "https://arxiv.org/html/2212.14191v1",
+          "title": "TensorFHE: Achieving Practical Computationon Encrypted Data Using GPGPU",
+          "body_bytes": 77377,
+          "cache_path": "<local>",
+          "body_sha256": "47a51fb3202304330938a4bc375d4c4885bc236bb4f95dca97eea77d0da55f0e",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B02",
+      "bibliography_markdown": "Guang Fan 외, **WarpDrive: GPU-Based Fully Homomorphic Encryption Acceleration Leveraging Tensor and CUDA Cores**, HPCA 2025, pp.1187–1200, [PDF](https://zhengfangyu.github.io/assets/papers/HPCA2025.pdf)",
+      "read_sections": "§IV-A/B/Eq.2/Algorithms 1–2; §§V–VI, pp.1195–1198",
+      "decision": "A100/CUDA11.3. 분해를 깊게 하면 밀집곱은 줄지만 축소·분할·병합이 늘어난다. 16→9 Karatsuba도 유의한 이득을 주지 못했다.",
+      "primary_urls": [
+        "https://zhengfangyu.github.io/assets/papers/HPCA2025.pdf"
+      ],
+      "title": "WarpDrive: GPU-Based Fully Homomorphic Encryption Acceleration Leveraging Tensor and CUDA Cores",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 661284,
+          "valid_pdf": true,
+          "sha256": "9249a33b3a7a6e46f282a400334f5a8f47e7bb07f599b8a0ffc56a929b2789da",
+          "title": "WarpDrive: GPU-Based Fully Homomorphic Encryption Acceleration Leveraging Tensor and CUDA Cores",
+          "pages": 14,
+          "catalog_ids": [
+            "B02"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 213
+        }
+      ],
+      "method_ids": [
+        "M01",
+        "M04"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B03",
+      "bibliography_markdown": "Guang Fan 외, **HyperDrive: Hierarchical Exploitation of Memory Efficiency for GPU-Based FHE Acceleration**, ISCA 2026, pp.1955–1969, [PDF](https://zhengfangyu.github.io/assets/papers/ISCA2026-HyperDrive.pdf)",
+      "read_sections": "§§IV-B–D,VI–VII, pp.1960–1967/Fig.9/Algorithms 2–3/Tables VI,X,XII",
+      "decision": "레지스터 중간값·바깥 배열·융합. 주평가 A100/CUDA12.8, 별도 H100. 변환 행렬은 shared에 남으며 FP64 경로를 SM120에 복사할 수 없다.",
+      "primary_urls": [
+        "https://zhengfangyu.github.io/assets/papers/ISCA2026-HyperDrive.pdf"
+      ],
+      "title": "HyperDrive: Hierarchical Exploitation of Memory Efficiency for GPU-Based FHE Acceleration",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 1520260,
+          "valid_pdf": true,
+          "sha256": "045f7936479be7c8a9bff5bed507a85eae1995380c4a287389735c9a1666a35e",
+          "title": "HyperDrive: Hierarchical Exploitation of Memory Efficiency for GPU-Based FHE Acceleration",
+          "pages": 15,
+          "catalog_ids": [
+            "B03"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 220
+        }
+      ],
+      "method_ids": [
+        "M04"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B04",
+      "bibliography_markdown": "Jianming Tong 외, **Leveraging ASIC AI Chips for Homomorphic Encryption**, HPCA 2026, CROSS/BAT, [원문 v4](https://arxiv.org/html/2501.07047v4)",
+      "read_sections": "§IV-A/B, pp.6–9; §V-A/B; Appendices H–J",
+      "decision": "BAT는 알려진 바이트 가중치를 상수에 접고 MAT는 배열 변환을 상수에 넣는다. 현재 변환에도 가중치 사전 계산이 있다. TPUv6e와 두 미지수 경로의 미평가를 구분한다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2501.07047v4"
+      ],
+      "title": "Leveraging ASIC AI Chips for Homomorphic Encryption",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 3850831,
+          "valid_pdf": true,
+          "sha256": "bb75645e5ca41cdb4f8bfd06dddf0aefffd17c0c7ea975d0d151f93d329804d7",
+          "title": "Leveraging ASIC AI Chips for Homomorphic Encryption",
+          "pages": 18,
+          "catalog_ids": [
+            "B04"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 227
+        }
+      ],
+      "method_ids": [
+        "M05"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "83yuy147OUA0cThU",
+          "message_line": 112,
+          "url": "https://arxiv.org/html/2501.07047v4",
+          "title": "Leveraging ASIC AI Chips for Homomorphic Encryption",
+          "body_bytes": 119744,
+          "cache_path": "<local>",
+          "body_sha256": "79e23397a995486d272eb5f469e5edbc7796edc7172613e42f0e5c179dccf1c3",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "pQjMUSZMYEiqRBKu",
+          "message_line": 73,
+          "url": "https://arxiv.org/html/2501.07047v4",
+          "title": "Leveraging ASIC AI Chips for Homomorphic Encryption",
+          "body_bytes": 119744,
+          "cache_path": "<local>",
+          "body_sha256": "3b84378cdb93e97e4f4ee006e2735f7cc90febc6d78633820d9dd819193b3b19",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B05",
+      "bibliography_markdown": "Yukimasa Sugizaki·Daisuke Takahashi, **Improved Implementation of Number Theoretic Transform on NVIDIA GPU with Tensor Cores**, SCA/HPCAsia 2026, pp.142–152, [원문](https://dl.acm.org/doi/10.1145/3773656.3773673), [저자 코드](https://github.com/Terminus-IMRC/tensor-core-ntt)",
+      "read_sections": "§§2–4, 특히 §3.2/Eqs.7–10, §3.3/Algorithm 4, §3.4/Fig.4",
+      "decision": "H100/CUDA12.9·40/63비트 법의 정방향 평가다. 특수 축소 p=p₁·2³²+1은 현재 p<2³⁰에 맞지 않는다. warp 내부 배열 이득은 warp 사이 통신을 없애 주지 않는다.",
+      "primary_urls": [
+        "https://dl.acm.org/doi/10.1145/3773656.3773673",
+        "https://github.com/Terminus-IMRC/tensor-core-ntt"
+      ],
+      "title": "Improved Implementation of Number Theoretic Transform on NVIDIA GPU with Tensor Cores",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 235
+        }
+      ],
+      "method_ids": [
+        "M05",
+        "M07"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "JdLk1luMPJqMCfLi",
+          "message_line": 17,
+          "url": "https://dl.acm.org/doi/10.1145/3773656.3773673",
+          "title": "Improved Implementation of Number Theoretic Transform on NVIDIA GPU with Tensor Cores | Proceedings of the Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region",
+          "body_bytes": 41174,
+          "cache_path": "<local>",
+          "body_sha256": "4a183397e4eec0e8d6edf9153bbb8eb13b19260bbf41473b001aa657a435be3c",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "83yuy147OUA0cThU",
+          "message_line": 113,
+          "url": "https://dl.acm.org/doi/10.1145/3773656.3773673",
+          "title": "Improved Implementation of Number Theoretic Transform on NVIDIA GPU with Tensor Cores | Proceedings of the Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region",
+          "body_bytes": 41174,
+          "cache_path": "<local>",
+          "body_sha256": "77aa7e3c40cf00527b884bbd1bb554d85952a485c6bcbfc720c8685f51c9d4e3",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "pQjMUSZMYEiqRBKu",
+          "message_line": 19,
+          "url": "https://dl.acm.org/doi/10.1145/3773656.3773673",
+          "title": "Improved Implementation of Number Theoretic Transform on NVIDIA GPU with Tensor Cores | Proceedings of the Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region",
+          "body_bytes": 41174,
+          "cache_path": "<local>",
+          "body_sha256": "0ed275fc6700c33ea8663b27bf11d876b33c491507eb787d270e49e01ad2f6d5",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B06",
+      "bibliography_markdown": "Hiroyuki Ootomo 외, **DGEMM on Integer Matrix Multiplication Unit**, IJHPCA 2024 38(4):297–313, [원문](https://arxiv.org/html/2306.11975v4)",
+      "read_sections": "§§2.3,3.1–3.4/Algorithms 3–4/Eqs.4–5; §4",
+      "decision": "정확한 조각별 곱 뒤 FP64 합산 비용을 보여 준다. 근사 DGEMM의 작은 항 생략은 정확한 정수 다항식 곱에 허용되지 않는다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2306.11975v4"
+      ],
+      "title": "DGEMM on Integer Matrix Multiplication Unit",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 1320877,
+          "valid_pdf": true,
+          "sha256": "3368abe5ee7277f8f6cad8714159bc81b905a848880f7279ac1ea0d096c631dc",
+          "title": "DGEMM on Integer Matrix Multiplication Unit",
+          "pages": 12,
+          "catalog_ids": [
+            "B06"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 243
+        }
+      ],
+      "method_ids": [
+        "M06"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "2NajOjwlr7H0GyS7",
+          "message_line": 14,
+          "url": "https://arxiv.org/html/2306.11975v4",
+          "title": "DGEMM on Integer Matrix Multiplication Unit",
+          "body_bytes": 66858,
+          "cache_path": "<local>",
+          "body_sha256": "7876f9cac3aa5afe4ea3a5cd0905c48a77c54acb2e19d00da00e3e4681630f91",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B07",
+      "bibliography_markdown": "Yuki Uchino 외, **Performance Enhancement of the Ozaki Scheme on Integer Matrix Multiplication Unit**, IJHPCA 2025 39(3):462–476, [원문](https://arxiv.org/html/2409.13313v1)",
+      "read_sections": "§3/Algorithms 5–8/Eq.12; §§4–5",
+      "decision": "같은 자릿값 누산의 범위를 증명하고 FP64 배출을 줄인다. GH200/4090/CUDA12.5.82. 누적 자체는 우리 코드에도 있어 새로 줄일 왕복이 있는지 봐야 한다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2409.13313v1"
+      ],
+      "title": "Performance Enhancement of the Ozaki Scheme on Integer Matrix Multiplication Unit",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 6114834,
+          "valid_pdf": true,
+          "sha256": "c9bbb1bd316e0c9f38df12ff194467828510587ee8023b16d2f4d24e2bb3f1e4",
+          "title": "Subject:         ",
+          "pages": 12,
+          "catalog_ids": [
+            "B07"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 250
+        }
+      ],
+      "method_ids": [
+        "M06"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "2NajOjwlr7H0GyS7",
+          "message_line": 13,
+          "url": "https://arxiv.org/html/2409.13313v1",
+          "title": "Performance Enhancementof the Ozaki Schemeon Integer Matrix Multiplication Unit",
+          "body_bytes": 54122,
+          "cache_path": "<local>",
+          "body_sha256": "b5c01af603fac89372b5d6eee542c7d7bd705b2f249df770766931916ee69c52",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B08",
+      "bibliography_markdown": "Katsuhisa Ozaki 외, **Ozaki Scheme II: A GEMM-oriented emulation of floating-point matrix multiplication using an integer modular technique**, IJHPCA 2026, [v4](https://arxiv.org/html/2504.08009v4)",
+      "read_sections": "§§2.3,3–3.2/Eqs.8–18/Algorithm 1; §4",
+      "decision": "작은 법의 행렬곱 후 CRT. GH200/4090/CUDA12.8.61. 작은 문제는 인코딩·복원 비용이 중요하다. 우리925비트 복원에 대한 직접 증명이 아니다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2504.08009v4"
+      ],
+      "title": "Ozaki Scheme II: A GEMM-oriented emulation of floating-point matrix multiplication using an integer modular technique",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 15676106,
+          "valid_pdf": true,
+          "sha256": "a8ab6f917c02cc530d78db736decb47fe479e87e47f1a080f0eb515606406a40",
+          "title": "Ozaki Scheme II: A GEMM-oriented emulation of floating-point matrix multiplication using an integer modular technique",
+          "pages": 15,
+          "catalog_ids": [
+            "B08"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 257
+        }
+      ],
+      "method_ids": [
+        "M06",
+        "M12"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "pQjMUSZMYEiqRBKu",
+          "message_line": 66,
+          "url": "https://arxiv.org/html/2504.08009v4",
+          "title": "Ozaki Scheme II:A GEMM-oriented emulation offloating-point matrix multiplicationusing an integer modular technique",
+          "body_bytes": 55940,
+          "cache_path": "<local>",
+          "body_sha256": "a1575474ed76e28aebecd311b119475ea58b485529dd3288af71059bfa0dd58b",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "2NajOjwlr7H0GyS7",
+          "message_line": 12,
+          "url": "https://arxiv.org/html/2504.08009v4",
+          "title": "Ozaki Scheme II:A GEMM-oriented emulation offloating-point matrix multiplicationusing an integer modular technique",
+          "body_bytes": 55940,
+          "cache_path": "<local>",
+          "body_sha256": "1423dca2a2ae2dd332d3696846a359b8b79c5ceca7560c85a1323ba7dc882b14",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B09",
+      "bibliography_markdown": "Yuki Uchino 외, **High-Performance and Power-Efficient Emulation of Matrix Multiplication using INT8 Matrix Engines**, SC25 Workshops/ScalAH, pp.1824–1831, [원문](https://arxiv.org/html/2508.03984v2)",
+      "read_sections": "§§3–4/Theorem 1/Eqs.1–8/Algorithm 1; §5",
+      "decision": "RTX5080/A100/GH200/CUDA12.9.86. GEMM 바깥 비용이 상당하다. 몫 선택의 적용 범위는 우리 정수값으로 별도 증명한다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2508.03984v2"
+      ],
+      "title": "High-Performance and Power-Efficient Emulation of Matrix Multiplication using INT8 Matrix Engines",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 4333478,
+          "valid_pdf": true,
+          "sha256": "6fb349d70d466fcc59238b323b3f49f3af36bbcd90981f1aafc7264011023b8b",
+          "title": "High-Performance and Power-Efficient Emulation of Matrix Multiplication using INT8 Matrix Engines",
+          "pages": 8,
+          "catalog_ids": [
+            "B09"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 264
+        }
+      ],
+      "method_ids": [
+        "M06",
+        "M12"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "2NajOjwlr7H0GyS7",
+          "message_line": 11,
+          "url": "https://arxiv.org/html/2508.03984v2",
+          "title": "High-Performance and Power-Efficient Emulation ofMatrix Multiplication using INT8 Matrix Engines",
+          "body_bytes": 39546,
+          "cache_path": "<local>",
+          "body_sha256": "4a6a612c034dacbe5e1cffaab3ec36e681a39228b7fda746f131588010701f85",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B10",
+      "bibliography_markdown": "Shun-ichiro Hayashi 외, **DGEMM with Ozaki Scheme I/II on FP4 Tensor Cores: A Base-13 E2M1 Limb Representation**, 2026-08-07 프리프린트, [원문](https://arxiv.org/html/2608.06812v1)",
+      "read_sections": "§§III–VII/Lemmas 1–3/§V-B/§VI-D/Table I",
+      "decision": "RTX PRO6000 Workstation/CUDA12.8. 16384³에서 전체 환산 처리량은 FP4 15.26, INT8 36.39TFLOPS다. FP4의 명목 처리량만 보고 교체할 근거가 없다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2608.06812v1"
+      ],
+      "title": "DGEMM with Ozaki Scheme I/II on FP4 Tensor Cores: A Base-13 E2M1 Limb Representation",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 271
+        }
+      ],
+      "method_ids": [
+        "M06"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "83yuy147OUA0cThU",
+          "message_line": 22,
+          "url": "https://arxiv.org/html/2608.06812v1",
+          "title": "DGEMM with Ozaki Scheme I/II on FP4 Tensor Cores: A Base-13 E2M1 Limb Representation",
+          "body_bytes": 50971,
+          "cache_path": "<local>",
+          "body_sha256": "e0ad30db48ae9633b20e3c25289ac0ee61f4bd4053e9f46cc3fb22b7948e2a78",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B11",
+      "bibliography_markdown": "Faizan A. Khattak·Mantas Mikaitis, **Accurate Models of NVIDIA Tensor Cores**, ACM TACO 2026, [v4](https://arxiv.org/html/2512.07004v4)",
+      "read_sections": "§3, §4.1.8/Tables 3–4, §4.2, §5",
+      "decision": "RTX PRO6000 포함, 형식별 누산 특성 검증. 국소 FP16 정수 연산은 이 모델과 실제 명령의 범위를 확인해야 한다. 무작위 일치는 전 입력 증명이 아니다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2512.07004v4"
+      ],
+      "title": "Accurate Models of NVIDIA Tensor Cores",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 278
+        }
+      ],
+      "method_ids": [
+        "M06"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "83yuy147OUA0cThU",
+          "message_line": 21,
+          "url": "https://arxiv.org/html/2512.07004v4",
+          "title": "Accurate Models of NVIDIA Tensor Cores",
+          "body_bytes": 87269,
+          "cache_path": "<local>",
+          "body_sha256": "a2b8bcd701f4445aa246aaa649943ce59a16d73699364f4cdfb5aae69d3dbd8e",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B12",
+      "bibliography_markdown": "Denghui Lu 외, **EmuGEMM: Fused Tensor Core Kernels for Precision Emulation in Matrix Multiplication**, 2026 프리프린트 v2, [원문](https://arxiv.org/html/2606.25453v2)",
+      "read_sections": "§§III–V",
+      "decision": "조각 교대·온칩 누산·축소 융합의 자원 비용. GH200/B200/CUDA13.1의 WGMMA/tcgen05 실행 경로는 SM120용이 아니다. 레지스터가 부족하면 CRT도 분리한다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2606.25453v2"
+      ],
+      "title": "EmuGEMM: Fused Tensor Core Kernels for Precision Emulation in Matrix Multiplication",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 285
+        }
+      ],
+      "method_ids": [
+        "M04"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "83yuy147OUA0cThU",
+          "message_line": 50,
+          "url": "https://arxiv.org/html/2606.25453v2",
+          "title": "EmuGEMM: Fused Tensor Core Kernels for Precision Emulation in Matrix Multiplication",
+          "body_bytes": 68675,
+          "cache_path": "<local>",
+          "body_sha256": "02bdec09d68bef06f365b35be4297fdd21c16e8fcb34d7b809111bf4c2de1ecc",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B13",
+      "bibliography_markdown": "Pratyai Mazumder 외, **FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have**, 2026-09-29 프리프린트, [원문](https://arxiv.org/html/2609.37693v1)",
+      "read_sections": "§§III-C–F,V–VI,VIII",
+      "decision": "CRT·누산·마무리 한계를 함께 최적화한다. PRO6000 Server 포함이지만 CUDA13.4.1/cuBLAS13.8.0.4다. 짧은 행렬에서 곱 횟수만 최소화하면 안 된다는 제한을 보존한다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2609.37693v1"
+      ],
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 292
+        }
+      ],
+      "method_ids": [
+        "M06",
+        "M12"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "83yuy147OUA0cThU",
+          "message_line": 51,
+          "url": "https://arxiv.org/html/2609.37693v1",
+          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+          "body_bytes": 72729,
+          "cache_path": "<local>",
+          "body_sha256": "45482059750b5937aaa1281b2d771057a9ac046fcb0cba3aa406da22430dfec9",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B14",
+      "bibliography_markdown": "Changbo Chen 외, **Parallel Integer Polynomial Multiplication**, 2016 프리프린트, [원문](https://arxiv.org/html/1612.05778)",
+      "read_sections": "§2, 특히 §§2.1–2.4 복원식; §4/Table 2",
+      "decision": "이변수 자릿수와 순환/음순환 곱을 결합한다. 두 워드 소수·48코어 CilkPlus 구현이며 GPU 대체 성능 근거는 아니다.",
+      "primary_urls": [
+        "https://arxiv.org/html/1612.05778"
+      ],
+      "title": "Parallel Integer Polynomial Multiplication",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 299
+        }
+      ],
+      "method_ids": [
+        "M03",
+        "M12"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "83yuy147OUA0cThU",
+          "message_line": 23,
+          "url": "https://arxiv.org/html/1612.05778",
+          "title": "Parallel Integer Polynomial Multiplication",
+          "body_bytes": 46379,
+          "cache_path": "<local>",
+          "body_sha256": "234689d97f5ffdb9b520c64275061c86c99f6f95d7240b2ed1f40410020b5a50",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "B15",
+      "bibliography_markdown": "Yintai Sun 외, **TensorFHE+: Fully Homomorphic Encryption Acceleration Based on Linear Algebra**, IEEE TC 75(2):612–627, 2026-02; 온라인 2025-11-05, [DOI](https://doi.org/10.1109/TC.2025.3629614)",
+      "read_sections": "대학 도서관 IEEE PDF. §IV-B–H, pp.617–620/Eqs.3–6/Algorithms 7–15; §§V–VI, pp.620–624/Tables VI–X",
+      "decision": "BConv는 벡터 연산이며 Tensor Core의 정확한 최종 CRT가 아니다. Table IX에서 메모리/융합만의 개선과 새 축소의 개선을 분리한다. Algo15의 지연 대표값과 정규화 출력을 구분한다.",
+      "primary_urls": [
+        "https://doi.org/10.1109/TC.2025.3629614"
+      ],
+      "title": "TensorFHE+: Fully Homomorphic Encryption Acceleration Based on Linear Algebra",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 4151224,
+          "valid_pdf": true,
+          "sha256": "1e3a8b413eee89d3ee0633625ab4418771096d0a1559ada6cafe659f9551ee51",
+          "title": "TensorFHE&#x002B;: Fully Homomorphic Encryption Acceleration Based on Linear Algebra",
+          "pages": 16,
+          "catalog_ids": [
+            "B15"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 306
+        },
+        {
+          "path": "/tmp/fherma-literature-review-20261123/library-consolidated-report.md",
+          "sha256": "2cb6fdc19c94a0aee91a94d1c644b396d4d6b91849c9993378ba980554cb30af",
+          "line": 51
+        }
+      ],
+      "method_ids": [
+        "M02"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C01",
+      "bibliography_markdown": "Abhinav Jangda 외, **A Framework for Fine-Grained Synchronization of Dependent GPU Kernels**, CGO 2024, pp.93–105, [v3](https://arxiv.org/html/2305.13450v3)",
+      "read_sections": "§§III–V, Fig.4, §III-B/D, Table IV, §V-D/H",
+      "decision": "cuSync의 타일별 준비 신호. 기다리는 consumer가 producer 자원을 차지하면 교착할 수 있다. V100/CUDA12.2의 관측된 실행 순서를 보장으로 쓰지 않는다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2305.13450v3"
+      ],
+      "title": "A Framework for Fine-Grained Synchronization of Dependent GPU Kernels",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 68
+        }
+      ],
+      "method_ids": [
+        "M10"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "Gm3htR2gcapn8PIv",
+          "message_line": 18,
+          "url": "https://arxiv.org/html/2305.13450v3",
+          "title": "A Framework for Fine-Grained Synchronization of Dependent GPU Kernels",
+          "body_bytes": 66078,
+          "cache_path": "<local>",
+          "body_sha256": "45661dce0d52ab5c68b93d28f47fd5f5f5aa33d59daca55a6632524c03d22c6c",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C02",
+      "bibliography_markdown": "Muhammad Osama 외, **Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU**, 2023, [긴 저자 원문](https://arxiv.org/html/2301.03598), [PPoPP 포스터](https://doi.org/10.1145/3572848.3577479)",
+      "read_sections": "긴 원문의 §§4–6/Algorithm 5/§5.2/Tables 1–2",
+      "decision": "긴 프리프린트와 3쪽 포스터를 구분한다. A100의32,824개 GEMM 모양. 작업 분할은 중간 저장·합산·캐시 어긋남 비용을 추가하며 NTT는 단순 합산처럼 쪼갤 수 없다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2301.03598",
+        "https://doi.org/10.1145/3572848.3577479"
+      ],
+      "title": "Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 75
+        }
+      ],
+      "method_ids": [
+        "M08"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "Gm3htR2gcapn8PIv",
+          "message_line": 28,
+          "url": "https://arxiv.org/html/2301.03598",
+          "title": "Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU",
+          "body_bytes": 54003,
+          "cache_path": "<local>",
+          "body_sha256": "94613bcaf66462a665bf2cfabec1eb06afd3e2c2025f7a47d359fc61b8fecea9",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C03",
+      "bibliography_markdown": "Zheng Zhang 외, **HyTiS: Hybrid Tile Scheduling for GPU GEMM with Enhanced Wave Utilization and Cache Locality**, SC 2025, pp.1604–1618, [원문](https://dl.acm.org/doi/full/10.1145/3712285.3759771)",
+      "read_sections": "§§3–5, §3.2/3.3/Algorithm 1, §§5.3–5.6",
+      "decision": "큰 타일로 가득 찬 실행 묶음을 처리하고 작은 타일로 마지막 빈틈을 줄인다. A100/H100 결과. 균형과 재사용 거리를 함께 보고 작은 타일의 추가 비용도 센다.",
+      "primary_urls": [
+        "https://dl.acm.org/doi/full/10.1145/3712285.3759771"
+      ],
+      "title": "HyTiS: Hybrid Tile Scheduling for GPU GEMM with Enhanced Wave Utilization and Cache Locality",
+      "pdfs": [],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 82
+        }
+      ],
+      "method_ids": [
+        "M08"
+      ],
+      "evidence_class": "preserved_body_text_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "Gm3htR2gcapn8PIv",
+          "message_line": 31,
+          "url": "https://dl.acm.org/doi/full/10.1145/3712285.3759771",
+          "title": "HyTiS: Hybrid Tile Scheduling for GPU GEMM with Enhanced Wave Utilization and Cache Locality | Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+          "body_bytes": 78117,
+          "cache_path": "<local>",
+          "body_sha256": "96def92524be9c38db0f3ef5d748f02be7fe585e297a15b202b120b2801abeda",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        },
+        {
+          "session": "4RosSbVht4WawjHW",
+          "message_line": 15,
+          "url": "https://dl.acm.org/doi/full/10.1145/3712285.3759771",
+          "title": "HyTiS: Hybrid Tile Scheduling for GPU GEMM with Enhanced Wave Utilization and Cache Locality | Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+          "body_bytes": 115297,
+          "cache_path": "<local>",
+          "body_sha256": "5e86186f3597b09eaed366826d9d622d02255495b86da88f9935e8acc4740a3d",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C04",
+      "bibliography_markdown": "Guoliang He·Eiko Yoneki, **CuAsmRL: Optimizing GPU SASS Schedules via Deep Reinforcement Learning**, CGO 2025, pp.493–506, [원문](https://arxiv.org/html/2501.08071v1)",
+      "read_sections": "§§3–5, pp.4–12, 특히 §5.7.1",
+      "decision": "A100/ptxas12.2에서 메모리 명령 배치를 바꾼다. 우리 f2에는 이미 독립 Shoup 4개 교대 배치가 있다. 단순 교대 제안은 제외; 남은 실제 대기가 확인될 때만 다른 배치를 검토한다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2501.08071v1"
+      ],
+      "title": "CuAsmRL: Optimizing GPU SASS Schedules via Deep Reinforcement Learning",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 1708161,
+          "valid_pdf": true,
+          "sha256": "3b4d2c75110fdb073762c91c4a8cffcaba7808a118883605025cf9c655bc31ea",
+          "title": "CuAsmRL: Optimizing GPU SASS Schedules via Deep Reinforcement Learning",
+          "pages": 18,
+          "catalog_ids": [
+            "C04"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 89
+        }
+      ],
+      "method_ids": [
+        "M09"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "4RosSbVht4WawjHW",
+          "message_line": 22,
+          "url": "https://arxiv.org/html/2501.08071v1",
+          "title": "CuAsmRL: Optimizing GPU SASS Schedules via Deep Reinforcement Learning",
+          "body_bytes": 73402,
+          "cache_path": "<local>",
+          "body_sha256": "ac9a362d72f6001ab2c560db053b91ca6237ec520189f293442df13a5b75b34c",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C05",
+      "bibliography_markdown": "Xiao Zhang 외, **Hexcute: A Compiler Framework for Automating Layout Synthesis in GPU Programs**, CGO 2026, pp.630–643, [원문](https://arxiv.org/html/2504.16214v3)",
+      "read_sections": "§§IV–VII, pp.5–11, §VII-E/Fig.14",
+      "decision": "producer·consumer 모든 접근의 정렬/명령 조건을 먼저 만족시킨 뒤 bank 충돌을 줄인다. 한쪽 충돌 감소만으로 개선이라 하지 않는다. A100/H100 평가다.",
+      "primary_urls": [
+        "https://arxiv.org/html/2504.16214v3"
+      ],
+      "title": "Hexcute: A Compiler Framework for Automating Layout Synthesis in GPU Programs",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 11171516,
+          "valid_pdf": true,
+          "sha256": "d1e47cd8a0dd869c864d1088c646c43fad7405992b0e2486d7f4b60b69aaae1b",
+          "title": "Hexcute: A Compiler Framework for Automating Layout Synthesis in GPU Programs",
+          "pages": 19,
+          "catalog_ids": [
+            "C05"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 96
+        }
+      ],
+      "method_ids": [
+        "M07"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "4RosSbVht4WawjHW",
+          "message_line": 17,
+          "url": "https://arxiv.org/html/2504.16214v3",
+          "title": "Hexcute: A Compiler Framework for Automating Layout Synthesis in GPU Programs",
+          "body_bytes": 103927,
+          "cache_path": "<local>",
+          "body_sha256": "1c9cfe6a742abdfded91f210a7398e2b766e4637417cce9ceaa392182927a27a",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C06",
+      "bibliography_markdown": "Hongzheng Chen 외, **Tawa: Automatic Warp Specialization for Modern GPUs with Asynchronous References**, CGO 2026, pp.255–267, [저자 PDF](https://www.csl.cornell.edu/~zhiruz/pdfs/tawa-cgo2026.pdf)",
+      "read_sections": "§§III–V, pp.4–11/Fig.4/§V-E/F",
+      "decision": "빈 슬롯·게시된 슬롯·빌려 쓰는 슬롯의 소유권을 분리한다. 마지막 소비자가 끝나야 덮어쓸 수 있다. H100/CUDA12.7의 최적 warp 수를 SM120에 복사하지 않는다.",
+      "primary_urls": [
+        "https://www.csl.cornell.edu/~zhiruz/pdfs/tawa-cgo2026.pdf"
+      ],
+      "title": "Tawa: Automatic Warp Specialization for Modern GPUs with Asynchronous References",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 1840607,
+          "valid_pdf": true,
+          "sha256": "2427b803a91fa3d4534a7afa6245b384bb9bab7d92de5e317ee72236ce8eca2a",
+          "title": "Subject:         ",
+          "pages": 13,
+          "catalog_ids": [
+            "C06"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 103
+        }
+      ],
+      "method_ids": [
+        "M07",
+        "M10"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "4RosSbVht4WawjHW",
+          "message_line": 16,
+          "url": "https://arxiv.org/html/2510.14719v2",
+          "title": "Tawa: Automatic Warp Specialization forModern GPUs with Asynchronous References",
+          "body_bytes": 67746,
+          "cache_path": "<local>",
+          "body_sha256": "55d4ab772658fa9f0d9d8038cc6d1ba37672f9e570035cc49c697f93eedeb387",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C07",
+      "bibliography_markdown": "Ghassan Shobaki 외, **Instruction Scheduling for the GPU on the GPU**, CGO 2024, pp.435–447, [저자 PDF](https://athena.ecs.csus.edu/~gordonvs/papers/cgo24-paper69b.pdf)",
+      "read_sections": "§II-A, §IV, §VI, pp.436–445",
+      "decision": "RadeonVII/ROCm. 레지스터 할당 구간 안에서 일정을 줄이는 방법이다. 점유율 상승 자체가 속도 개선은 아니다. 27배 수치는 컴파일러 탐색 속도다.",
+      "primary_urls": [
+        "https://athena.ecs.csus.edu/~gordonvs/papers/cgo24-paper69b.pdf"
+      ],
+      "title": "Instruction Scheduling for the GPU on the GPU",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 212121,
+          "valid_pdf": true,
+          "sha256": "bdf9f3de487af710f94724628187654d2657b2b44e4a9374b978cf96855393d9",
+          "title": "Instruction Scheduling for the GPU on the GPU",
+          "pages": 13,
+          "catalog_ids": [
+            "C07"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 110
+        }
+      ],
+      "method_ids": [
+        "M09"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C08",
+      "bibliography_markdown": "Joris van der Hoeven·Grégoire Lecerf, **Implementing number theoretic transforms**, AAECC 온라인 2026-08-05, [저자 PDF(2024-12-16)](https://www.texmacs.org/joris/ntt/ntt.pdf), [DOI](https://doi.org/10.1007/s00200-026-00750-9)",
+      "read_sections": "§§3–4, pp.7–16; §5/Tables 2/4/6, pp.17–22",
+      "decision": "CPU SIMD/FMA 범위 증명과 codelet. 49비트 소수 하나의 N65536에서 변환 내부 SIMD 0.15ms, 배치 SIMD 상각0.16ms다. 배치를 묶으면 무조건 빠르지 않다.",
+      "primary_urls": [
+        "https://www.texmacs.org/joris/ntt/ntt.pdf",
+        "https://doi.org/10.1007/s00200-026-00750-9"
+      ],
+      "title": "Implementing number theoretic transforms",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 426963,
+          "valid_pdf": true,
+          "sha256": "f360df8ab2f14ffdf8f3fbb4059ef6c7cec9b9436afa9d29f9616e542b853004",
+          "title": "Implementing number theoretic transforms",
+          "pages": 24,
+          "catalog_ids": [
+            "C08"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 121
+        }
+      ],
+      "method_ids": [
+        "M01",
+        "M11"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "GKSIDYm6iZ6emss9",
+          "message_line": 45,
+          "url": "https://doi.org/10.1007/s00200-026-00750-9",
+          "title": "Implementing number theoretic transforms - Applicable Algebra in Engineering, Communication and Computing",
+          "body_bytes": 82370,
+          "cache_path": "<local>",
+          "body_sha256": "4fd8270ada9adfa270da33c9feb77c4785b0386588a9633a4b797208c0589d18",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C09",
+      "bibliography_markdown": "Joris van der Hoeven·Marc Mezzarobba, **Multi-limb integer matrix multiplication using AMX and AVX512-IFMA instructions**, HAL-05641903 프리프린트 2026, [HTML](https://www.texmacs.org/joris/amx/amx-v2.html), [PDF](https://www.texmacs.org/joris/amx/amx-v2.pdf)",
+      "read_sections": "§2.3 p.4; §§6.1–6.4 pp.13–16/Tables 7–8",
+      "decision": "HTML 날짜10/9, PDF 날짜9/25를 구분한다. Xeon6538Y+의 밀집 재사용 행렬. 포장·곱·복원·축소 전체를 재야 하며 기존 AMX 실패안을 그대로 재접수할 이유가 아니다.",
+      "primary_urls": [
+        "https://www.texmacs.org/joris/amx/amx-v2.html",
+        "https://www.texmacs.org/joris/amx/amx-v2.pdf"
+      ],
+      "title": "Multi-limb integer matrix multiplication using AMX and AVX512-IFMA instructions",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 561387,
+          "valid_pdf": true,
+          "sha256": "99c30826d4e0efdbd5ed9ea995b6d1ba6334c2dc89e59a89f5be8b770082fd2b",
+          "title": "Multi-limb integer matrix multiplicationusing AMX and AVX512-IFMA instructions",
+          "pages": 25,
+          "catalog_ids": [
+            "C09"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 128
+        }
+      ],
+      "method_ids": [
+        "M11"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [
+        {
+          "session": "GKSIDYm6iZ6emss9",
+          "message_line": 17,
+          "url": "https://www.texmacs.org/joris/amx/amx-v2.html",
+          "title": "Multi-limb integer matrix multiplicationusing AMX and AVX512-IFMA\n    instructions",
+          "body_bytes": 127802,
+          "cache_path": "<local>",
+          "body_sha256": "ee22fd0c5b695f27b2d310b6edd45c30f809cc178a8068850db7782db16082a3",
+          "has_method_or_eval_headings": true,
+          "likely_body": true
+        }
+      ],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "C10",
+      "bibliography_markdown": "Janghaeng Lee 외, **Transparent CPU-GPU Collaboration for Data-Parallel Kernels on Heterogeneous Systems**, PACT 2013, [저자 PDF](https://cccp.eecs.umich.edu/papers/lee-pact13.pdf)",
+      "read_sections": "§III-C pp.6–7; §IV pp.8–9/Figs.7–10",
+      "decision": "분담은 CPU/GPU의 늦은 완료 시각과 복사·합류 비용을 최소화해야 한다. CPU1이 이미 먼저 끝나면 CPU1만 더 빨라져도 전체는 줄지 않는다.",
+      "primary_urls": [
+        "https://cccp.eecs.umich.edu/papers/lee-pact13.pdf"
+      ],
+      "title": "Transparent CPU-GPU Collaboration for Data-Parallel Kernels on Heterogeneous Systems",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 670204,
+          "valid_pdf": true,
+          "sha256": "9d38ea26744c36f00808202e710a2c44e901b282e6f117b21b5d4c509b869a70",
+          "title": "paper.dvi",
+          "pages": 11,
+          "catalog_ids": [
+            "C10"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/systems-consolidated-report.md",
+          "sha256": "76f45af58c4e8395a4954413f09bd49d78351d366f52c1fbfe2f6f502c343376",
+          "line": 142
+        }
+      ],
+      "method_ids": [
+        "M11"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "D01",
+      "bibliography_markdown": "Hyunseung Lee·Youngjin Song·Jae W. Lee, **HEMX: Matrix-Engine-Aware NTT and Basis Conversion for RNS-Based FHE on CPUs**, IEEE CAL 선공개 2026-11-12, [DOI](https://doi.org/10.1109/LCA.2026.3753433)",
+      "read_sections": "대학 도서관 IEEE 4쪽. §III-A–C pp.2–3; §IV pp.3–4",
+      "decision": "Xeon6426Y·물리16코어·28비트 법. 온라인 포장·AMX·복원·축소 포함, 정적 준비 제외. 누산 평면 유지와 계수를 열에 둔 배열은 참고하되 우리 AMX 퇴보 원인 진단이 먼저다.",
+      "primary_urls": [
+        "https://doi.org/10.1109/LCA.2026.3753433"
+      ],
+      "title": "HEMX: Matrix-Engine-Aware NTT and Basis Conversion for RNS-Based FHE on CPUs",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 597902,
+          "valid_pdf": true,
+          "sha256": "7f81a65d722f50036132229a55b481a5a9c8cb0c667ed36e8920b05d84b431a3",
+          "title": "HEMX: Matrix-Engine-Aware NTT and Basis Conversion for RNS-Based FHE on CPUs",
+          "pages": 4,
+          "catalog_ids": [
+            "D01"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/library-consolidated-report.md",
+          "sha256": "2cb6fdc19c94a0aee91a94d1c644b396d4d6b91849c9993378ba980554cb30af",
+          "line": 17
+        }
+      ],
+      "method_ids": [
+        "M11"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "D02",
+      "bibliography_markdown": "Haoqi He 외, **Peregrine: Accelerating TFHE Bootstrapping on GPUs via Multi-Level External Product Co-Design**, HPCA 2026, [DOI](https://doi.org/10.1109/HPCA68181.2026.11408517)",
+      "read_sections": "대학 도서관 IEEE 14쪽. §§V–VII pp.5–9; §VIII pp.9–12",
+      "decision": "4090/CUDA12.3, 보조 A100/H100. 역변환 차원 순서와 상수 전치로 실행 중 전치4→2. 고정 키 재사용·FP16 오차 예산은 정확한 두 변수 곱과 다르다.",
+      "primary_urls": [
+        "https://doi.org/10.1109/HPCA68181.2026.11408517"
+      ],
+      "title": "Peregrine: Accelerating TFHE Bootstrapping on GPUs via Multi-Level External Product Co-Design",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 948750,
+          "valid_pdf": true,
+          "sha256": "aa4a913e886457a9f47bd00a836ca4e02d0382c60b12b36cf6ac3fb70a3b1464",
+          "title": "Peregrine: Accelerating TFHE Bootstrapping on GPUs via Multi-Level External Product Co-Design",
+          "pages": 14,
+          "catalog_ids": [
+            "D02"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/library-consolidated-report.md",
+          "sha256": "2cb6fdc19c94a0aee91a94d1c644b396d4d6b91849c9993378ba980554cb30af",
+          "line": 143
+        }
+      ],
+      "method_ids": [
+        "M04",
+        "M07"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "D03",
+      "bibliography_markdown": "Junyi Zhang 외, **MNEMOS: A GPU-Based TFHE Acceleration Framework with Memory Access Optimization**, ISCA 2026, pp.1970–1984, [DOI](https://doi.org/10.1109/ISCA66397.2026.00141)",
+      "read_sections": "대학 도서관 IEEE 15쪽. §§III–VII, pp.1974–1981",
+      "decision": "A100/H100·배치4096·N512–2048. 타일별 상수/중간값 유지로 L2→SM 전송을 줄인다. FP64 Tensor Core, 복소수16B swizzle, 오차 예산은 그대로 이식할 수 없다.",
+      "primary_urls": [
+        "https://doi.org/10.1109/ISCA66397.2026.00141"
+      ],
+      "title": "MNEMOS: A GPU-Based TFHE Acceleration Framework with Memory Access Optimization",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 1499097,
+          "valid_pdf": true,
+          "sha256": "0524c7b23f92df6ae3281c2501509cbc39a8457ba81234cf797e0dfd56049ff4",
+          "title": "MNEMOS: A GPU-Based TFHE Acceleration Framework with Memory Access Optimization",
+          "pages": 15,
+          "catalog_ids": [
+            "D03"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/library-consolidated-report.md",
+          "sha256": "2cb6fdc19c94a0aee91a94d1c644b396d4d6b91849c9993378ba980554cb30af",
+          "line": 170
+        }
+      ],
+      "method_ids": [
+        "M04",
+        "M07"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "D04",
+      "bibliography_markdown": "Zhuoran Ji 외, **Accelerating Number Theoretic Transform with Multi-GPU Systems for Efficient Zero Knowledge Proof** (UniNTT), ASPLOS 2025, pp.1–14, [DOI](https://doi.org/10.1145/3669940.3707241)",
+      "read_sections": "공개 ACM 14쪽. §§3–5 pp.4–9; §§6.1–6.5 pp.9–12",
+      "decision": "행별 근을 바꿔 별도 회전인자 패스를 없앤다. ‘추가 연산 없음’은 전송 없음이 아니다. 4.26배는 두 구현 모두8GPU일 때의 비교이며 단일GPU 대형 다중워드 결과도 우리 한워드 RNS와 다르다.",
+      "primary_urls": [
+        "https://doi.org/10.1145/3669940.3707241"
+      ],
+      "title": "Accelerating Number Theoretic Transform with Multi-GPU Systems for Efficient Zero Knowledge Proof",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 4257386,
+          "valid_pdf": true,
+          "sha256": "38027c419ba669c7f8ea2cae8254d80414c5ff1baebc3af1e43e2cd8e177fa9e",
+          "title": "Accelerating Number Theoretic Transform with Multi-GPU Systems for Efficient Zero Knowledge Proof",
+          "pages": 14,
+          "catalog_ids": [
+            "D04"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/library-consolidated-report.md",
+          "sha256": "2cb6fdc19c94a0aee91a94d1c644b396d4d6b91849c9993378ba980554cb30af",
+          "line": 115
+        }
+      ],
+      "method_ids": [
+        "M05",
+        "M07"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "D05",
+      "bibliography_markdown": "Adam Buran·Kevin Nguyen, **Accelerating Pollard Rho with GPU Field Arithmetic on NVIDIA Blackwell**, ePrint 2026/2469, [정식 서지](https://eprint.iacr.org/2026/2469)",
+      "read_sections": "정식 서지 확인 후 공개 미러61쪽. §5.2 p.15; §§7.1–7.2 p.18; §8.2 p.20; §§8.4–8.7 pp.23–27; §§10.3–10.4 pp.34–35; App.A pp.55–56",
+      "decision": "주제인 GF(2¹³¹)의 carryless 곱은 정수 곱과 다르다. CLMAD는 CUDA13.3/PTX9.3 경계다. 정수 P256/P384의 올림 사슬·교대 측정만 제한적으로 참고한다. 미러와 차단된 정식 PDF의 바이트 동일성은 미확인이다.",
+      "primary_urls": [
+        "https://eprint.iacr.org/2026/2469"
+      ],
+      "title": "Accelerating Pollard Rho with GPU Field Arithmetic on NVIDIA Blackwell",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 965811,
+          "valid_pdf": true,
+          "sha256": "abaa22fd9c053357cd1c52f63b679d3de73b4e156b36dd5a8dd0d10e11b52fc0",
+          "title": "Accelerating Pollard Rho with GPU Field Arithmetic on NVIDIA Blackwell",
+          "pages": 61,
+          "catalog_ids": [
+            "D05"
+          ]
+        },
+        {
+          "path": "<local>",
+          "bytes": 965811,
+          "valid_pdf": true,
+          "sha256": "abaa22fd9c053357cd1c52f63b679d3de73b4e156b36dd5a8dd0d10e11b52fc0",
+          "title": "Accelerating Pollard Rho with GPU Field Arithmetic on NVIDIA Blackwell",
+          "pages": 61,
+          "catalog_ids": [
+            "D05"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/library-consolidated-report.md",
+          "sha256": "2cb6fdc19c94a0aee91a94d1c644b396d4d6b91849c9993378ba980554cb30af",
+          "line": 198
+        }
+      ],
+      "method_ids": [
+        "M09",
+        "M14"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "D06",
+      "bibliography_markdown": "Xiangkai Yin 외, **TensorNTT: Architecture-Aware Optimizations for Number-Theoretic Transform on Tensor Core Unit**, IEEE BigData 2025, pp.4835–4844; Xplore 추가2026-03-06, [DOI](https://doi.org/10.1109/BigData66926.2025.11402438)",
+      "read_sections": "대학 도서관 IEEE 10쪽. §II pp.4836–4837; §III-A–C pp.4837–4841; §IV-A–C pp.4842–4843",
+      "decision": "논리적 WMMA16×16×16 INT8→INT32는 명시하지만 native MMA·소수·복원·오버플로 증명·CUDA·배치·측정 경계는 미상이다. H100의 N65536 18.71µs를 우리 배치128 전체 곱으로 해석하지 않는다.",
+      "primary_urls": [
+        "https://doi.org/10.1109/BigData66926.2025.11402438"
+      ],
+      "title": "TensorNTT: Architecture-Aware Optimizations for Number-Theoretic Transform on Tensor Core Unit",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 515411,
+          "valid_pdf": true,
+          "sha256": "e4a54a334bda53d959ec6fa56446b965c977cc58e0e41dceecf0561dad13fe4e",
+          "title": "TensorNTT: Architecture-Aware Optimizations for Number-Theoretic Transform on Tensor Core Unit",
+          "pages": 10,
+          "catalog_ids": [
+            "D06"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/tensor-consolidated-report.md",
+          "sha256": "e6493839b8d34cda19ae46d9a5a53a65cde24ab900f9838d9dfbd65a268516cb",
+          "line": 326
+        },
+        {
+          "path": "/tmp/fherma-literature-review-20261123/library-latest-correction.md",
+          "sha256": "81afe2016ecf9c78d8d4babf27f72dc264d8076dbc566ab42d78a21c34312e75",
+          "line": 13
+        }
+      ],
+      "method_ids": [
+        "M07",
+        "M14"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    },
+    {
+      "id": "D07",
+      "bibliography_markdown": "Huixian Li·Deng Pan·Jinglei Li·Hao Wang, **Parallel Accelerating Number Theoretic Transform for Bootstrapping on a Graphics Processing Unit**, Mathematics 12(3):458, 2024-01-31, [출판 원문](https://www.mdpi.com/2227-7390/12/3/458)",
+      "read_sections": "공개 출판사 PDF15쪽. §§2.2.3–2.2.6 pp.8–11; §§2.2.7–2.2.8 pp.11–12; §3 pp.12–13",
+      "decision": "RTX2080Ti·N1024·Goldilocks 법이다. 행렬식 표현이 Tensor Core 실행을 뜻하지 않는다. 10,000회 반복 평균이며 배치10,000이 아니다. 현재30비트 법에 특수 shift 축소를 복사하지 않는다.",
+      "primary_urls": [
+        "https://www.mdpi.com/2227-7390/12/3/458"
+      ],
+      "title": "Parallel Accelerating Number Theoretic Transform for Bootstrapping on a Graphics Processing Unit",
+      "pdfs": [
+        {
+          "path": "<local>",
+          "bytes": 2361068,
+          "valid_pdf": true,
+          "sha256": "57a1434ac0d63265d89150ff99c740f6538bf66b01d5c302864e7c9c16c4ccba",
+          "title": "Parallel Accelerating Number Theoretic Transformfor Bootstrapping on a Graphics Processing Unit",
+          "pages": 15,
+          "catalog_ids": [
+            "D07"
+          ]
+        }
+      ],
+      "body_retrieval_evidence": true,
+      "has_sections_and_decision": true,
+      "review_note_evidence": [
+        {
+          "path": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+          "sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93",
+          "line": 423
+        },
+        {
+          "path": "/tmp/fherma-literature-review-20261123/library-latest-correction.md",
+          "sha256": "81afe2016ecf9c78d8d4babf27f72dc264d8076dbc566ab42d78a21c34312e75",
+          "line": 53
+        }
+      ],
+      "method_ids": [
+        "M02",
+        "M14"
+      ],
+      "evidence_class": "valid_pdf_plus_section_notes",
+      "body_text_evidence": [],
+      "full_every_page_read_proven": false
+    }
+  ],
+  "manifest_subset_reverified": [
+    {
+      "filename": "Blackwell-Pollard-Rho-ePrint-2026-2469.pdf",
+      "bytes": 965811,
+      "sha256": "abaa22fd9c053357cd1c52f63b679d3de73b4e156b36dd5a8dd0d10e11b52fc0",
+      "access_route": "public_mirror",
+      "verified_local_pdf_bytes": true,
+      "catalog_id": "D05",
+      "local_path": "<local>",
+      "reverified_sha256": "abaa22fd9c053357cd1c52f63b679d3de73b4e156b36dd5a8dd0d10e11b52fc0"
+    },
+    {
+      "filename": "HEMX-CAL-2026.pdf",
+      "bytes": 597902,
+      "sha256": "7f81a65d722f50036132229a55b481a5a9c8cb0c667ed36e8920b05d84b431a3",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true,
+      "catalog_id": "D01",
+      "local_path": "<local>",
+      "reverified_sha256": "7f81a65d722f50036132229a55b481a5a9c8cb0c667ed36e8920b05d84b431a3"
+    },
+    {
+      "filename": "MNEMOS-ISCA-2026.pdf",
+      "bytes": 1499097,
+      "sha256": "0524c7b23f92df6ae3281c2501509cbc39a8457ba81234cf797e0dfd56049ff4",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true,
+      "catalog_id": "D03",
+      "local_path": "<local>",
+      "reverified_sha256": "0524c7b23f92df6ae3281c2501509cbc39a8457ba81234cf797e0dfd56049ff4"
+    },
+    {
+      "filename": "Maverick-ASPLOS-2026.pdf",
+      "bytes": 6560323,
+      "sha256": "1e14002935cdc347806c572dec4d9f66c828bb63c8cee1cb70260266a286e662",
+      "access_route": "public_acm",
+      "verified_local_pdf_bytes": true,
+      "catalog_id": "A14",
+      "local_path": "<local>",
+      "reverified_sha256": "1e14002935cdc347806c572dec4d9f66c828bb63c8cee1cb70260266a286e662"
+    },
+    {
+      "filename": "Peregrine-HPCA-2026.pdf",
+      "bytes": 948750,
+      "sha256": "aa4a913e886457a9f47bd00a836ca4e02d0382c60b12b36cf6ac3fb70a3b1464",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true,
+      "catalog_id": "D02",
+      "local_path": "<local>",
+      "reverified_sha256": "aa4a913e886457a9f47bd00a836ca4e02d0382c60b12b36cf6ac3fb70a3b1464"
+    },
+    {
+      "filename": "TensorFHE-Plus-TC-2026.pdf",
+      "bytes": 4151224,
+      "sha256": "1e3a8b413eee89d3ee0633625ab4418771096d0a1559ada6cafe659f9551ee51",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true,
+      "catalog_id": "B15",
+      "local_path": "<local>",
+      "reverified_sha256": "1e3a8b413eee89d3ee0633625ab4418771096d0a1559ada6cafe659f9551ee51"
+    },
+    {
+      "filename": "UniNTT-ASPLOS-2025.pdf",
+      "bytes": 4257386,
+      "sha256": "38027c419ba669c7f8ea2cae8254d80414c5ff1baebc3af1e43e2cd8e177fa9e",
+      "access_route": "public_acm",
+      "verified_local_pdf_bytes": true,
+      "catalog_id": "D04",
+      "local_path": "<local>",
+      "reverified_sha256": "38027c419ba669c7f8ea2cae8254d80414c5ff1baebc3af1e43e2cd8e177fa9e"
+    },
+    {
+      "filename": "TensorNTT-BigData-2025.pdf",
+      "bytes": 515411,
+      "sha256": "e4a54a334bda53d959ec6fa56446b965c977cc58e0e41dceecf0561dad13fe4e",
+      "access_route": "library_ieee",
+      "verified_local_pdf_bytes": true,
+      "catalog_id": "D06",
+      "local_path": "<local>",
+      "reverified_sha256": "e4a54a334bda53d959ec6fa56446b965c977cc58e0e41dceecf0561dad13fe4e"
+    },
+    {
+      "filename": "Li-Mathematics-2024-NTT.pdf",
+      "bytes": 2361068,
+      "sha256": "57a1434ac0d63265d89150ff99c740f6538bf66b01d5c302864e7c9c16c4ccba",
+      "access_route": "public_publisher",
+      "verified_local_pdf_bytes": true,
+      "catalog_id": "D07",
+      "local_path": "<local>",
+      "reverified_sha256": "57a1434ac0d63265d89150ff99c740f6538bf66b01d5c302864e7c9c16c4ccba"
+    }
+  ],
+  "additional_status_examples": {
+    "method_only_or_excluded_from_quantitative_count": [
+      {
+        "title": "A Modified Split-Radix FFT With Fewer Arithmetic Operations",
+        "sections": "pp.111–113 / 식·알고리즘",
+        "status": "방법 검토, 전체 평가 수46에 미포함"
+      },
+      {
+        "title": "Derivation and Analysis of Fast Bilinear Algorithms for Convolution",
+        "sections": "다항식CRT·쌍선형 방법",
+        "status": "방법 검토, GPU속도 근거로 쓰지 않음"
+      },
+      {
+        "title": "NTT Mini: Exploring Winograd’s Heuristic for Faster NTT",
+        "sections": "인수분해·연산 수·시뮬레이션",
+        "status": "작성일·GPU평가 미확인"
+      },
+      {
+        "title": "Dissecting the NVIDIA Blackwell Architecture with Microbenchmarks",
+        "sections": "IV,VI–VII",
+        "status": "GB203 및 단위 문제로 정량 예측에서 제외"
+      }
+    ],
+    "scope_screen_only": [
+      "Ozaki2.5",
+      "FHECore",
+      "Multi-Precision Systolic Array",
+      "Error Analysis of Integer-Based Floating-Point Matrix Multiplication"
+    ],
+    "abstract_or_reference_labels_only": [
+      "WASP",
+      "GhOST",
+      "Memento",
+      "PtNTT",
+      "When NTT Meets Karatsuba",
+      "split-radix DGT/Kyber (불완전 서지 묶음)"
+    ],
+    "unavailable_body": [
+      {
+        "title": "Fast and Energy-Efficient Polynomial Multiplication Using FFT, FFNT, and NTT on GPUs for Fully Homomorphic Encryption",
+        "doi": "10.1007/978-3-032-27574-5_19",
+        "status": "기존 로컬 조사에서 본문 미확보; 정정문만 확인. root의새접근결과는본감사범위밖"
+      }
+    ],
+    "scope_warning": "이 목록은46편 밖의상태구분 예시이며 프로젝트 전체 문헌수의 추가합계가아니다. 불완전별칭을논문한편으로세지않는다."
+  },
+  "method_mapping": [
+    {
+      "id": "M01",
+      "method": "지연 나머지·Shoup·정규화 상수 접기",
+      "catalog_ids": [
+        "A01",
+        "A03",
+        "A04",
+        "A06",
+        "B02",
+        "C08"
+      ],
+      "status": "이미 사용",
+      "mapping": "07df798:solution/solve.cu shoup:203, butterfly/GS, conv_frag:3021. 현재 상수 곱과 변환 융합의 기반이다. 새 기법으로 세지 않는다.",
+      "evidence": [
+        "docs/tensor_recheck_20261123.md",
+        "docs/data/literature_sass_interleaving_20261123.json"
+      ]
+    },
+    {
+      "id": "M02",
+      "method": "Plantard·BetterBarrett·특수 소수 축소",
+      "catalog_ids": [
+        "A05",
+        "A07",
+        "A10",
+        "A13",
+        "B15",
+        "D07"
+      ],
+      "status": "종류별로 다름",
+      "mapping": "Shoup를 대체하는 일반 Plantard/BetterBarrett 전 구현을 시험한 것은 아니다. 런타임4항 sparse Shoup/K²RED만 GPU에서 2.9~7.8배 느려 탈락했다. 작은 Kyber/Goldilocks·정규화된 입력의 계약을 현재 4p 지연 입력에 그대로 옮기지 않는다.",
+      "evidence": [
+        "docs/research_arithmetic.md",
+        "docs/data/sparse_burst_20261122.json"
+      ]
+    },
+    {
+      "id": "M03",
+      "method": "불완전 NTT·Karatsuba/Toom·자릿수 다항식 분해",
+      "catalog_ids": [
+        "A02",
+        "A11",
+        "A12",
+        "A14",
+        "B14"
+      ],
+      "status": "일부 실패, 일부 비용 모형/진행 중",
+      "mapping": "공간 NTT 한 단계 생략은 완전 비용 비교에서 가속 근거가 없고 GPU 전체판 미구현이다. 자릿수 축의8점 F/FM과 이차 인수 Q는 별개 진행 중이다. 8/16점 Winograd·6곱/7곱·학교식8분할의 특정 구현 실패를 모든 분해의 실패로 확대하지 않는다.",
+      "evidence": [
+        "docs/f2_winograd16_20261122.md",
+        "docs/digit_six_20261123.md",
+        "docs/eight_digit_factor_20261123.md",
+        "docs/optimization_plan_20261123.md"
+      ]
+    },
+    {
+      "id": "M04",
+      "method": "변환·곱·역변환 융합과 온칩 중간값",
+      "catalog_ids": [
+        "A04",
+        "B01",
+        "B02",
+        "B03",
+        "B12",
+        "D02",
+        "D03"
+      ],
+      "status": "기본 융합 사용, 후속 일부 실패",
+      "mapping": "conv+앞변환, f2의 정방향+곱+역방향은 이미 있다. i1+CRT 융합과 별도4/5평면 구현은 실제로 느렸다. M/FM의 A 저장은 기존평면을 쓰는 다른 결합이며 GPU 대기다. 전치/중간값 제거 원리 자체의 불가능 증명은 없다.",
+      "evidence": [
+        "docs/inverse64_fusion.md",
+        "docs/four_plane_20261122.md",
+        "docs/five_plane_20261123.md",
+        "docs/eight_digit_stash_20261123.md"
+      ]
+    },
+    {
+      "id": "M05",
+      "method": "고정 바이트 가중치·상수 위상·root 순서 접기",
+      "catalog_ids": [
+        "B04",
+        "B05",
+        "D04"
+      ],
+      "status": "가중치 사용, 일부 새 결합 미구현",
+      "mapping": "conv_frag에 바이트 가중치가 이미 있다. stage0 위상을 큰 B표에 넣던 기존판은 표를 걷어냈을 때 46us 빨라졌다. 같은 표를 단순 복원하지 않는다. 고정상수 INT8 국소leaf의 논리8MMA 모형은 실제 배치/포장/복원까지 GPU 검증되지 않았다.",
+      "evidence": [
+        "docs/tensor_recheck_20261123.md",
+        "docs/gpu_literature_review_20261123.md",
+        "docs/data/literature_exactness_20261123.json"
+      ]
+    },
+    {
+      "id": "M06",
+      "method": "정확한 저정밀 조각·동일 자릿값 누산·국소 보조 RNS",
+      "catalog_ids": [
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B13"
+      ],
+      "status": "누산 원리 사용, 새 국소 형식은 모형만",
+      "mapping": "FP16 세 조각 길이16의4096내적과 보조8법8199복원을 정수로 검사했다. 실제GPU 포장/누산/복원 및 속도는 미검증이다. 현재 고정상수INT8은 논리8MMA여서 FP16의9개를16→9 절약이라 부르지 않는다. FP4 피크나 다른GPU 배율을 전용하지 않는다.",
+      "evidence": [
+        "work/tools/literature_exactness.py",
+        "docs/data/literature_exactness_20261123.json"
+      ]
+    },
+    {
+      "id": "M07",
+      "method": "producer/consumer 전체 소유권·전치·bank 배치",
+      "catalog_ids": [
+        "A08",
+        "B05",
+        "C05",
+        "C06",
+        "D02",
+        "D03",
+        "D04",
+        "D06"
+      ],
+      "status": "일부 사용·실패, 전체 재배치 미검증",
+      "mapping": "현재 미러 및 ldmatrix/stmatrix 배치는 있다. 두 소수warp와512공동복사/private 세 판은 GPU에서 퇴보했다. I는입력읽기,C는CRT타일 주인만 바꾸므로 f2/i1 전체 역변환축·소유권 재배치를 완료한 것이 아니다.",
+      "evidence": [
+        "docs/conv_owner_20261123.md",
+        "docs/digit_cooperative_20261123.md",
+        "docs/eight_digit_input_pipeline_20261123.md",
+        "docs/eight_digit_crt_schedule_20261123.md"
+      ]
+    },
+    {
+      "id": "M08",
+      "method": "작업 묶음·마지막 wave 균형·캐시 거리",
+      "catalog_ids": [
+        "C02",
+        "C03"
+      ],
+      "status": "특정 구현 실패",
+      "mapping": "kb0는 끝 어긋남을 줄였지만 전체119~151us 손해였다. conv-rank 후속도 관문 실패했다. 전체일정/재사용거리를 다시 계수하지 않은 grid sweep 반복은 근거가 없다.",
+      "evidence": [
+        "docs/conv_skew.md",
+        "docs/data/conv_rank_burst_20261122.json",
+        "docs/experiment_log.md"
+      ]
+    },
+    {
+      "id": "M09",
+      "method": "실제 의존 사슬의 명령 순서와 레지스터 한도",
+      "catalog_ids": [
+        "C04",
+        "C07",
+        "D05"
+      ],
+      "status": "일부 이미 사용",
+      "mapping": "07df798 f2는 독립 Shoup 네 사슬의 HI를 먼저 발행한다. 단순 교대 제안은 이미 구현돼 있다. 이것이 전체 일정 최적성을 증명하지는 않는다. I의32/16행 미리읽기는 별도실험 대기다. CuAsmRL 자체를 현재CUDA/SM120에 실행한 것은 아니다.",
+      "evidence": [
+        "docs/data/literature_sass_interleaving_20261123.json",
+        "docs/eight_digit_input_pipeline_20261123.md"
+      ]
+    },
+    {
+      "id": "M10",
+      "method": "타일 준비 신호·PDL·마지막 소비자 수명",
+      "catalog_ids": [
+        "C01",
+        "C06"
+      ],
+      "status": "PDL 사용, 새 타일 진행은 미구현",
+      "mapping": "07df798 pdl_wait:284/trigger:285와 build_graph:2581은 이미 있다. 시작 허용은 데이터 게시·동시상주 보장이 아니다. 별도4평면 누락간선 반례를 수정했고 실제4/5평면은 느렸다. 기존3평면에서 더 작은 의존 완료 타일을 넘기는 전체판은 미구현이다.",
+      "evidence": [
+        "docs/pipeline_review_20261122.md",
+        "docs/data/four_plane_handoff_20261122.json",
+        "docs/eight_digit_stash_review_20261123.md"
+      ]
+    },
+    {
+      "id": "M11",
+      "method": "CPU IFMA/AMX·타일 포장·CPU/GPU 합류",
+      "catalog_ids": [
+        "A03",
+        "C08",
+        "C09",
+        "C10",
+        "D01"
+      ],
+      "status": "IFMA/병행 사용, 현재 AMX 실패",
+      "mapping": "CPU1+GPU127은 검증됐고 CPU64B stride도 개선됐다. AMX 입력변환은 1곱6.216→7.813ms, 2곱12.368→15.501ms로 퇴보했다. CPU2의후속 최선12.332~12.394ms도 관문 미달이다. 분담을 늘리려면 CPU·GPU·합류 중 늦은 경로의 완전 비용을 줄여야 한다.",
+      "evidence": [
+        "docs/research_round6.md",
+        "docs/data/cpu_padthreads_burst_20261122.json",
+        "docs/experiment_log.md"
+      ]
+    },
+    {
+      "id": "M12",
+      "method": "입력 비트 경계·소수 수·출력별 복원량 공동 설계",
+      "catalog_ids": [
+        "B08",
+        "B09",
+        "B13",
+        "B14"
+      ],
+      "status": "증명/구현/실패를 분리",
+      "mapping": "기존 바이트4분할에서30소수 부족은 맞지만 정확437/437/437/436분할의넷째출력30소수는 모형상 가능하다. 218/219비트8분할16소수S는GPU정답을통과했지만16.769ms로 퇴보했다. F/FM/Q·I/C의후속은 대기/로컬단계다.",
+      "evidence": [
+        "docs/gpu_literature_review_20261123.md",
+        "docs/eight_digit_20261123.md",
+        "docs/data/eight_digit_burst_20261123.json",
+        "docs/optimization_plan_20261123.md"
+      ]
+    },
+    {
+      "id": "M13",
+      "method": "생성 시 다중 워드 곱의 불필요한 항 제거",
+      "catalog_ids": [
+        "A09"
+      ],
+      "status": "실제 산술/컴파일만",
+      "mapping": "CRT 곱트리·flat올림 구현의 정수 정답과 컴파일은 있지만 전체CUDA 복원/GPU가속은 미검증이다. 외부 큰체NTT의배율을1747비트 전체곱에 전용하지 않는다.",
+      "evidence": [
+        "docs/crt_tree_20261123.md"
+      ]
+    },
+    {
+      "id": "M14",
+      "method": "논문 수치·연산 형식의 적용 경계",
+      "catalog_ids": [
+        "D05",
+        "D06",
+        "D07"
+      ],
+      "status": "직접 이식 근거 없음",
+      "mapping": "D05의carryless GF(2)곱은정수곱이아니고CLMAD도도구버전경계가다르다. D06의18.71us는단일NTT 보고이며법/포장/복원/측정경계가불명확하다. D07의Goldilocks shift축소는현재30비트법이아니다.",
+      "evidence": [
+        "docs/gpu_literature_catalog_20261123.md",
+        "docs/gpu_literature_review_20261123.md"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "E01",
+      "file": "docs/papers.md",
+      "line": 35,
+      "issue": "TensorFHE+ 초록의ResNet-20 최대1.69배를그대로옮겼으나본문TableXII와대조하지않음",
+      "correction": "초록·도입자체가1.69배라고보고한다. 그러나본문동일A100 TableXII의ResNet94.9→70.8초는1.3404배이고LR14.1→8.3초는1.6988배다. dnum3의ResNet62.1초는다른설정이다. 숫자조작이아닌초록/본문모순의미분리로표현한다.",
+      "evidence": "TensorFHE-Plus-TC-2026.pdf, Table XII, rendered and inspected",
+      "snapshot_sha256": "374c8d19204208ad3aa5ffd86aa09b2062c5c69483a464422f710fc34c71df03",
+      "status": "감사중root가papers.md표현수정중;지적은수정전내용이며기록된hash는수집시점파일상태"
+    },
+    {
+      "id": "E02",
+      "file": "docs/papers.md",
+      "line": 28,
+      "issue": "TensorFHE NTT를행렬곱3개라고표현",
+      "correction": "밀집GEMM두단계와그사이Hadamard원소곱이다. 3개의GEMM으로비용을세지않는다.",
+      "evidence": "B01; tensor-consolidated-report.md; gpu_literature_catalog_20261123.md",
+      "snapshot_sha256": "374c8d19204208ad3aa5ffd86aa09b2062c5c69483a464422f710fc34c71df03",
+      "status": "감사중root가papers.md표현수정중;지적은수정전내용이며기록된hash는수집시점파일상태"
+    },
+    {
+      "id": "E03",
+      "file": "docs/papers.md",
+      "line": 51,
+      "issue": "SM120에 FP64 Tensor Core가 최소한의수량 탑재되었다는옛설명",
+      "correction": "현재실행경로의FP64 Tensor Core/WGMMA/tcgen05지원으로읽으면안된다. 최신명세/소스검토는해당경로를배제한다.",
+      "evidence": "docs/gpu_literature_review_20261123.md:57–61",
+      "snapshot_sha256": "374c8d19204208ad3aa5ffd86aa09b2062c5c69483a464422f710fc34c71df03"
+    },
+    {
+      "id": "E04",
+      "file": "docs/research_exotic_arithmetic.md",
+      "line": 228,
+      "issue": "8점Winograd가안빠르면접선FFT도끝이라는계열일반화",
+      "correction": "실패한연산배치의결과일뿐다른변환/조합의불가능증명이아니다. 16점구현실패도같은한계를가진다.",
+      "evidence": "docs/algorithm_coverage_20261122.md",
+      "snapshot_sha256": "be0b956e49c76a697d7cd8a9f8de2762b7925ad119f3984fbbc20d9c8357097f"
+    },
+    {
+      "id": "E05",
+      "file": "docs/research_round4.md",
+      "line": 15,
+      "issue": "수학쪽은막혀있다는포괄판정",
+      "correction": "후속균형8분할16소수와FP32안내복원의조건부증명은입력표현/오차목표를바꾼실제반례다. 정확성가능성과GPU가속은구분한다.",
+      "evidence": "docs/hybrid_lift_20261123.md; docs/eight_digit_20261123.md",
+      "snapshot_sha256": "1ad990f58714ab73a5264fdd4d66408d35147ed6e9fcd0aacbf469d1d0f06eb8"
+    },
+    {
+      "id": "E06",
+      "file": "docs/algorithm_coverage_20261122.md",
+      "line": 33,
+      "issue": "균형8분할상태가19:53접수·정답속도대기로남음",
+      "correction": "20:13GPU정답통과,일반16.769058ms·기준대비5.545~5.622ms손해. 현재21:22계획은M/I/C/F/FM조합대기다.",
+      "evidence": "docs/HANDOFF.md 최신절; docs/data/eight_digit_burst_20261123.json",
+      "snapshot_sha256": "288322d22d66dca109a98b1938d0d3c4db41e5c3b586f20816cfd396c9c148a5"
+    },
+    {
+      "id": "E07",
+      "file": "docs/research_gpu_ntt_2024_2026.md",
+      "line": 180,
+      "issue": "Peregrine/MNEMOS/TensorFHE+/UniNTT원문미확보라는옛상태",
+      "correction": "후속대학 도서관/공개경로에서PDF를확보했고현재해시·검토절을대사했다.",
+      "evidence": "manifest IDs D02,D03,B15,D04",
+      "snapshot_sha256": "ac6df5f0ae1b74c14df75aa209fa754c5631856e1fe47cfcae5a7a1fe38e3273"
+    },
+    {
+      "id": "E08",
+      "file": "docs/data/literature_inventory_20261123.json",
+      "issue": "canonical_sources212는작품중복제거가아님",
+      "correction": "doi.org와dl.acm.org의10.1145/3773656.3773673가별도항목이며eprint2025/768과768.pdf도별도다. 논문총수로바꾸면안된다.",
+      "evidence": "동일DOI/동일ePrint정규화검사",
+      "snapshot_sha256": "67bd6197d37e35ecf51ffbd3015d7bbbce82faa8f47aa1c8162bffd090fce0eb"
+    },
+    {
+      "id": "E09",
+      "file": "local Aside PDF cache",
+      "issue": "PDF파일명만으로원문확보를세면차단응답도포함",
+      "correction": "sugizaki.pdf, eprint.iacr.org_2026_2469.pdf, 978-3-032-27574-5_19.pdf 등6개는pdfinfo실패로제외했다. Sugizaki는별도본문텍스트가있고PollardRho는유효미러가있다.",
+      "evidence": "pdfinfo validation; per-ID evidence in this JSON"
+    },
+    {
+      "id": "E10",
+      "file": "/tmp/fherma-literature-review-20261123/arithmetic-consolidated-report.md",
+      "issue": "초기rank-four제안의역가중치공짜흡수·H3경계가수정전으로남음",
+      "correction": "latest-correction과root최종보고서를우선한다. CRT의E뿐아니라v보정이필요하고H3=N(2d²+2de)다.초기보고서만이어받으면안된다.",
+      "evidence": "arithmetic-latest-correction.md; OLD.root_corrections",
+      "snapshot_sha256": "e3f73a67e956e167b47635bd88817a4e37259d4382525f67b4e980b456662c93"
+    }
+  ],
+  "max5_plan_gaps": [
+    {
+      "rank": 1,
+      "name": "기존빠른R의CRT배정·누산·출력소유권 재평가",
+      "sources": [
+        "C03",
+        "C05",
+        "B07",
+        "B13"
+      ],
+      "plan_gap": "현계획C는느린8분할S의CRT만대상이다. R의실제K마스크·warp그룹을재최적화한후보는없다.",
+      "basis": "R의 A LDS.64=160(구획별40/40/40/40)은 8개 warp 모두 GEMM, warp당최대4타일·40MMA인 현재조건의 하한이다. factor_stash의 새 P7은 7개 GEMM warp에4타일씩 맡겨 LDS144·MMA256을 보존하지만 최대 B fragment64→80레지스터와 구획쌍 MMA64→72로 자원·균형이 악화한다.",
+      "first_gate": "새 P7의 실제 소스/896출력word 소유권 검산 뒤 native/PTX 컴파일과 점유 자원·spill·구획 불균형을 먼저 확인한다. 8개 warp 그대로의 단순 타일 순열은 LDS160 하한 때문에 반복하지 않는다. 비용을 포함한 독립 개선 근거가 없으면 서버 측정하지 않는다.",
+      "prior_failure_boundary": "옛kx1a는다른표·올림결합이고R은이미표2+올림을사용한다. 같은변경반복은제외.",
+      "status": "P7 주소모형완료; root가로컬구현·컴파일관문위임, GPU가속미확인",
+      "evidence": "docs/literature_method_to_code_20261123.md; docs/data/literature_method_to_code_20261123.json (동료 산출물)"
+    },
+    {
+      "rank": 2,
+      "name": "30소수와남는2슬롯을쓰는FP32안내값 통합",
+      "sources": [
+        "B08",
+        "B09",
+        "B13",
+        "후속Klemsa/Percival/Crandall–Fagin 원문감사"
+      ],
+      "plan_gap": "최신계획은8분할교정후다른구조재선정만적고혼합슬롯후속의관문을명시하지않는다.",
+      "basis": "별도3안내커널은2.084~5.098ms로탈락했지만기존32슬롯마지막2칸을쓰는대수/스케일조건은별도독립검토됐다.",
+      "first_gate": "정수/복소lane의같은소유권·FTZ/재결합금지·복소상수·최종v보정·덮어쓰기장벽을포함한전체비용과정확성부터. 별도FFT실패판재접수는하지않는다.",
+      "prior_failure_boundary": "소수하나생략의106~112us진단을모든통합안의엄밀상한이나자동이득으로취급하지않는다.",
+      "status": "대수검토있음; 실제CUDA/전체CRT미구현"
+    },
+    {
+      "rank": 3,
+      "name": "f2→i1의전체소유권과역변환축 재배치",
+      "sources": [
+        "B05",
+        "C05",
+        "C06",
+        "D02",
+        "D04"
+      ],
+      "plan_gap": "I는입력읽기,C는CRT타일,M은A보관이라전체역변환배열계약을바꾸지않는다.",
+      "basis": "Peregrine의역변환축역순과Hexcute의producer/consumer동시제약을실제미러주소에적용할여지가아직증명되지않았다.",
+      "first_gate": "한공유교환부터모든store/load/ldmatrix/stmatrix의전단사와수명·32Bsector/LSU발행량·추가shuffle/주소명령을함께센다. 기존고정warp작업집합의하한을피하려면주인변경을명시한다.",
+      "prior_failure_boundary": "conv-owner·i1-dense·4/5평면은실제실패했다. 동일주인에순열만바꾸거나추가평면만늘리는판은반복하지않는다.",
+      "status": "전체소유권후보미구현"
+    },
+    {
+      "rank": 4,
+      "name": "현재Shoup codelet과고정상수INT8/FP16 국소leaf 완전비용 대조",
+      "sources": [
+        "B04",
+        "B05",
+        "B06",
+        "B08",
+        "B11"
+      ],
+      "plan_gap": "새국소형식의수학검사뒤실제포장·변환·복원비용을비교하는구체관문이최신계획에없다.",
+      "basis": "길이16국소정확성은검사됐지만INT8고정상수논리8MMA대FP16 9MMA라단순곱횟수우위는없다. 표크기/소유권/복원차이만추가근거가될수있다.",
+      "first_gate": "8/9MMA를실제native명령·shuffle·center/pack·최종모듈러복원까지세어기존codelet과동일계약으로비교. 전단계비용우위가없으면GPU접수안함.",
+      "prior_failure_boundary": "TensorFHE의밀집전체NTT나16→9약한기준으로속도를예측하지않는다.",
+      "status": "정수모형만있음; GPU국소판미구현"
+    },
+    {
+      "rank": 5,
+      "name": "CPU2분담을살릴경우의포장/NTT/복원/합류 비용분리",
+      "sources": [
+        "A03",
+        "C08",
+        "C09",
+        "C10",
+        "D01"
+      ],
+      "plan_gap": "GPU8분할계획에서CPU후속의완료시각관문이빠져있다.",
+      "basis": "AMX변환현재판은느리고CPU2는12.332~12.394ms다. CPU1이먼저끝나는상태에서CPU1만더빨라져도전체는줄지않는다.",
+      "first_gate": "동일실행에서GPU127/GPU126·CPU1/CPU2·합류시각과AMX포장/복원비용을분리. CPU2의전체시간이허용구간에들어갈구체계산이없으면구현반복안함.",
+      "prior_failure_boundary": "23→12스레드/코어고정의실패를단순반복하지않고자원명세/peak AMX수치만으로분담확대하지않는다.",
+      "status": "측정기반조건부백로그; 등록에는별도규칙적용"
+    }
+  ],
+  "latest_experiment_reconciliation": {
+    "school8": "GPU정답통과,일반16.769058ms;R대비5545~5622us손해",
+    "serial_diagnostic_us_deltas": {
+      "conv": [
+        4350,
+        4387
+      ],
+      "f2": [
+        2004,
+        2056
+      ],
+      "crt": [
+        17,
+        81
+      ]
+    },
+    "pipeline_caveat": "직렬단계차이를겹친운영시간의정확가산분해로읽지않음",
+    "queued": [
+      "bench-eight-stash 1baf854",
+      "bench-eight-input-crt 42ea307",
+      "bench-eight-factor-stash 18ebc03"
+    ],
+    "locally_in_progress": "Q; 접수안함",
+    "snapshot_source": "docs/HANDOFF.md 21:22 절"
+  },
+  "scope_exclusions": [
+    "구문헌전체정독/전세계전수조사",
+    "프로젝트전체정확문헌총수",
+    "root의현재WAIFI재접근결과",
+    "논문가속배율을SM120/128곱에직접환산",
+    "새후보GPU속도주장"
+  ],
+  "review_history_limit": "본문 도구응답은 실제 전달/보존의 증거다. 검토절·메모는 당시 조사기록이며 이를 전페이지정독이나 모든 사실의재검증으로 확대하지 않는다.",
+  "post_snapshot_updates": [
+    {
+      "time_kst": "2026-11-23 21:43",
+      "source": "root result retrieval; run6b0433ad539d634995c81ee5",
+      "measurement": "bench-eight-stash 1baf854",
+      "correctness": "극단6종·독립정답3판·전체출력5쌍0, 일반2시드SHA기준일치",
+      "M_minus_S_us": [
+        -395,
+        -316
+      ],
+      "eta_us": 57,
+      "M_minus_R_us": [
+        5200,
+        5309
+      ],
+      "normal_M_median_ms": 16.4047035,
+      "interpretation": "저장변경M은S의손해일부를실제로회복했으나R을이기지못함;S전체구조가성공했다는증거아님"
+    },
+    {
+      "time_kst": "2026-11-23 21:43",
+      "source": "root task allocation",
+      "change": "P7를다른담당에게로컬구현·컴파일위임;GPU접수/가속확인아님"
+    }
+  ]
+}

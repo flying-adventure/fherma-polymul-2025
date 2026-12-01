@@ -1,0 +1,142 @@
+{
+  "source_sha256": {
+    "CMakeLists.txt": "9cd8e1ed771373218c69fc7fa991511ac73c169642741af51691026ab10a6102",
+    "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+    "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457",
+    "solve.cu": "06aaa344c9a7ab5b39a6fd0f07bdcd7f0b1c41d0a3de8ac73a338caabf496104",
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.cu": "01660fb96ba1ec580ef7f40a2e4cf89eb5fd96af1fe7304f2c2b22a81f93ae4d",
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.inc": "59a8fbb7d9162e6e7e9ea9d5a2ef8f7bcdb1127778bbd29c7c37199a46021060",
+    "v_b7ea81c9bd3cc69dde426f4ed3cc49e548f69f4b.cu": "16cf8341493dd83e67f43a572031b58013a3db6b07f47dcb6a080b9fdcf47cc2",
+    "v_b7ea81c9bd3cc69dde426f4ed3cc49e548f69f4b.inc": "4c895137f8fa2fb15ee007af4fc0e09c62acb81972f6f0792abd3bd158149a49",
+    "v_ee2ff53caf78e06e3bc1bfbb1cc5236ede2cf4b3.cu": "3464dbe87dcd99a130e3a8bc804d4d1813094bbb41631910a740a43d5e10b1e3",
+    "v_ee2ff53caf78e06e3bc1bfbb1cc5236ede2cf4b3.inc": "97bba816ca3349b6d58ed1ae9ae3126d9d2f663d04a1086cb53c0ff97be26c50"
+  },
+  "generator_reproduces": true,
+  "built_sources_match": true,
+  "candidate_commits": {
+    "reference": "07df798f15e4f64431f964e65b5b5a370c061d68",
+    "twisted": "ee2ff53caf78e06e3bc1bfbb1cc5236ede2cf4b3",
+    "plain": "b7ea81c9bd3cc69dde426f4ed3cc49e548f69f4b"
+  },
+  "all15_compute_kernels_match_standalone": true,
+  "kernel_hashes": {
+    "reference": {
+      "k_crt8": "fd49b13dc0a9bda23bf6d002ea6a499e5d3dc3a1f07484d1e2385e9f9169ea4c",
+      "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+      "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+      "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+    },
+    "twisted": {
+      "k_crt8": "fd49b13dc0a9bda23bf6d002ea6a499e5d3dc3a1f07484d1e2385e9f9169ea4c",
+      "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+      "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+      "k_conv": "6fe5d3dadc0ed46dfa5ed905286ce5c8e085e96e4e954453324785cbaf1ce9c0"
+    },
+    "plain": {
+      "k_crt8": "fd49b13dc0a9bda23bf6d002ea6a499e5d3dc3a1f07484d1e2385e9f9169ea4c",
+      "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+      "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+      "k_conv": "8ad2528408e10f9e084087c3ce7290d9b718f2fcc740bfded51a7fd473f19b2b"
+    }
+  },
+  "all_device_kernels_stack_local_zero": true,
+  "conv_register_limit": 96,
+  "native_sm120a_compute120_PTX_final_link": true,
+  "resource_sha256": "4321dc8669cf3223ef260ffa125eeaf048f5bdecf3ab6205c8055b544515448a",
+  "edge_patterns": 6,
+  "edge_configurations": [
+    "reference",
+    "twisted",
+    "plain"
+  ],
+  "edge_full_output_comparisons_per_pattern": 2,
+  "independent_oracle_patterns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "independent_oracle_products": [
+    0,
+    1,
+    64,
+    127
+  ],
+  "edge_failure_stops_burst": true,
+  "fake_inputs_reset_all6_after_edge": true,
+  "full_output_comparisons_after_burst": 5,
+  "burst": {
+    "rounds": 48,
+    "labels": [
+      "r",
+      "t",
+      "p",
+      "r2",
+      "t2",
+      "p2"
+    ],
+    "position_counts": [
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    ],
+    "warm_batches": 8,
+    "idle_gap_ms": 82,
+    "samples_per_label": 48,
+    "copy_during_gap": false
+  },
+  "sample_success_note": "ED e=0/0 o=0/0/0 p6 U r=11000 t=11000 p=11000 r2=11000 t2=11000 p2=11000 n=48 c=0/0/0/0/0",
+  "sample_note_with_prefix_characters": 101,
+  "normal_cases_variant": "twisted",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued": false
+}

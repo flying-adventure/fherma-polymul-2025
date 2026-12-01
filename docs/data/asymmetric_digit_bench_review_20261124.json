@@ -1,0 +1,134 @@
+{
+  "status": "PASS_LOCAL_BENCH_REVIEW_GPU_GATE_REQUIRED",
+  "scope": "Independent root audit of frozen R/X/D3 harness; no GPU execution",
+  "blocking_findings": [],
+  "candidate_commits": {
+    "r": "07df798f15e4f64431f964e65b5b5a370c061d68",
+    "x": "c4adfa62f7d3bd32484a1fb1d1451477e5e277a8",
+    "d": "f76e156b2e73e27db040e84a50f0dcab160d2740"
+  },
+  "candidate_sources_match_git_commits": true,
+  "source_files_checked": 13,
+  "generator_sha256": "39c5ce14ab02bc5f1c8819ed4b3605ee505bc3a54d8578b1b34ba9ae847ef792",
+  "harness_source_sha256": "cf687a34ce953e9e696489abbd6733412cfab6278e27334613b388debaad789c",
+  "binary_sha256": "c4fc09e4a9f1059dd999d954c0b1d793d6a39cb79d9b500155e0d9a47e28ed79",
+  "manifest_sha256": "245dcdff9f7acb3330e3ca40c863c327ca27ae421a0ad6fc7020f52cca6a6714",
+  "all15_compute_kernels_raw_identical_to_standalones": true,
+  "entire_candidate_includes_match_after_enumerated_init_only_changes": true,
+  "instance_order": [
+    "r",
+    "x",
+    "d",
+    "r2",
+    "x2",
+    "d2"
+  ],
+  "rounds": 48,
+  "position_counts": [
+    [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ]
+  ],
+  "directions": [
+    24,
+    24
+  ],
+  "operational_config_checked_in_each_State": {
+    "SM": 188,
+    "KP": 31,
+    "HEAD": 1,
+    "TAIL": 1,
+    "conv_first": 188,
+    "conv_later": 128,
+    "CRT8": 1,
+    "PFA": 1,
+    "crt_grid": 272,
+    "crt_last_grid": 376
+  },
+  "correctness_gate": {
+    "extreme_patterns": 6,
+    "independent_patterns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "independent_products": [
+      0,
+      1,
+      64,
+      127
+    ],
+    "independent_variants": 3,
+    "last_whole_output_pairs": 5,
+    "all_nonzero_checks_throw_ERR": true
+  },
+  "statistics": "48 positive finite samples per state; index24 upper median; incomplete/ERR rejects timing comparison",
+  "known_device_bytes": 34135450880,
+  "required_free_bytes_with1GiB_guard": 35209192704,
+  "nine_digit_note_chars": 127,
+  "budget_seconds": 180,
+  "budget_starts_before6State_init": true,
+  "budget_checks_do_not_interrupt_running_CUDA": true,
+  "normal_candidate": "D3",
+  "normal_State_created_after6State_free": true,
+  "exception_RAII_checked": [
+    "probe pinned/device",
+    "edge q/counter",
+    "final8B comparison counter"
+  ],
+  "limits": [
+    "GPU launch/correctness/speed remain unverified.",
+    "Partial allocations inside candidate init before I.st returns cannot be reclaimed by outer harness; ERR timing is invalid.",
+    "Inherited template softens cudaDeviceSetLimit(persistingL2) error handling; steady-state kernel/graph paths are unchanged.",
+    "Benchmark init poisons input guard bytes; valid input words are overwritten and masked/padded guards must not affect outputs.",
+    "Static opcode counts require UP/P handling and exclusion of never-executed padding; raw identity is the primary code gate."
+  ],
+  "queued_by_reviewer": false,
+  "adopted": false
+}

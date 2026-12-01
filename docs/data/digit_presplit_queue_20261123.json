@@ -1,0 +1,12 @@
+{
+  "label": "bench-digit-pre",
+  "commit": "b8e9bbd414219605ae763324d90980656a70e723",
+  "candidate": "9b09eb5b3edfd656e97e34c7d7d936ec4f37256d",
+  "control": "10ad615863ca2387ab809aabd36f8bee18078d50",
+  "mine_remote_hashes_verified": true,
+  "pending_queue_line_verified": "bench-digit-pre\tb8e9bbd414219605ae763324d90980656a70e723",
+  "local_queue_hash_typo_corrected_before_submission": true,
+  "runner_restarted": false,
+  "adopted": false,
+  "queue_verified_at_KST": "2026-11-23T02:34:12"
+}

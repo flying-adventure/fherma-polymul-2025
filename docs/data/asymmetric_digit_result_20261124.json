@@ -1,0 +1,177 @@
+{
+  "label": "bench-asymmetric",
+  "commit": "5bbe85f228c4712bffdbb312c98ea0d8c9e4fb9f",
+  "job_id": "6b045c7d539d634995cf3265",
+  "run": {
+    "id": "6b045c95539d634995cf355e",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011556968,
+          "median": 0.011559933000000001,
+          "mean": 0.011559933000000001,
+          "max": 0.011562898
+        },
+        "memory_mb": {
+          "min": 19662.4,
+          "median": 19662.4,
+          "max": 19662.4
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 33165,
+            "max": 33165
+          },
+          "gpu_power_w": {
+            "min": 468.3,
+            "max": 468.3
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 48,
+            "max": 48
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 62,
+            "max": 62
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0818739705,
+            "total": 0.163747941
+          },
+          "d2h_s": {
+            "median": 0.0699920165,
+            "total": 0.139984033
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19662.4,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11157 x=11181 d=11647 r2=11182 x2=11182 d2=11621 n=48 cmp=0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011556968,
+            "memory_mb": 19662.4,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082471263,
+              "d2h_s": 0.069682094
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011562898,
+            "memory_mb": 19662.4,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081276678,
+              "d2h_s": 0.070301939
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T15:32:40.849Z",
+    "finished_at": "2026-11-23T15:37:16.068Z",
+    "failure": null
+  },
+  "diagnostic_note": "fherma_d2h: ED e=0/0 o=0/0/0 p6 U r=11157 x=11181 d=11647 r2=11182 x2=11182 d2=11621 n=48 cmp=0/0/0/0/0",
+  "measurements_us": {
+    "R": [
+      11157,
+      11182
+    ],
+    "X": [
+      11181,
+      11182
+    ],
+    "D3": [
+      11647,
+      11621
+    ]
+  },
+  "eta_us": 26,
+  "difference_ranges_us": {
+    "X_minus_R": [
+      -1,
+      25
+    ],
+    "D3_minus_X": [
+      439,
+      466
+    ],
+    "D3_minus_R": [
+      439,
+      490
+    ]
+  },
+  "range_definition": "All cross-duplicate upper-median differences; not confidence intervals. 48 samples per state; upper median index 24.",
+  "edge_patterns": 6,
+  "independent_oracles": 3,
+  "whole_output_comparisons": 5,
+  "all_diagnostic_correctness_differences_zero": true,
+  "normal_case_SHA_matches_verified_baseline": true,
+  "normal_cases_are": "D3 f76e156b2e73e27db040e84a50f0dcab160d2740",
+  "normal_median_ms": 11.559933000000001,
+  "speed_gates": {
+    "X_faster_than_R_beyond_eta": false,
+    "D3_faster_than_R_beyond_eta": false
+  },
+  "decision": "GPU correctness passes. X input-only effect unresolved within eta 26 us. D3 is 439..490 us slower than R and 439..466 us slower than X. Reject this implementation; no extra ordinary scoring or combinations. Loss is localized only to the omitted-channel plus Q48 reconstruction bundle, not individually attributed to Q48 or a kernel. H0 remains a cost-feasibility gate, not an evidenced fastest candidate.",
+  "adopted": false
+}

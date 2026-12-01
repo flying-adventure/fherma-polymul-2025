@@ -1,0 +1,195 @@
+{
+  "parent": "3b1fee6d227b0eb01a50edc8ee706a437a54e9a4",
+  "model": {
+    "source_sha256": "33e1ec3321b6eec4c487e2b936982abed7578f71010a36b1b28927b8082d5d44",
+    "primes": 31,
+    "warp_cases": 46848,
+    "exact_lazy_residues": 11993088,
+    "independent_mod_match": true,
+    "all_row_groups": 32,
+    "mutants_detected": {
+      "wrong_partner": true,
+      "physical_tw": true,
+      "missing_restore": true
+    },
+    "column_row_restore_bijective": true,
+    "vector_store_values_match": true,
+    "gpu_verified": false
+  },
+  "store_layout": {
+    "unique_plane_words": 65536,
+    "vector_alignment_bytes": 16,
+    "sectors_per_warp_vector_store": [
+      16
+    ],
+    "useful_bytes_per_warp_store": 512,
+    "sector_bytes_per_warp_store": 512,
+    "store_instructions_per_thread": 2,
+    "full_output_layout_unchanged": true,
+    "gpu_verified": false
+  },
+  "base": {
+    "k_crt8": {
+      "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+      "instructions": 3520,
+      "shfl": 60,
+      "imad_hi": 2,
+      "stg": 32,
+      "stg128": 0
+    },
+    "k_crt": {
+      "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "instructions": 5672,
+      "shfl": 194,
+      "imad_hi": 6,
+      "stg": 16,
+      "stg128": 0
+    },
+    "k_i1": {
+      "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+      "instructions": 336,
+      "shfl": 0,
+      "imad_hi": 24,
+      "stg": 8,
+      "stg128": 0
+    },
+    "k_f2": {
+      "sha256": "4c8a5a39890f5e9802f5a47a1a47d04410a120b8d95decebebbb34c6fbf36dfe",
+      "instructions": 4280,
+      "shfl": 64,
+      "imad_hi": 520,
+      "stg": 32,
+      "stg128": 0
+    },
+    "k_conv": {
+      "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+      "instructions": 1536,
+      "shfl": 0,
+      "imad_hi": 70,
+      "stg": 4,
+      "stg128": 4
+    },
+    "k_icrt64": {
+      "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+      "instructions": 6176,
+      "shfl": 224,
+      "imad_hi": 168,
+      "stg": 32,
+      "stg128": 0
+    }
+  },
+  "vector": {
+    "k_crt8": {
+      "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+      "instructions": 3520,
+      "shfl": 60,
+      "imad_hi": 2,
+      "stg": 32,
+      "stg128": 0
+    },
+    "k_crt": {
+      "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "instructions": 5672,
+      "shfl": 194,
+      "imad_hi": 6,
+      "stg": 16,
+      "stg128": 0
+    },
+    "k_i1": {
+      "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+      "instructions": 336,
+      "shfl": 0,
+      "imad_hi": 24,
+      "stg": 8,
+      "stg128": 0
+    },
+    "k_f2": {
+      "sha256": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644",
+      "instructions": 4104,
+      "shfl": 32,
+      "imad_hi": 488,
+      "stg": 8,
+      "stg128": 8
+    },
+    "k_conv": {
+      "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+      "instructions": 1536,
+      "shfl": 0,
+      "imad_hi": 70,
+      "stg": 4,
+      "stg128": 4
+    },
+    "k_icrt64": {
+      "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+      "instructions": 6176,
+      "shfl": 224,
+      "imad_hi": 168,
+      "stg": 32,
+      "stg128": 0
+    }
+  },
+  "restore": {
+    "k_crt8": {
+      "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+      "instructions": 3520,
+      "shfl": 60,
+      "imad_hi": 2,
+      "stg": 32,
+      "stg128": 0
+    },
+    "k_crt": {
+      "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+      "instructions": 5672,
+      "shfl": 194,
+      "imad_hi": 6,
+      "stg": 16,
+      "stg128": 0
+    },
+    "k_i1": {
+      "sha256": "aad747538ad4dd0dea4fd8f15ee2d73148f8389b60ac0d433eeb184bf13dd8ea",
+      "instructions": 336,
+      "shfl": 0,
+      "imad_hi": 24,
+      "stg": 8,
+      "stg128": 0
+    },
+    "k_f2": {
+      "sha256": "f84b6484cd6fce4217ef752f8470f17293213ec1e7234cb30459b7e57e5bf7c7",
+      "instructions": 4248,
+      "shfl": 64,
+      "imad_hi": 488,
+      "stg": 32,
+      "stg128": 0
+    },
+    "k_conv": {
+      "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+      "instructions": 1536,
+      "shfl": 0,
+      "imad_hi": 70,
+      "stg": 4,
+      "stg128": 4
+    },
+    "k_icrt64": {
+      "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+      "instructions": 6176,
+      "shfl": 224,
+      "imad_hi": 168,
+      "stg": 32,
+      "stg128": 0
+    }
+  },
+  "other5_exact": [
+    "k_crt8",
+    "k_crt",
+    "k_i1",
+    "k_conv",
+    "k_icrt64"
+  ],
+  "resources_vector": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /src/solution/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:72 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:122 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__b87f5aa0_8_solve_cu_798e97e38k_icrt64EPKjPjPK5uint2S5_iS1_:\n  REG:120 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /src/solution/solve.cu\nptxasOptions =  --generate-line-info \n",
+  "all_stack_local_zero": true,
+  "gpu_verified": false,
+  "queued": false,
+  "final_source_control0_all6_exact_parent": true,
+  "final_source_control1_all6_exact_restore_variant": true,
+  "candidate_commit": "d18ad9116d807a4780333e364fc72290e10abe5c"
+}

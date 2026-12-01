@@ -1,0 +1,28 @@
+{
+  "source_sha256": "1c04c55ffda14213b4445cfd715d2ee09427de79b436d2ea6fc43a5d79f783d1",
+  "actual_extracted_address_CXX": true,
+  "ASan_UBSan": true,
+  "log": "producer_words=65536 actual_load_words=262144 actual_store_words=262144 cols=1/2/4/8 pass\n",
+  "stage_count": 4,
+  "separate_allocation_ranges": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "allocation_unit": "NSLOT*N words",
+  "graph_full_edge_source_bound": true,
+  "scope": "address and value routing;inverse arithmetic unchanged from previously verified warp4;not device concurrency or GPU correctness"
+}

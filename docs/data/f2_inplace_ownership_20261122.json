@@ -1,0 +1,33 @@
+{
+  "scope": "one prime/digit plane; f2 reads and writes resB in place; CTA rg ownership follows actual source indices",
+  "rejected_commits": [
+    "130e89586f96bf31370b39f764cee639dc914269",
+    "5196e8ac51bac3540572c0ff28b8531ebf5e29e7"
+  ],
+  "reason": "Column-major f2 output can overwrite another CTA input before it is read. pdl_trigger releases a different kernel; it is not an all-CTA read barrier inside f2.",
+  "model_counterexample_detected": true,
+  "GPU_execution_claimed": false,
+  "layouts": {
+    "previous_physical": {
+      "unique_writes": 65536,
+      "cross_CTA_words": 0,
+      "cross_CTA_edges": 0,
+      "fraction_cross_CTA": 0.0,
+      "witness": null
+    },
+    "column_major": {
+      "unique_writes": 65536,
+      "cross_CTA_words": 63488,
+      "cross_CTA_edges": 992,
+      "fraction_cross_CTA": 0.96875,
+      "witness": {
+        "writer_rg": 0,
+        "unstarted_reader_rg": 16,
+        "word_address": 32768,
+        "column": 128,
+        "m": 0,
+        "qpart": 0
+      }
+    }
+  }
+}

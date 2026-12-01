@@ -1,0 +1,17 @@
+{
+  "base_commit": "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc",
+  "scope": "actual host fragments and scalar byte accumulations; not GPU lane execution or full pipeline",
+  "coefficients": 270,
+  "primes": 31,
+  "checked_outputs": 66960,
+  "ASan_UBSan": "pass",
+  "max_observed_output_over_p": 1.5006587199669594,
+  "negative_sign_mutant_caught": 33108,
+  "mutation_scope": "actual extracted fragment generator compiled with its negative-sign statement removed",
+  "lo_hi_conservative_bound": 2139062400,
+  "lo_hi_limit_exclusive": 2147483648,
+  "source_sha256": "a19d26ea54861afee014b2aee26cf2ea4bb7e0f772abd0a69b5411cf4674afec",
+  "host_probe_sha256": "f72a59ae9704a7cdd5f6d9caa5193a743da6fad3ce9f080767ee36ebfac0fe41",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

@@ -1,0 +1,555 @@
+{
+  "parent_operating_commit": "796ddcdf5022dda6fae4430873baf1bb25b66827",
+  "source_sha256": "e7db735dee46ba4fe6b266faf08705d7ab61205bfd09c2c59b4059c198a96046",
+  "native_ptx_cmake_link": true,
+  "all_stack_local_zero": true,
+  "control_all6_exact_parent": true,
+  "candidate_other5_exact_parent": true,
+  "builds": {
+    "on": {
+      "kernels": {
+        "k_crt8": {
+          "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+          "instructions": 3520,
+          "ldg": 256,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_crt": {
+          "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+          "instructions": 5672,
+          "ldg": 32,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_i1": {
+          "sha256": "dd21af7c63e7a1301a43880b583c3e6d61e098a36b01e53827b884672a1fa050",
+          "instructions": 360,
+          "ldg": 8,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_f2": {
+          "sha256": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644",
+          "instructions": 4104,
+          "ldg": 75,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_conv": {
+          "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+          "instructions": 1536,
+          "ldg": 66,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_icrt64": {
+          "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+          "instructions": 6176,
+          "ldg": 352,
+          "ldl": 0,
+          "stl": 0
+        }
+      },
+      "resources": {
+        "k_crt8": {
+          "registers": 128,
+          "stack": 0,
+          "shared_including_reserved": 1024,
+          "local": 0
+        },
+        "k_crt": {
+          "registers": 122,
+          "stack": 0,
+          "shared_including_reserved": 1024,
+          "local": 0
+        },
+        "k_i1": {
+          "registers": 32,
+          "stack": 0,
+          "shared_including_reserved": 1024,
+          "local": 0
+        },
+        "k_f2": {
+          "registers": 122,
+          "stack": 0,
+          "shared_including_reserved": 17472,
+          "local": 0
+        },
+        "k_conv": {
+          "registers": 96,
+          "stack": 0,
+          "shared_including_reserved": 1056,
+          "local": 0
+        },
+        "k_icrt64": {
+          "registers": 120,
+          "stack": 0,
+          "shared_including_reserved": 1024,
+          "local": 0
+        }
+      }
+    },
+    "control": {
+      "kernels": {
+        "k_crt8": {
+          "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+          "instructions": 3520,
+          "ldg": 256,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_crt": {
+          "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+          "instructions": 5672,
+          "ldg": 32,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_i1": {
+          "sha256": "b829d6197418ab89824e95a573feae29957148d70634fb7fd8364832b1caef2f",
+          "instructions": 392,
+          "ldg": 10,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_f2": {
+          "sha256": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644",
+          "instructions": 4104,
+          "ldg": 75,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_conv": {
+          "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+          "instructions": 1536,
+          "ldg": 66,
+          "ldl": 0,
+          "stl": 0
+        },
+        "k_icrt64": {
+          "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+          "instructions": 6176,
+          "ldg": 352,
+          "ldl": 0,
+          "stl": 0
+        }
+      },
+      "resources": {
+        "k_crt8": {
+          "registers": 128,
+          "stack": 0,
+          "shared_including_reserved": 1024,
+          "local": 0
+        },
+        "k_crt": {
+          "registers": 122,
+          "stack": 0,
+          "shared_including_reserved": 1024,
+          "local": 0
+        },
+        "k_i1": {
+          "registers": 48,
+          "stack": 0,
+          "shared_including_reserved": 1024,
+          "local": 0
+        },
+        "k_f2": {
+          "registers": 122,
+          "stack": 0,
+          "shared_including_reserved": 17472,
+          "local": 0
+        },
+        "k_conv": {
+          "registers": 96,
+          "stack": 0,
+          "shared_including_reserved": 1056,
+          "local": 0
+        },
+        "k_icrt64": {
+          "registers": 120,
+          "stack": 0,
+          "shared_including_reserved": 1024,
+          "local": 0
+        }
+      }
+    }
+  },
+  "model": {
+    "source_sha256": "e7db735dee46ba4fe6b266faf08705d7ab61205bfd09c2c59b4059c198a96046",
+    "knobs": {
+      "FHERMA_I1_WARP4": 1,
+      "FHERMA_I1_STREAM_TW": 2,
+      "FHERMA_I1_PREFETCH": 0,
+      "FHERMA_I1_REGCAP": 32,
+      "FHERMA_I1_COLS": 1,
+      "FHERMA_I1_UNROLL_COLS": 1
+    },
+    "actual_cpp_twiddle_indices_checked": 192,
+    "CTA_grid": [
+      256,
+      31
+    ],
+    "next_column_prefetch": false,
+    "lazy_residues": 2126848,
+    "mutants_detected": {
+      "skip_store_exchange": true,
+      "wrong_v4_order": true
+    },
+    "owned_digit_columns": 1024,
+    "owned_plane_words": 262144,
+    "cross_warp_inplace_conflicts": 0,
+    "producer_f2_cross_CTA_words": 0,
+    "unsafe_column_major_mutant_cross_CTA_words": 63488,
+    "load_and_store_warp_useful_bytes": 512,
+    "load_sector_bytes": 1024,
+    "store_sector_bytes": 512,
+    "vector_alignment": 16,
+    "crt_grid_ownership": {
+      "128": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "256": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "264": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "272": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "280": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "288": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "292": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "296": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "320": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "376": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      },
+      "512": {
+        "coefficients": 65536,
+        "discard_lines": 2048
+      }
+    },
+    "gs2_i1_crt_chained_coefficients": 256,
+    "graph": "conv -> f2 -> i1 -> crt; f2(j) -> conv(j+1) programmatic; crt(j) -> conv(j+2) full; same as separate baseline",
+    "in_place_safety": "Each warp owns one whole256-word column; all current-column reads precede shuffle and stores; producer f2 keeps CTA-owned rows; f2-to-i1 graph edge is full completion",
+    "GPU_runtime_verified": false
+  },
+  "compile_screen": [
+    {
+      "group": "screen",
+      "name": "both",
+      "source_sha256": "2a53bad2638091ec04ae2f4f67fc9021330caaa57ba1ba1a0c5fa5c6b9ee21ee",
+      "i1": {
+        "registers": 40,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "06babd5db857d7a16f1f1fa7bd1870c386d3c5337521153202d57339d9f452ca",
+        "instructions": 384,
+        "ldg": 8,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "screen",
+      "name": "cap32",
+      "source_sha256": "2a53bad2638091ec04ae2f4f67fc9021330caaa57ba1ba1a0c5fa5c6b9ee21ee",
+      "i1": {
+        "registers": 32,
+        "stack": 8,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "2e1cc93c056e7200cae980105f0299cf9a0b253a6b4f74e471ac1f8343c24f59",
+        "instructions": 392,
+        "ldg": 8,
+        "ldl": 1,
+        "stl": 2
+      }
+    },
+    {
+      "group": "screen",
+      "name": "control",
+      "source_sha256": "2a53bad2638091ec04ae2f4f67fc9021330caaa57ba1ba1a0c5fa5c6b9ee21ee",
+      "i1": {
+        "registers": 48,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "b829d6197418ab89824e95a573feae29957148d70634fb7fd8364832b1caef2f",
+        "instructions": 392,
+        "ldg": 10,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "screen",
+      "name": "nopf",
+      "source_sha256": "2a53bad2638091ec04ae2f4f67fc9021330caaa57ba1ba1a0c5fa5c6b9ee21ee",
+      "i1": {
+        "registers": 40,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "2a187ea1b802501f35120297c0f1a9cc5173d180889a4f6e62930873f727e7cb",
+        "instructions": 384,
+        "ldg": 8,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "screen",
+      "name": "stream",
+      "source_sha256": "2a53bad2638091ec04ae2f4f67fc9021330caaa57ba1ba1a0c5fa5c6b9ee21ee",
+      "i1": {
+        "registers": 64,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "fd6c6bf1333aae508cba84a21826a637a88bcbe354e647064454cb212549e4e6",
+        "instructions": 392,
+        "ldg": 10,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "lateaddress",
+      "name": "both2",
+      "source_sha256": "1e62c5ee1fb3d01886b3e555b7722dd156ec91d9025f07591a9bc3a8c995b13b",
+      "i1": {
+        "registers": 40,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "b65e7d3ccd5a404c403a138a63523b3aafb115b5ff8acfdcd5d5b927af3590bf",
+        "instructions": 384,
+        "ldg": 8,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "lateaddress",
+      "name": "cap32",
+      "source_sha256": "1e62c5ee1fb3d01886b3e555b7722dd156ec91d9025f07591a9bc3a8c995b13b",
+      "i1": {
+        "registers": 32,
+        "stack": 8,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "1999fdcfe8ca2d13a31c11ef8698d26ab25dfa817b14cf6a467ae94b994170f4",
+        "instructions": 392,
+        "ldg": 8,
+        "ldl": 1,
+        "stl": 2
+      }
+    },
+    {
+      "group": "lateaddress",
+      "name": "stream2",
+      "source_sha256": "1e62c5ee1fb3d01886b3e555b7722dd156ec91d9025f07591a9bc3a8c995b13b",
+      "i1": {
+        "registers": 56,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "dcc8c934dede8c22aaabb29faa1d8659b2bb77ca3433de101da7664e2dec0e9b",
+        "instructions": 392,
+        "ldg": 10,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "unroll",
+      "name": "c1",
+      "source_sha256": "d11d075cb2e1e2a022b1af176a2434b78820768e7f29475938de8207fc95176f",
+      "i1": {
+        "registers": 38,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "2eaaa47bff36694ac006ff7a0290bda8f135cdb0f7eb2ab04e03329e90150798",
+        "instructions": 360,
+        "ldg": 8,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "unroll",
+      "name": "c1cap32",
+      "source_sha256": "d11d075cb2e1e2a022b1af176a2434b78820768e7f29475938de8207fc95176f",
+      "i1": {
+        "registers": 32,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "dd21af7c63e7a1301a43880b583c3e6d61e098a36b01e53827b884672a1fa050",
+        "instructions": 360,
+        "ldg": 8,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "unroll",
+      "name": "c2",
+      "source_sha256": "d11d075cb2e1e2a022b1af176a2434b78820768e7f29475938de8207fc95176f",
+      "i1": {
+        "registers": 46,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "578c2570cbad70198fc4929141460d47d3828c89ecb2f2a6d9644557f8069bb7",
+        "instructions": 648,
+        "ldg": 11,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "unroll",
+      "name": "c2cap32",
+      "source_sha256": "d11d075cb2e1e2a022b1af176a2434b78820768e7f29475938de8207fc95176f",
+      "i1": {
+        "registers": 32,
+        "stack": 8,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "9d3b3b64d60c0f6f60390414ed9d07814dcefcf8e5a4e6b620784ae3f271bffe",
+        "instructions": 648,
+        "ldg": 11,
+        "ldl": 1,
+        "stl": 1
+      }
+    },
+    {
+      "group": "unroll",
+      "name": "c4",
+      "source_sha256": "d11d075cb2e1e2a022b1af176a2434b78820768e7f29475938de8207fc95176f",
+      "i1": {
+        "registers": 46,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "540ad1622d1837e08e0f8312651dacdf75bbcf0185c57f5ca059a29c40509c3e",
+        "instructions": 1200,
+        "ldg": 15,
+        "ldl": 0,
+        "stl": 0
+      }
+    },
+    {
+      "group": "unroll",
+      "name": "c4cap32",
+      "source_sha256": "d11d075cb2e1e2a022b1af176a2434b78820768e7f29475938de8207fc95176f",
+      "i1": {
+        "registers": 32,
+        "stack": 8,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "ed0768b53b5ee9df6b4a2b54bff08aedd163b2834f9f28addf07c9c3efe69131",
+        "instructions": 1240,
+        "ldg": 15,
+        "ldl": 1,
+        "stl": 1
+      }
+    },
+    {
+      "group": "unroll",
+      "name": "c8",
+      "source_sha256": "d11d075cb2e1e2a022b1af176a2434b78820768e7f29475938de8207fc95176f",
+      "i1": {
+        "registers": 46,
+        "stack": 0,
+        "shared_including_reserved": 1024,
+        "local": 0
+      },
+      "code": {
+        "sha256": "f17cd645322497163309c4e9dae9e2a15d92ceeec21ef0441e676a4418c5358b",
+        "instructions": 2304,
+        "ldg": 23,
+        "ldl": 0,
+        "stl": 0
+      }
+    }
+  ],
+  "i1_block_threads": 128,
+  "i1_columns_per_warp": 1,
+  "i1_grid": [
+    256,
+    31
+  ],
+  "i1_CTA_count": 7936,
+  "parent_CTA_count": 992,
+  "balanced_mixed_partition_registers": [
+    16384,
+    16384,
+    13312,
+    13312
+  ],
+  "balanced_mixed_model_fits": true,
+  "mixed_residency_GPU_verified": false,
+  "i1_homogeneous_resource_upper_bound_blocks_per_SM": 12,
+  "tradeoff": "8x more CTAs and per-column twiddle reloads, no next-column prefetch; not evidence of speedup",
+  "GPU_runtime_verified": false,
+  "queued": false,
+  "candidate_branch": "candidate-i1-streamtw",
+  "candidate_commit": "7e496f5783c6062047fa1dea53541180cf8caf5e",
+  "prepared_at_kst": "2026-11-22 21:03",
+  "adopted": false
+}

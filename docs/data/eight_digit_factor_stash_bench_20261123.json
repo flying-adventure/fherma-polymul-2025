@@ -1,0 +1,569 @@
+{
+  "commits": {
+    "S": "f25fad608edb6922bee28e6e810952e5d40559f5",
+    "M": "a6a16f9cb52d120080c56628b251a94169d4eecc",
+    "F": "7dd6bc1933276fa1f2a2b17d62430dcd06e4fbd0",
+    "FM": "91f2a01ca715f06199e93a90aabf86c207d61461"
+  },
+  "source_hashes": {
+    "v_a6a16f9cb52d120080c56628b251a94169d4eecc.cu": "3aff67d2579e2b1a5cf7297dd775419e8db6fcefdba8882fb6782d7ebf3d29b8",
+    "v_f25fad608edb6922bee28e6e810952e5d40559f5.cu": "055040696a3a8d9c269fa71037779bfe87a137110d25aeea12ee1b889fd43583",
+    "v_f25fad608edb6922bee28e6e810952e5d40559f5.inc": "d5313404256aeb9ed6d1fa2e6827007e4c84a39c182e2efbe4ad9f76adcec220",
+    "CMakeLists.txt": "e779f618a34218dd8ff5b3b2e251e3a293436cd916abfed0124fad3798a2159e",
+    "v_7dd6bc1933276fa1f2a2b17d62430dcd06e4fbd0.cu": "6532ef17b26df33fdc77b8b8851d7faa0e3804b991d633d2af19086ffb314916",
+    "v_a6a16f9cb52d120080c56628b251a94169d4eecc.inc": "add2541b321229b07eaa709d37039adfb95177966fbcee7fcccd1462f949644d",
+    "fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+    "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+    "mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+    "solve.cu": "cb8c08f1f0677111fdf69079a730645468a6b49dcec490e078a7a0d56eb49d04",
+    "v_91f2a01ca715f06199e93a90aabf86c207d61461.cu": "0d016614e6bd29e46458eb21f8fb010b461495bffecfb12eead9776a91118554",
+    "v_7dd6bc1933276fa1f2a2b17d62430dcd06e4fbd0.inc": "fd3b6ddf5c0ecdab6f7a0ae3863aece39b7ea6961a6e7cc1e1cd4250f0e7aee9",
+    "v_91f2a01ca715f06199e93a90aabf86c207d61461.inc": "710255e0f224d46510292b54578c2cea87b60657910f82d23677c0a901d7999d",
+    "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457"
+  },
+  "generator_reproduces": true,
+  "built_sources_match": true,
+  "all20_compute_kernels_match_standalone": true,
+  "kernel_hashes": {
+    "f25fad608edb6922bee28e6e810952e5d40559f5": {
+      "k_crt8": "1f6f43621d026e0f6afec3447a9f3c59e72237bb41060681b915299f3b07be5e",
+      "k_crt": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d",
+      "k_i1": "4a91707ebeda3baf29659d46ebdbe75ac03ac7d510bd11d31265e3643ab940c3",
+      "k_f2": "9078bbec0f8dd88b843445ef7fb3f2082dc8796a6beb27f04fe14b3fcce33d30",
+      "k_conv": "cf73c1097ad36dca0ae4bc246ccb0a1db582a050fbd74572837c8464ef8994c6"
+    },
+    "a6a16f9cb52d120080c56628b251a94169d4eecc": {
+      "k_crt8": "1f6f43621d026e0f6afec3447a9f3c59e72237bb41060681b915299f3b07be5e",
+      "k_crt": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d",
+      "k_i1": "4a91707ebeda3baf29659d46ebdbe75ac03ac7d510bd11d31265e3643ab940c3",
+      "k_f2": "503b54423b3b81aa57e069fe8a7c489c77c7464b06908ee473dba531e69b61cc",
+      "k_conv": "cf73c1097ad36dca0ae4bc246ccb0a1db582a050fbd74572837c8464ef8994c6"
+    },
+    "7dd6bc1933276fa1f2a2b17d62430dcd06e4fbd0": {
+      "k_crt8": "1f6f43621d026e0f6afec3447a9f3c59e72237bb41060681b915299f3b07be5e",
+      "k_crt": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d",
+      "k_i1": "6136f0ba779f39c2a1f5d1d06c5cc35d2bcfbf59a388d1b90e2deffb31ae096e",
+      "k_f2": "ac8747a7571fff2b0569951141aad65c791ad1bc25c91cbedf3874ac817f5673",
+      "k_conv": "273bb8b65d24888ce89ba874c7ac0f6a64163e1f4fdca042bb0c56ab1f118e39"
+    },
+    "91f2a01ca715f06199e93a90aabf86c207d61461": {
+      "k_crt8": "1f6f43621d026e0f6afec3447a9f3c59e72237bb41060681b915299f3b07be5e",
+      "k_crt": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d",
+      "k_i1": "6136f0ba779f39c2a1f5d1d06c5cc35d2bcfbf59a388d1b90e2deffb31ae096e",
+      "k_f2": "671a80589f2607cb187428998793a11caa625faa09ac311e009d5038b7bd0b85",
+      "k_conv": "273bb8b65d24888ce89ba874c7ac0f6a64163e1f4fdca042bb0c56ab1f118e39"
+    }
+  },
+  "resources": {
+    "f25fad608edb6922bee28e6e810952e5d40559f5": {
+      "k_crt8": {
+        "REG": 112,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_crt": {
+        "REG": 122,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_i1": {
+        "REG": 80,
+        "STACK": 0,
+        "SHARED": 9216,
+        "LOCAL": 0
+      },
+      "k_f2": {
+        "REG": 254,
+        "STACK": 0,
+        "SHARED": 17472,
+        "LOCAL": 0
+      },
+      "k_conv": {
+        "REG": 96,
+        "STACK": 0,
+        "SHARED": 1056,
+        "LOCAL": 0
+      }
+    },
+    "a6a16f9cb52d120080c56628b251a94169d4eecc": {
+      "k_crt8": {
+        "REG": 112,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_crt": {
+        "REG": 122,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_i1": {
+        "REG": 80,
+        "STACK": 0,
+        "SHARED": 9216,
+        "LOCAL": 0
+      },
+      "k_f2": {
+        "REG": 128,
+        "STACK": 8,
+        "SHARED": 17472,
+        "LOCAL": 0
+      },
+      "k_conv": {
+        "REG": 96,
+        "STACK": 0,
+        "SHARED": 1056,
+        "LOCAL": 0
+      }
+    },
+    "7dd6bc1933276fa1f2a2b17d62430dcd06e4fbd0": {
+      "k_crt8": {
+        "REG": 112,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_crt": {
+        "REG": 122,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_i1": {
+        "REG": 80,
+        "STACK": 0,
+        "SHARED": 9216,
+        "LOCAL": 0
+      },
+      "k_f2": {
+        "REG": 255,
+        "STACK": 0,
+        "SHARED": 17472,
+        "LOCAL": 0
+      },
+      "k_conv": {
+        "REG": 96,
+        "STACK": 0,
+        "SHARED": 1056,
+        "LOCAL": 0
+      }
+    },
+    "91f2a01ca715f06199e93a90aabf86c207d61461": {
+      "k_crt8": {
+        "REG": 112,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_crt": {
+        "REG": 122,
+        "STACK": 0,
+        "SHARED": 1024,
+        "LOCAL": 0
+      },
+      "k_i1": {
+        "REG": 80,
+        "STACK": 0,
+        "SHARED": 9216,
+        "LOCAL": 0
+      },
+      "k_f2": {
+        "REG": 128,
+        "STACK": 16,
+        "SHARED": 17472,
+        "LOCAL": 0
+      },
+      "k_conv": {
+        "REG": 96,
+        "STACK": 0,
+        "SHARED": 1056,
+        "LOCAL": 0
+      }
+    }
+  },
+  "f2_spill_instructions": {
+    "f25fad608edb6922bee28e6e810952e5d40559f5": {
+      "LDL": 0,
+      "STL": 0
+    },
+    "a6a16f9cb52d120080c56628b251a94169d4eecc": {
+      "LDL": 1,
+      "STL": 1
+    },
+    "7dd6bc1933276fa1f2a2b17d62430dcd06e4fbd0": {
+      "LDL": 0,
+      "STL": 0
+    },
+    "91f2a01ca715f06199e93a90aabf86c207d61461": {
+      "LDL": 3,
+      "STL": 3
+    }
+  },
+  "PTX_no_local_declarations": true,
+  "native_sm120a_compute120_PTX_final_link": true,
+  "edge_patterns": 6,
+  "edge_configurations": [
+    "S",
+    "M",
+    "F",
+    "FM"
+  ],
+  "edge_batch_products": 128,
+  "independent_oracle_patterns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "independent_oracle_products": [
+    0,
+    1,
+    64,
+    127
+  ],
+  "edge_failure_stops_burst": true,
+  "full_output_comparisons_after_burst": 7,
+  "burst": {
+    "rounds": 48,
+    "labels": [
+      "s",
+      "m",
+      "f",
+      "fm",
+      "s2",
+      "m2",
+      "f2",
+      "fm2"
+    ],
+    "position_counts": [
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    ],
+    "forward_rounds": 24,
+    "backward_rounds": 24,
+    "warm_batches": 8,
+    "idle_ms": 82,
+    "all_head": 0,
+    "budget_seconds": 180,
+    "budget_failure_is_ERR_not_partial_result": true
+  },
+  "memory": {
+    "per_instance_known_device_bytes": 5637762816,
+    "eight_instance_plus_probe_known_device_bytes": 45370537984,
+    "eight_instance_plus_probe_known_device_GiB": 42.25460624694824,
+    "runtime_required_free_bytes": 46444279808,
+    "observed_gpu_total_MiB": 97887,
+    "probe_host_pinned_bytes": 268435456,
+    "benchmark_instance_host_pinned_and_spare_disabled": true,
+    "normal_primary_host_layout_unchanged": true,
+    "implementation_measured_host_memory_GB": 37,
+    "observed_recent_host_cap_GB": 41,
+    "exact_peak_not_GPU_measured_yet": true
+  },
+  "time": {
+    "burst_estimate_at_17ms_seconds": 90.24000000000001,
+    "server_setup_timeout_not_exposed_in_public_spec": true,
+    "local_CLI_default_solution_timeout_seconds": 300,
+    "local_CLI_is_not_server_limit_evidence": true
+  },
+  "normal_cases_variant": "FM",
+  "sample_6digit_note_with_prefix_characters": 136,
+  "independent_review": {
+    "source_sha256": {
+      "S": "3c27d96ff29229fd6e42128deeb4fa1c12118632b77e20a46897fc431c1b7155",
+      "M": "1d7e6e951abf42b66e511dae68ff9958da78ceab8309df788852fe1440b708a7",
+      "F": "1adf0db2f8417c918144a8825d0d9daf3e9c2a01b172f69e9a5dc407090fc92b",
+      "FM": "93f810c0892971fa9391e82c1c1a7895b993de01253159efa6166666dac6cc63"
+    },
+    "blocking_findings": [],
+    "actual_M_and_FM_f2_memory_prefix_suffix_identical": true,
+    "shared_helpers_identical_to_reviewed_M": 11,
+    "actual_F_and_FM_math_i1_init_identical_ignoring_comments": true,
+    "canonical_A_REDC_inequality_verified_for_all16_primes": true,
+    "actual_theta_and_primitive8_roots": [
+      {
+        "p": 1070727169,
+        "theta": 953250637,
+        "omega": 677433188,
+        "canonical_A_REDC_bound": 2292913337657327616
+      },
+      {
+        "p": 1065484289,
+        "theta": 753335844,
+        "omega": 696827271,
+        "canonical_A_REDC_bound": 2270513537015218176
+      },
+      {
+        "p": 1062862849,
+        "theta": 130725805,
+        "omega": 419281921,
+        "canonical_A_REDC_bound": 2259354868380205056
+      },
+      {
+        "p": 1060765697,
+        "theta": 52015005,
+        "omega": 101840634,
+        "canonical_A_REDC_bound": 2250447724681494528
+      },
+      {
+        "p": 1048707073,
+        "theta": 787455576,
+        "omega": 1017222969,
+        "canonical_A_REDC_bound": 2199573046774333440
+      },
+      {
+        "p": 1034813441,
+        "theta": 977928724,
+        "omega": 885758939,
+        "canonical_A_REDC_bound": 2141677712244080640
+      },
+      {
+        "p": 1015283713,
+        "theta": 326265774,
+        "omega": 90037685,
+        "canonical_A_REDC_bound": 2061602032720281600
+      },
+      {
+        "p": 1010565121,
+        "theta": 835192352,
+        "omega": 249772156,
+        "canonical_A_REDC_bound": 2042483724531793920
+      },
+      {
+        "p": 999161857,
+        "theta": 228766504,
+        "omega": 974063825,
+        "canonical_A_REDC_bound": 1996648829969891328
+      },
+      {
+        "p": 985661441,
+        "theta": 546309575,
+        "omega": 347485208,
+        "canonical_A_REDC_bound": 1943056949591408640
+      },
+      {
+        "p": 958922753,
+        "theta": 823534215,
+        "omega": 473233585,
+        "canonical_A_REDC_bound": 1839065689565429760
+      },
+      {
+        "p": 924844033,
+        "theta": 774929026,
+        "omega": 488754607,
+        "canonical_A_REDC_bound": 1710672967976878080
+      },
+      {
+        "p": 922877953,
+        "theta": 265274183,
+        "omega": 289008743,
+        "canonical_A_REDC_bound": 1703407429498306560
+      },
+      {
+        "p": 911081473,
+        "theta": 6366449,
+        "omega": 354660060,
+        "canonical_A_REDC_bound": 1660138898154455040
+      },
+      {
+        "p": 899678209,
+        "theta": 784737613,
+        "omega": 824923212,
+        "canonical_A_REDC_bound": 1618841756799860736
+      },
+      {
+        "p": 2147352577,
+        "theta": 2119017313,
+        "omega": 324740324,
+        "canonical_A_REDC_bound": 9222246173455024128
+      }
+    ],
+    "H_over_M": 0.3053261542333154,
+    "normalization": "B has R/(8N)*(M/p)^-1; input theta^d*2^-t and output theta^-d*2^t precede rank",
+    "p31_range": "CT/GS canonicalize u and v to <p; 2p<2^32. dFFT outputs <2p; REDC A<p B<2p.",
+    "shared_normal": {
+      "unordered_conflicting_event_pairs": 0,
+      "first": null
+    },
+    "shared_barrier_removed_mutants": {
+      "A0_forward_exchange": {
+        "unordered_conflicting_event_pairs": 168,
+        "first": [
+          "A0_forward_L1_store:warp0",
+          "A0_forward_L2_read:warp1",
+          "256"
+        ]
+      },
+      "A0_forward_reuse": {
+        "unordered_conflicting_event_pairs": 168,
+        "first": [
+          "A0_forward_L2_read:warp0",
+          "A1_forward_L1_store:warp1",
+          "4"
+        ]
+      },
+      "B0_forward_reuse": {
+        "unordered_conflicting_event_pairs": 168,
+        "first": [
+          "B0_forward_L2_read:warp0",
+          "B1_forward_L1_store:warp1",
+          "4"
+        ]
+      },
+      "I0_inverse_exchange": {
+        "unordered_conflicting_event_pairs": 112,
+        "first": [
+          "I0_inverse_L3_store:warp0",
+          "I0_inverse_L1_read:warp1",
+          "4"
+        ]
+      },
+      "I0_inverse_reuse": {
+        "unordered_conflicting_event_pairs": 112,
+        "first": [
+          "I0_inverse_L1_read:warp0",
+          "I1_inverse_L3_store:warp1",
+          "256"
+        ]
+      }
+    },
+    "graph_128_products_three_replays": {
+      "unordered_conflicting_event_pairs": 0,
+      "first": null
+    },
+    "graph_early_trigger_mutant": {
+      "unordered_conflicting_event_pairs": 28,
+      "first": [
+        "run0/j0/A_reread",
+        "run0/j1/conv_done",
+        "A"
+      ]
+    },
+    "native_FM_A_stores_before_trigger": 64,
+    "native_FM_B_stores_after_trigger": 64,
+    "native_FM_global_loads_after_trigger": 0,
+    "native_FM_u32_spill_pairs": 3,
+    "actual_pointwise_arithmetic_host_evidence": {
+      "source_sha256": "93f810c0892971fa9391e82c1c1a7895b993de01253159efa6166666dac6cc63",
+      "host_cpp_sha256": "27479f4646ccc3431194b4417aa3b3089f6ea655dad7733ba528df4bba404be8",
+      "ASan_UBSan": "pass",
+      "decoded_conversion_weights": 8192,
+      "decoded_CRT_matrix_bytes": 121856,
+      "extracted_CUDA_arithmetic": "pointwise=262144 cv=3200000 butterfly=9408 final=50176",
+      "cv_quotient_error_bound": 0.02804529855693966,
+      "cv_output_over_p_range": [
+        0.47195470144306034,
+        1.5280452985569397
+      ],
+      "cv_max_u32_output_bound": 3281252009.6289787,
+      "cv_assumptions": "lo,hi<2^31; RN uint->float and FMA; inverse relative error<=2u; all selected p",
+      "GPU_correctness_verified": false,
+      "GPU_speed_verified": false,
+      "independent_oracle_builder_sha256": "230fc2e86f503ecb0fa0ffdd5e24ac1c022039383570806bdf6350f83fdc8637",
+      "actual_pointwise_body_sha256": "d682a102b54a250981a0a86b1564b7967d948588965eab1a5d319215c6c61abc",
+      "host_adaptation": "Global-memory A load is replaced with the same indexed xa[d][u] scalar; actual arithmetic and xb output assignments are unchanged. Address/ordering proof is separate."
+    },
+    "scope": "source-difference-bound reuse of independent memory DAG; direct algebra/range/normalization review and native order; not GPU execution or complete race sanitizer",
+    "GPU_correctness_verified": false,
+    "GPU_speed_verified": false,
+    "manual_tw_from_mont_contract": "Actual make_tw passes csub(shoup(rv,g),p), a nonzero canonical residue; then 0<r<p implies tw_from_mont returns nonzero w<p and ws=floor(w*2^32/p), also for p31. Reviewed in the SHA-pinned FM source."
+  },
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued": false,
+  "benchmark_commit": "18ebc033adbec220a542ee8a4c08c369dfd0e194",
+  "remote_branch_verified": {
+    "mine/bench-eight-factor-stash": "18ebc033adbec220a542ee8a4c08c369dfd0e194"
+  },
+  "build_image": "fherma-cuda-cmake:12.8.1",
+  "reproduce_benchmark": "python3 work/eight_digit/make_factor_stash_bench.py /tmp/fherma-wt-bench-eight-factor-stash-20261123",
+  "review_script_in_benchmark_branch": "work/reviewfactorstash.py",
+  "verification_script_in_benchmark_branch": "work/verifyfactorstashbench.py",
+  "scope": "ready for root queue decision; no GPU execution and no queue edits by this task",
+  "root_verified_remote_commit": "18ebc033adbec220a542ee8a4c08c369dfd0e194",
+  "local_queue_status": "queued_seeds3",
+  "queue_order_after_current_job": 2,
+  "queue_evidence": "docs/data/eight_digit_factor_stash_queue_20261123.json"
+}

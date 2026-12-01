@@ -1,0 +1,617 @@
+{
+  "date": "2026-11-23",
+  "status": "PASS_LOCAL_BENCH_REVIEW_GPU_GATE_REQUIRED",
+  "conclusion_ko": "고정 비교판의 원본 연결·계산 커널·상태 분리·정답 관문·측정 순서에서 차단 오류를 찾지 못했다. GPU 정답·속도는 미검증이다.",
+  "artifact": "/tmp/fherma-eight-quartic-ic-bench-20261123",
+  "independent_checks": {
+    "source_sha256": "6d3d1e72095579bffc3798a7ea414840022e534c97b0eee6896dae87545f0990",
+    "generator_sha256": "9625373b67021e7996adb55227fcfa0b28442989f7bcb77ec6d2bc942c094b9b",
+    "isolated_reproduction_files": 15,
+    "standalone_commit_source_byte_equal": 4,
+    "native_kernels_identical": [
+      {
+        "variant": "r",
+        "kernel": "k_crt8",
+        "encoding_words": 6912,
+        "raw_sha256": "fd49b13dc0a9bda23bf6d002ea6a499e5d3dc3a1f07484d1e2385e9f9169ea4c"
+      },
+      {
+        "variant": "r",
+        "kernel": "k_crt",
+        "encoding_words": 11344,
+        "raw_sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021"
+      },
+      {
+        "variant": "r",
+        "kernel": "k_i1",
+        "encoding_words": 768,
+        "raw_sha256": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8"
+      },
+      {
+        "variant": "r",
+        "kernel": "k_f2",
+        "encoding_words": 7392,
+        "raw_sha256": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be"
+      },
+      {
+        "variant": "r",
+        "kernel": "k_conv",
+        "encoding_words": 3072,
+        "raw_sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+      },
+      {
+        "variant": "ic",
+        "kernel": "k_crt8",
+        "encoding_words": 5904,
+        "raw_sha256": "382ac9e5b0fb2baa05934c5f993e4d82d589cf15991d3f800c603c6d9e001f17"
+      },
+      {
+        "variant": "ic",
+        "kernel": "k_crt",
+        "encoding_words": 11568,
+        "raw_sha256": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d"
+      },
+      {
+        "variant": "ic",
+        "kernel": "k_i1",
+        "encoding_words": 848,
+        "raw_sha256": "4a91707ebeda3baf29659d46ebdbe75ac03ac7d510bd11d31265e3643ab940c3"
+      },
+      {
+        "variant": "ic",
+        "kernel": "k_f2",
+        "encoding_words": 15136,
+        "raw_sha256": "9078bbec0f8dd88b843445ef7fb3f2082dc8796a6beb27f04fe14b3fcce33d30"
+      },
+      {
+        "variant": "ic",
+        "kernel": "k_conv",
+        "encoding_words": 7104,
+        "raw_sha256": "621eade6aee2240002207c054dcc810bee7c300c1e19e26390b6401c00c5bc08"
+      },
+      {
+        "variant": "qic",
+        "kernel": "k_crt8",
+        "encoding_words": 5904,
+        "raw_sha256": "382ac9e5b0fb2baa05934c5f993e4d82d589cf15991d3f800c603c6d9e001f17"
+      },
+      {
+        "variant": "qic",
+        "kernel": "k_crt",
+        "encoding_words": 11568,
+        "raw_sha256": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d"
+      },
+      {
+        "variant": "qic",
+        "kernel": "k_i1",
+        "encoding_words": 816,
+        "raw_sha256": "520cf6d2060202e388834bd1302ebfa2e4927c9a145f34fe5650078f8d67464c"
+      },
+      {
+        "variant": "qic",
+        "kernel": "k_f2",
+        "encoding_words": 17600,
+        "raw_sha256": "b422205c0b22012b8fd7f27fe75d2f49e802927ecdfe94e84701e9b7f910aa84"
+      },
+      {
+        "variant": "qic",
+        "kernel": "k_conv",
+        "encoding_words": 7104,
+        "raw_sha256": "e116bf0df081f3aecd6a671d1e397200f4035175da9c394684f4ceac69eb9147"
+      },
+      {
+        "variant": "t",
+        "kernel": "k_crt8",
+        "encoding_words": 5904,
+        "raw_sha256": "382ac9e5b0fb2baa05934c5f993e4d82d589cf15991d3f800c603c6d9e001f17"
+      },
+      {
+        "variant": "t",
+        "kernel": "k_crt",
+        "encoding_words": 11568,
+        "raw_sha256": "915dcced10dee506645cea6b20624634de1b17fcf1af2ae11d47a71e098ef02d"
+      },
+      {
+        "variant": "t",
+        "kernel": "k_i1",
+        "encoding_words": 816,
+        "raw_sha256": "520cf6d2060202e388834bd1302ebfa2e4927c9a145f34fe5650078f8d67464c"
+      },
+      {
+        "variant": "t",
+        "kernel": "k_f2",
+        "encoding_words": 17600,
+        "raw_sha256": "b422205c0b22012b8fd7f27fe75d2f49e802927ecdfe94e84701e9b7f910aa84"
+      },
+      {
+        "variant": "t",
+        "kernel": "k_conv",
+        "encoding_words": 7072,
+        "raw_sha256": "caf0c93e018b4f8d52c87e0ac0df9678234ccb6fa360b5c684e2f8041b89939f"
+      }
+    ],
+    "unchanged_function_bodies": [
+      [
+        "r",
+        "void build_graph("
+      ],
+      [
+        "r",
+        "void warm_loop("
+      ],
+      [
+        "r",
+        "void warm_pause("
+      ],
+      [
+        "r",
+        "void warm_resume("
+      ],
+      [
+        "r",
+        "void fherma_h2d("
+      ],
+      [
+        "r",
+        "fherma::Outputs fherma_run("
+      ],
+      [
+        "r",
+        "fherma::Outputs fherma_d2h("
+      ],
+      [
+        "r",
+        "void fherma_free("
+      ],
+      [
+        "ic",
+        "void build_graph("
+      ],
+      [
+        "ic",
+        "void warm_loop("
+      ],
+      [
+        "ic",
+        "void warm_pause("
+      ],
+      [
+        "ic",
+        "void warm_resume("
+      ],
+      [
+        "ic",
+        "void fherma_h2d("
+      ],
+      [
+        "ic",
+        "fherma::Outputs fherma_run("
+      ],
+      [
+        "ic",
+        "fherma::Outputs fherma_d2h("
+      ],
+      [
+        "ic",
+        "void fherma_free("
+      ],
+      [
+        "qic",
+        "void build_graph("
+      ],
+      [
+        "qic",
+        "void warm_loop("
+      ],
+      [
+        "qic",
+        "void warm_pause("
+      ],
+      [
+        "qic",
+        "void warm_resume("
+      ],
+      [
+        "qic",
+        "void fherma_h2d("
+      ],
+      [
+        "qic",
+        "fherma::Outputs fherma_run("
+      ],
+      [
+        "qic",
+        "fherma::Outputs fherma_d2h("
+      ],
+      [
+        "qic",
+        "void fherma_free("
+      ],
+      [
+        "t",
+        "void build_graph("
+      ],
+      [
+        "t",
+        "void warm_loop("
+      ],
+      [
+        "t",
+        "void warm_pause("
+      ],
+      [
+        "t",
+        "void warm_resume("
+      ],
+      [
+        "t",
+        "void fherma_h2d("
+      ],
+      [
+        "t",
+        "fherma::Outputs fherma_run("
+      ],
+      [
+        "t",
+        "fherma::Outputs fherma_d2h("
+      ],
+      [
+        "t",
+        "void fherma_free("
+      ]
+    ],
+    "instances": [
+      "r",
+      "ic",
+      "qic",
+      "t",
+      "r2",
+      "ic2",
+      "qic2",
+      "t2"
+    ],
+    "round_position_counts": [
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    ],
+    "forward_reverse_rounds": [
+      24,
+      24
+    ],
+    "oracle_closed_forms_smallN_direct_product_cases": 84,
+    "source_oracle_patterns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "source_oracle_products": [
+      0,
+      1,
+      64,
+      127
+    ],
+    "sample_note_9digit_length": 166,
+    "per_state_known_device_bytes": {
+      "r": 5644501888,
+      "ic": 5637762816,
+      "qic": 5637762816,
+      "t": 5637762816
+    },
+    "known_device_bytes": 45384020224,
+    "free_VRAM_guard_bytes": 46457762048,
+    "normal_variant": "QICT",
+    "GPU_executed": false,
+    "builder_kernel_compilation_reexecuted": false,
+    "bindings": {
+      "/tmp/fherma-eight-quartic-ic-bench-20261123/manifest.json": "8790bcf77d441dc30f47d36390eece76be5d62e03aaa6839e03742b09224e2d2",
+      "/tmp/fherma-eight-quartic-ic-bench-20261123/build/solution": "71296a37017205fe7d64f1a37185c79eae32f4760763bc187581a22e6dc1d79d",
+      "/tmp/fherma-eight-quartic-ic-bench-20261123/sass.txt": "2144d601849b39ff092f6f18f2b494ba88f1fe9edccc95e37cf93ac75f9dd2a8",
+      "/tmp/fherma-eight-quartic-ic-bench-20261123/resources.txt": "f9caded4f753a174967377a3d602611f3b34c0ebcbbb9c8afa5e8819fd969f37",
+      "/tmp/fherma-eight-quartic-ic-bench-20261123/ptx.txt": "4afded44296a31504f26edb5d4250d2a7633335c09fddf65c28226a0191371e6",
+      "<local>": "d6309d9bd9475f86bece3116a7319bc5f86e620e59ddbe3ed3cd308f27a2b972",
+      "<local>": "8911f7ee3c425affbc0626bfcb801a0df8db260342faf75bc8ca9530c73db9fc"
+    }
+  },
+  "fixed_sources": [
+    {
+      "path": "work/eight_digit/make_quartic_ic_bench.py",
+      "sha256": "9625373b67021e7996adb55227fcfa0b28442989f7bcb77ec6d2bc942c094b9b"
+    },
+    {
+      "path": "docs/eight_digit_quartic_ic_bench_20261123.md",
+      "sha256": "8911f7ee3c425affbc0626bfcb801a0df8db260342faf75bc8ca9530c73db9fc"
+    },
+    {
+      "path": "docs/data/eight_digit_quartic_ic_bench_20261123.json",
+      "sha256": "d6309d9bd9475f86bece3116a7319bc5f86e620e59ddbe3ed3cd308f27a2b972"
+    }
+  ],
+  "source_sha256": "6d3d1e72095579bffc3798a7ea414840022e534c97b0eee6896dae87545f0990",
+  "manifest_sha256": "8790bcf77d441dc30f47d36390eece76be5d62e03aaa6839e03742b09224e2d2",
+  "binary_sha256": "71296a37017205fe7d64f1a37185c79eae32f4760763bc187581a22e6dc1d79d",
+  "unchanged_harness_main_cpp": true,
+  "ordinary_cases_variant": "QICT",
+  "ordinary_input_h2d_run_d2h_preserved": true,
+  "second_d2h_intentional_note_after_real_computation": true,
+  "correctness_gates": {
+    "extreme_patterns": 6,
+    "full_products_per_pattern_per_variant": 128,
+    "edge_variants": 4,
+    "oracle_patterns": 4,
+    "oracle_products": [
+      0,
+      1,
+      64,
+      127
+    ],
+    "whole_output_comparisons": 7,
+    "any_mismatch_ERR": true
+  },
+  "budget": {
+    "seconds": 180,
+    "same_clock_for_all_bench_states_edges_burst_final_compare": true,
+    "normal_QICT_initialization_after_bench_budget": true,
+    "hard_GPU_preemption": false,
+    "no_partial_samples_as_success": true,
+    "server_setup_cap_verified": false
+  },
+  "nonblocking_findings": [
+    {
+      "kind": "failure_path_cleanup",
+      "location": "src/solve.cu:verify_outputs",
+      "detail_ko": "8B counter가 CUDA memset/compare/copy 오류에서 누락되며 note는 ERR이다."
+    },
+    {
+      "kind": "failure_path_cleanup",
+      "location": "variant fherma_init before returning State",
+      "detail_ko": "부분 초기화 실패의 State 포인터가 외부로 반환되지 않아 wrapper가 회수할 수 없다. 생성 완료 상태는 정리되고 note는 ERR이다."
+    }
+  ],
+  "builder_metadata_read": {
+    "resources": {
+      "07df798f15e4f64431f964e65b5b5a370c061d68": {
+        "k_crt8": {
+          "REG": 124,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 80,
+          "STACK": 0,
+          "SHARED": 9216,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 123,
+          "STACK": 0,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        }
+      },
+      "ef054de48f019788aaa99529eca9e27696bf7a9f": {
+        "k_crt8": {
+          "REG": 106,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 80,
+          "STACK": 0,
+          "SHARED": 9216,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 254,
+          "STACK": 0,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        }
+      },
+      "62a2e68b86e74f15dd29cc92804137985bec097452b2b34008ce1b8c273714ef": {
+        "k_crt8": {
+          "REG": 106,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 80,
+          "STACK": 0,
+          "SHARED": 9216,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 128,
+          "STACK": 32,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        }
+      },
+      "bdfc41385951ad235bdf8fa992621c8fb47b02cbe75ade783ed877069895af64": {
+        "k_crt8": {
+          "REG": 106,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 80,
+          "STACK": 0,
+          "SHARED": 9216,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 128,
+          "STACK": 32,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        }
+      }
+    },
+    "memory": {
+      "known_per_instance_device_bytes": {
+        "r": 5644501888,
+        "ic": 5637762816,
+        "qic": 5637762816,
+        "t": 5637762816
+      },
+      "known_peak_device_bytes_including_probe_and_aux": 45384020224,
+      "known_peak_device_GiB": 42.267162561416626,
+      "required_free_bytes_with1GiB_guard": 46457762048,
+      "probe_host_pinned_bytes": 268435456,
+      "oracle_host_vectors_bytes": 28835840,
+      "benchmark_fullsize_host_and_spare_disabled": true,
+      "all_bench_states_freed_before_normal_init": true,
+      "probe_and_edge_temporary_exception_cleanup": true,
+      "scope": "known explicit allocations plus1GiB guard; not measured full process peak"
+    }
+  },
+  "limits": [
+    "32B f2 stack retained in QIC andQICT",
+    "QICT shared101504B allocation needs actual launchgate",
+    "ICtoQIC is composite algorithm/basis/stash effect",
+    "no Qonly or ICT factorial interaction isolation",
+    "duplicate ranges are not confidence intervals",
+    "actual process peak memory not measured"
+  ],
+  "GPU_executed": false,
+  "server_submission_by_reviewer": false,
+  "adopted": false,
+  "review_script_artifact": {
+    "path": "/tmp/fherma-eight-quartic-ic-bench-independent-20261123/review.py",
+    "sha256": "62b2bf263297ed28b51f28fca48cb0d3de65e4c643288a983e7ee57903ec1693"
+  },
+  "review_document": {
+    "path": "docs/eight_digit_quartic_ic_bench_review_20261123.md",
+    "sha256": "15c869b2d3bd167db8a26919beef6ec579c78043286d88b65a96c7ff0cfab873"
+  }
+}

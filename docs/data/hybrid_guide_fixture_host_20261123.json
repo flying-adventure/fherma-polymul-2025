@@ -1,0 +1,6 @@
+{
+  "CXX_ASan_UBSan": true,
+  "quantized_components_cross_checked": 2097152,
+  "all4_input_hashes_match": true,
+  "source_sha256": "ef2897a01545c3c4c1a469005700975c1693aa25ea39a55e5d1ec328d24916b1"
+}

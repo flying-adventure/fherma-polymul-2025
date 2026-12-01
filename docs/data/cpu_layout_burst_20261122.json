@@ -1,0 +1,247 @@
+{
+  "benchmark_commit": "5fa3f60c805b4eb378986d411e94d383e7a2a348",
+  "run": {
+    "id": "6b02d4a9539d63499595f3bc",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.010957438,
+          "median": 0.0109655815,
+          "mean": 0.0109655815,
+          "max": 0.010973725
+        },
+        "memory_mb": {
+          "min": 20511.9,
+          "median": 20511.9,
+          "max": 20511.9
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 6299,
+            "max": 6299
+          },
+          "gpu_power_w": {
+            "min": 612.1,
+            "max": 612.1
+          },
+          "gpu_util_pct": {
+            "min": 99,
+            "max": 99
+          },
+          "gpu_mem_util_pct": {
+            "min": 37,
+            "max": 37
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2430,
+            "max": 2430
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 58,
+            "max": 58
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.082638349,
+            "total": 0.165276698
+          },
+          "d2h_s": {
+            "median": 0.0698485885,
+            "total": 0.139697177
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 20511.9,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: P r=7292/14141/21037 p=6595/12265/18016 d=7530/14394/21318 r2=7349/14142/21004 p2=6376/12250/17975 d2=7457/14321/21139 c0 g0 n36 T24/12/1/g0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.010957438,
+            "memory_mb": 20511.9,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082733535,
+              "d2h_s": 0.069979571
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.010973725,
+            "memory_mb": 20511.9,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082543163,
+              "d2h_s": 0.069717606
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T11:40:27.684Z",
+    "finished_at": "2026-11-22T11:43:57.604Z"
+  },
+  "note": "fherma_d2h: P r=7292/14141/21037 p=6595/12265/18016 d=7530/14394/21318 r2=7349/14142/21004 p2=6376/12250/17975 d2=7457/14321/21139 c0 g0 n36 T24/12/1/g0",
+  "CPU_times_us": {
+    "r": [
+      7292,
+      14141,
+      21037
+    ],
+    "p": [
+      6595,
+      12265,
+      18016
+    ],
+    "d": [
+      7530,
+      14394,
+      21318
+    ],
+    "r2": [
+      7349,
+      14142,
+      21004
+    ],
+    "p2": [
+      6376,
+      12250,
+      17975
+    ],
+    "d2": [
+      7457,
+      14321,
+      21139
+    ]
+  },
+  "gates": [
+    {
+      "products": 1,
+      "noise_us": 219,
+      "threshold_us": 7073,
+      "candidates": {
+        "p": {
+          "paired_gate_passed": true,
+          "margin_us": 478,
+          "gain_range_us": [
+            697,
+            973
+          ],
+          "slow_us": 6595
+        },
+        "d": {
+          "paired_gate_passed": false,
+          "margin_us": -457,
+          "gain_range_us": [
+            -238,
+            -108
+          ],
+          "slow_us": 7530
+        }
+      }
+    },
+    {
+      "products": 2,
+      "noise_us": 73,
+      "threshold_us": 14068,
+      "candidates": {
+        "p": {
+          "paired_gate_passed": true,
+          "margin_us": 1803,
+          "gain_range_us": [
+            1876,
+            1892
+          ],
+          "slow_us": 12265
+        },
+        "d": {
+          "paired_gate_passed": false,
+          "margin_us": -326,
+          "gain_range_us": [
+            -253,
+            -179
+          ],
+          "slow_us": 14394
+        }
+      }
+    },
+    {
+      "products": 3,
+      "noise_us": 179,
+      "threshold_us": 20825,
+      "candidates": {
+        "p": {
+          "paired_gate_passed": true,
+          "margin_us": 2809,
+          "gain_range_us": [
+            2988,
+            3062
+          ],
+          "slow_us": 18016
+        },
+        "d": {
+          "paired_gate_passed": false,
+          "margin_us": -493,
+          "gain_range_us": [
+            -314,
+            -102
+          ],
+          "slow_us": 21318
+        }
+      }
+    }
+  ],
+  "normal_case_SHA_matches_reference": true,
+  "padded_engine_commit": "75bff28abe919ab242a4ff01e9767724b9355773",
+  "digit_NTT_engine_commit": "9bdfd20c1dc82853533563b08b8d03abc9eebb8d",
+  "CPU2_10500us_gate_passed": false,
+  "decision": "Keep padded CPU engine improvement as research basis; CPU2 still too slow for integration. Reject unpadded digit-NTT variant. No new scored run from this result alone.",
+  "scope": "CPU-only engine timing after GPU completion; normal case time is unchanged GPU-only table2, not CPU/GPU overlap",
+  "adopted": false
+}

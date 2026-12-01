@@ -1,0 +1,13 @@
+{
+  "source_sha256": "876e734018e429c4c9cbc0a3acb44ed4746d909f4a40d164c1336d97606f122c",
+  "extracted_cpp_sha256": "44d4371653ecf12489a69d44993479bf76b76694476a2c95485d742ac864b5eb",
+  "ASan_UBSan": "pass",
+  "coalesced_twiddle_uint4_checked": 8192,
+  "decoded_matrix_weights_checked": 32768,
+  "conversion_outputs_checked": 507904,
+  "full_256_point_mirrored_outputs_checked": 507904,
+  "input_patterns": 8,
+  "scope": "actual host initialization, reduction, NTT16, shared transpose and final read; independent direct modular 256-point transform; GPU MMA lane execution and synchronization still require server validation",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

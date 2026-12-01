@@ -1,0 +1,542 @@
+{
+  "reviewed_source_sha256": "bdc399a2546b58e0814b16103b1b7caeb8f932a90487c3bb4c4f45864988388b",
+  "status": "pass for controlled GPU comparison; GPU correctness and speed unverified",
+  "blocking_findings": [],
+  "literal_masks_verified_from_ceil_bit_boundaries": true,
+  "constant_tables_unchanged": true,
+  "all_source_outside_three_input_regions_byte_identical": true,
+  "digit0_reused_slot": {
+    "word": 7,
+    "raw_source_word": 54,
+    "mask": 0,
+    "own_sign_source_word": 6,
+    "top_sign_destination_word": 7
+  },
+  "all_raw_input_offsets_inside_coefficient": [
+    0,
+    54
+  ],
+  "first_compute_and_loader_rows_bijective": 256,
+  "all_block_segments_bijective": 1024,
+  "raw_words_per_input_coefficient_before_after": [
+    65,
+    64
+  ],
+  "actual_helper_tests_and_mutants": {
+    "actual": {
+      "returncode": 0,
+      "output": "cases=5847 packed_words=374208 load_words=374208 all_pass",
+      "assertion_detected": false
+    },
+    "lost_top_sign_mutant": {
+      "returncode": -6,
+      "output": "",
+      "assertion_detected": true
+    },
+    "wrong_own_sign_lane_mutant": {
+      "returncode": -6,
+      "output": "",
+      "assertion_detected": true
+    }
+  },
+  "CPU_harness_sha256": "5a93651907ab690725dfb2465ccb162c3e5cddac75c126f98673804b8531a77f",
+  "resources": {
+    "k_crt8": {
+      "REG": 112,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "k_crt": {
+      "REG": 122,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "k_i1": {
+      "REG": 80,
+      "STACK": 0,
+      "SHARED": 9216,
+      "LOCAL": 0
+    },
+    "k_f2": {
+      "REG": 254,
+      "STACK": 0,
+      "SHARED": 17472,
+      "LOCAL": 0
+    },
+    "k_conv": {
+      "REG": 96,
+      "STACK": 0,
+      "SHARED": 1056,
+      "LOCAL": 0
+    }
+  },
+  "other_four_compute_kernels_bit_identical": true,
+  "native_instruction_counts_conv_before_after": [
+    3633,
+    3526
+  ],
+  "old_sass": {
+    "groups": [
+      {
+        "loads_before_next_shuffle": 25,
+        "first_load_pc": "0x8f0",
+        "last_load_pc": "0xb70",
+        "shuffle_pc": "0xb80",
+        "predicated_loads": 6
+      },
+      {
+        "loads_before_next_shuffle": 7,
+        "first_load_pc": "0xba0",
+        "last_load_pc": "0xc30",
+        "shuffle_pc": "0xd00",
+        "predicated_loads": 2
+      },
+      {
+        "loads_before_next_shuffle": 1,
+        "first_load_pc": "0xdd0",
+        "last_load_pc": "0xdd0",
+        "shuffle_pc": "0xdf0",
+        "predicated_loads": 0
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xf00",
+        "last_load_pc": "0xf30",
+        "shuffle_pc": "0x1060",
+        "predicated_loads": 0
+      },
+      {
+        "loads_before_next_shuffle": 3,
+        "first_load_pc": "0x1090",
+        "last_load_pc": "0x10c0",
+        "shuffle_pc": "0x1100",
+        "predicated_loads": 0
+      },
+      {
+        "loads_before_next_shuffle": 1,
+        "first_load_pc": "0x17f0",
+        "last_load_pc": "0x17f0",
+        "shuffle_pc": "0x1830",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 1,
+        "first_load_pc": "0x1880",
+        "last_load_pc": "0x1880",
+        "shuffle_pc": "0x1920",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 1,
+        "first_load_pc": "0x19a0",
+        "last_load_pc": "0x19a0",
+        "shuffle_pc": "0x19e0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x1a60",
+        "last_load_pc": "0x1b20",
+        "shuffle_pc": "0x1bd0",
+        "predicated_loads": 2
+      },
+      {
+        "loads_before_next_shuffle": 1,
+        "first_load_pc": "0x2090",
+        "last_load_pc": "0x2090",
+        "shuffle_pc": "0x21c0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 1,
+        "first_load_pc": "0x2340",
+        "last_load_pc": "0x2340",
+        "shuffle_pc": "0x2370",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 3,
+        "first_load_pc": "0x2470",
+        "last_load_pc": "0x25a0",
+        "shuffle_pc": "0x26b0",
+        "predicated_loads": 3
+      },
+      {
+        "loads_before_next_shuffle": 15,
+        "first_load_pc": "0x2700",
+        "last_load_pc": "0x2ba0",
+        "shuffle_pc": "0x2d30",
+        "predicated_loads": 13
+      },
+      {
+        "loads_before_next_shuffle": 32,
+        "first_load_pc": "0x3170",
+        "last_load_pc": "0x3980",
+        "shuffle_pc": "0x3a90",
+        "predicated_loads": 16
+      },
+      {
+        "loads_before_next_shuffle": 1,
+        "first_load_pc": "0x4db0",
+        "last_load_pc": "0x4db0",
+        "shuffle_pc": "0x8550",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x8610",
+        "last_load_pc": "0x8620",
+        "shuffle_pc": "0x8690",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x8710",
+        "last_load_pc": "0x8720",
+        "shuffle_pc": "0x8790",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x8810",
+        "last_load_pc": "0x8820",
+        "shuffle_pc": "0x8890",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x8910",
+        "last_load_pc": "0x8920",
+        "shuffle_pc": "0x8990",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x8a10",
+        "last_load_pc": "0x8a20",
+        "shuffle_pc": "0x8a90",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x8b10",
+        "last_load_pc": "0x8b30",
+        "shuffle_pc": "0x8c70",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x8cf0",
+        "last_load_pc": "0x8d10",
+        "shuffle_pc": "0x8d90",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x8e10",
+        "last_load_pc": "0x8e40",
+        "shuffle_pc": "0x8f50",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x8fd0",
+        "last_load_pc": "0x91a0",
+        "shuffle_pc": "0x91c0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x9240",
+        "last_load_pc": "0x9270",
+        "shuffle_pc": "0x93b0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x9430",
+        "last_load_pc": "0x9550",
+        "shuffle_pc": "0x95d0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x9650",
+        "last_load_pc": "0x9750",
+        "shuffle_pc": "0x97f0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x9870",
+        "last_load_pc": "0x99e0",
+        "shuffle_pc": "0x9a10",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x9a90",
+        "last_load_pc": "0x9b90",
+        "shuffle_pc": "0x9c80",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x9d00",
+        "last_load_pc": "0x9df0",
+        "shuffle_pc": "0x9e90",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0x9f10",
+        "last_load_pc": "0x9f40",
+        "shuffle_pc": "0xa150",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xa1d0",
+        "last_load_pc": "0xa220",
+        "shuffle_pc": "0xa320",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xa3a0",
+        "last_load_pc": "0xa3d0",
+        "shuffle_pc": "0xa600",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xa680",
+        "last_load_pc": "0xa7d0",
+        "shuffle_pc": "0xa800",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xa880",
+        "last_load_pc": "0xa890",
+        "shuffle_pc": "0xaa50",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xaad0",
+        "last_load_pc": "0xab00",
+        "shuffle_pc": "0xac40",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xacc0",
+        "last_load_pc": "0xace0",
+        "shuffle_pc": "0xae30",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xaeb0",
+        "last_load_pc": "0xaf50",
+        "shuffle_pc": "0xb010",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xb090",
+        "last_load_pc": "0xb0b0",
+        "shuffle_pc": "0xb160",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xb1e0",
+        "last_load_pc": "0xb1f0",
+        "shuffle_pc": "0xb420",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xb4a0",
+        "last_load_pc": "0xb4b0",
+        "shuffle_pc": "0xb620",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xb6a0",
+        "last_load_pc": "0xb6c0",
+        "shuffle_pc": "0xb800",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xb880",
+        "last_load_pc": "0xb890",
+        "shuffle_pc": "0xba40",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xbac0",
+        "last_load_pc": "0xbbb0",
+        "shuffle_pc": "0xbc30",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xbcb0",
+        "last_load_pc": "0xbcc0",
+        "shuffle_pc": "0xbe00",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xbe80",
+        "last_load_pc": "0xbe90",
+        "shuffle_pc": "0xc140",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xc300",
+        "last_load_pc": "0xc360",
+        "shuffle_pc": "0xc390",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xc410",
+        "last_load_pc": "0xc420",
+        "shuffle_pc": "0xc470",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xc4f0",
+        "last_load_pc": "0xc500",
+        "shuffle_pc": "0xc550",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xc5d0",
+        "last_load_pc": "0xc5e0",
+        "shuffle_pc": "0xc630",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xc6b0",
+        "last_load_pc": "0xc6c0",
+        "shuffle_pc": "0xc710",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xc790",
+        "last_load_pc": "0xc7a0",
+        "shuffle_pc": "0xc7f0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xc870",
+        "last_load_pc": "0xc880",
+        "shuffle_pc": "0xc8d0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xc950",
+        "last_load_pc": "0xc960",
+        "shuffle_pc": "0xc9b0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xca30",
+        "last_load_pc": "0xca40",
+        "shuffle_pc": "0xcaa0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xcb20",
+        "last_load_pc": "0xcb30",
+        "shuffle_pc": "0xcb90",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xcc10",
+        "last_load_pc": "0xcc40",
+        "shuffle_pc": "0xcc90",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xcd10",
+        "last_load_pc": "0xcd30",
+        "shuffle_pc": "0xcda0",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xce20",
+        "last_load_pc": "0xcf30",
+        "shuffle_pc": "0xcf70",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xcff0",
+        "last_load_pc": "0xd090",
+        "shuffle_pc": "0xd170",
+        "predicated_loads": 1
+      },
+      {
+        "loads_before_next_shuffle": 2,
+        "first_load_pc": "0xd1f0",
+        "last_load_pc": "0xd210",
+        "shuffle_pc": "0xdaf0",
+        "predicated_loads": 1
+      }
+    ],
+    "static_LDG_NA": 188,
+    "static_SHFL_IDX": 192,
+    "static_spill_instructions": 0
+  },
+  "new_sass": {
+    "groups": [
+      {
+        "loads_before_next_shuffle": 32,
+        "first_load_pc": "0x7d0",
+        "last_load_pc": "0xa40",
+        "shuffle_pc": "0xaa0",
+        "predicated_loads": 0
+      },
+      {
+        "loads_before_next_shuffle": 16,
+        "first_load_pc": "0x3760",
+        "last_load_pc": "0x38c0",
+        "shuffle_pc": "0x3930",
+        "predicated_loads": 0
+      }
+    ],
+    "static_LDG_NA": 48,
+    "static_SHFL_IDX": 192,
+    "static_spill_instructions": 0
+  },
+  "limitations": [
+    "No GPU scheduling or runtime validation",
+    "Static LDG188->48 is not a 4x traffic reduction; logical raw reads65->64",
+    "First/steady row ownership checked for production CV_CPA=0, CV_W=16, CV_LB=32"
+  ],
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

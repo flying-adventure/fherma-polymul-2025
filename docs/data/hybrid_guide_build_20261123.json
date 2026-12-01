@@ -1,0 +1,143 @@
+{
+  "baseline_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "source_sha256": {
+    "CMakeLists.txt": "b781108fe07a41ebec6a9029c941117fec72f99b2d93694522cc05bf68c5f114",
+    "README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+    "baseline.cu": "a3731fc602acdac708c3cea45847d20fe121ea9930068858f2ff8e96637bad26",
+    "bench.cu": "ef2897a01545c3c4c1a469005700975c1693aa25ea39a55e5d1ec328d24916b1",
+    "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+    "fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+    "fixtures.bin": "7834a745fdc193fd97c020d576f1a5064b0e5c171a5b254b9086e2861803f8d8",
+    "guide.cu": "71dd4e16af5864eb92aad6d4350632c32d7756779d996b0933551fc2e33f41e2",
+    "guide.h": "fe57e7f48b2aec38f71fdf1a5c7efd5a2ddb9dd54f1db69dad53e081a0b4d89c",
+    "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457",
+    "mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "probe.h": "e05d983faae8b4a893ef84c2526aa402a28806f91b1350fc17bb572e94fde179",
+    "twiddles.bin": "f1f76ba5cc613e8fd6819996caf9e53db0cc88de492dc2194a08e0ec8712d545"
+  },
+  "source_generator_reproduces": true,
+  "all5_baseline_kernel_encodings_unchanged": true,
+  "embedded_fixture_and_twiddle_SHA256": {
+    "fixtures": "7834a745fdc193fd97c020d576f1a5064b0e5c171a5b254b9086e2861803f8d8",
+    "twiddles": "f1f76ba5cc613e8fd6819996caf9e53db0cc88de492dc2194a08e0ec8712d545"
+  },
+  "baseline_kernel_sha256": {
+    "k_crt8": "fd49b13dc0a9bda23bf6d002ea6a499e5d3dc3a1f07484d1e2385e9f9169ea4c",
+    "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+    "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+    "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+    "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+  },
+  "all_device_stack_local_zero": true,
+  "guide_PTX_has_no_FTZ_or_FMA": true,
+  "guide_math": "explicit mul.rn/add.rn/sub.rn; no FFT library",
+  "guide_registers": {
+    "pack": 16,
+    "forward_raw": 40,
+    "forward_packed": 40,
+    "middle": 40,
+    "inverse": 43
+  },
+  "guide_static_shared_bytes_excluding_driver": 8192,
+  "rounds": 32,
+  "labels": [
+    "r",
+    "q",
+    "raw",
+    "den",
+    "r2",
+    "q2",
+    "raw2",
+    "den2"
+  ],
+  "position_counts": [
+    [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  ],
+  "uniform_baseline_warm_batches_per_sample": 8,
+  "idle_gap_ms": 82,
+  "knockout_is_incorrect_diagnostic_only": true,
+  "normal_cases_use_unchanged_baseline": true,
+  "packed_guide_reuses_one_input_pair_extraction_cost_excluded": true,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "queued": false
+}

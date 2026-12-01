@@ -1,0 +1,15 @@
+{
+  "label": "bench-eight-digit",
+  "commit": "0c4a93b2aa3b1edc804461234b8ba3f019def229",
+  "candidate_commit": "f25fad608edb6922bee28e6e810952e5d40559f5",
+  "seeds": 3,
+  "queued_at": "2026-11-23T19:53:56+09:00",
+  "mine_remote_commits_verified": true,
+  "existing_runner_pid": 28328,
+  "registered_on_leaderboard": false,
+  "status": "finished",
+  "job_id": "6b041b7c539d634995c25e38",
+  "run_id": "6b041ecf539d634995c2f013",
+  "finished_at": "2026-11-23T11:13:46.359Z",
+  "result": "correctness pass; speed rejected"
+}

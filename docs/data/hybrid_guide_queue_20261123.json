@@ -1,0 +1,11 @@
+{
+  "label": "bench-hybrid-guide",
+  "commit": "cf7a9c4fe00060bc86130d23eca9c76cb16fc724",
+  "branch": "bench-hybrid-guide",
+  "seeds": 3,
+  "queued_at": "2026-11-23T17:32:12.900745+09:00",
+  "remote_commit_verified": true,
+  "duplicate_checked": true,
+  "runner_existing": true,
+  "adopted": false
+}

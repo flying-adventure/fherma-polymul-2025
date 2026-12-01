@@ -1,0 +1,148 @@
+{
+  "id": "6b02a7e0539d6349958fdc96",
+  "status": "finished",
+  "cases": 3,
+  "passed": 2,
+  "points": [
+    {
+      "point": "B128-N65536-W1747",
+      "seeds": 3,
+      "passed": 2,
+      "unjudged": 0,
+      "lost": 1,
+      "seconds": {
+        "min": 0.011136358,
+        "median": 0.011146029500000001,
+        "mean": 0.011146029500000001,
+        "max": 0.011155701
+      },
+      "memory_mb": {
+        "min": 19653.6,
+        "median": 19653.6,
+        "max": 19653.6
+      },
+      "metrics": {
+        "gpu_mem_mb": {
+          "min": 22381,
+          "max": 22381
+        },
+        "gpu_power_w": {
+          "min": 475.4,
+          "max": 475.4
+        },
+        "gpu_util_pct": {
+          "min": 100,
+          "max": 100
+        },
+        "gpu_mem_util_pct": {
+          "min": 38,
+          "max": 38
+        },
+        "gpu_sm_clock_mhz": {
+          "min": 2430,
+          "max": 2430
+        },
+        "gpu_mem_clock_mhz": {
+          "min": 12481,
+          "max": 12481
+        },
+        "gpu_temp_c": {
+          "min": 63,
+          "max": 63
+        }
+      },
+      "stages": {
+        "h2d_s": {
+          "median": 0.08238310700000001,
+          "total": 0.16476621400000002
+        },
+        "d2h_s": {
+          "median": 0.0694308765,
+          "total": 0.138861753
+        }
+      },
+      "cases": [
+        {
+          "seed": 0,
+          "status": "crashed",
+          "seconds": null,
+          "memory_mb": 19653.6,
+          "passed": false,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": null,
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": "fherma_d2h: U r=11223 l=11221 r2=11230 l2=11235 n=96 c=0/0",
+          "output_sha": null
+        },
+        {
+          "seed": 1,
+          "status": "ok",
+          "seconds": 0.011136358,
+          "memory_mb": 19653.6,
+          "passed": true,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": {
+            "h2d_s": 0.083087564,
+            "d2h_s": 0.069811867
+          },
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": null,
+          "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+        },
+        {
+          "seed": 2,
+          "status": "ok",
+          "seconds": 0.011155701,
+          "memory_mb": 19653.6,
+          "passed": true,
+          "encoding_s": null,
+          "encrypt_s": null,
+          "decrypt_s": null,
+          "decoding_s": null,
+          "stages": {
+            "h2d_s": 0.08167865,
+            "d2h_s": 0.069049886
+          },
+          "result_level": null,
+          "ciphertexts_in": null,
+          "ciphertexts_out": null,
+          "note": null,
+          "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-22T08:29:21.246Z",
+  "finished_at": "2026-11-22T08:33:56.024Z",
+  "analysis": {
+    "commit": "332364100697cd8830a4d0817f518adea7ebca18",
+    "baseline_commit": "dec99526c10fa2d1d3d37480d68f3da74663dbdd",
+    "burst_us": {
+      "r": 11223,
+      "l": 11221,
+      "r2": 11230,
+      "l2": 11235
+    },
+    "n": 96,
+    "different_words": [
+      0,
+      0
+    ],
+    "duplicate_noise_us": 14,
+    "strict_threshold_us": 11209,
+    "candidate_max_us": 11235,
+    "speed_gate_passed": false,
+    "decision": "reject LTO; no edge or scored follow-up",
+    "baseline_correction": "This LTO experiment uses dec9952, not D1a. Prior latest-state summaries grouped it incorrectly."
+  }
+}

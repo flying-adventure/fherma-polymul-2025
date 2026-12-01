@@ -1,0 +1,196 @@
+{
+  "sources": {
+    "r": {
+      "ref": "01e50ca9970ea92d95744abe9e55d7c23ed8b79a",
+      "source_sha256": "b91bf7d8a59fbeef2cc6375fb4e7f0419c5b4d40fff161f529d25224277a9022"
+    },
+    "p": {
+      "ref": "75bff28abe919ab242a4ff01e9767724b9355773",
+      "source_sha256": "ea5c720b90134ce513150c74454c522d45cb133b8a866c61f86655362f8fd32b"
+    },
+    "d": {
+      "ref": "9bdfd20c1dc82853533563b08b8d03abc9eebb8d",
+      "source_sha256": "1fe2982a94b20b04224d71757420453ef08a4bd0b816ecdd58f78342abcdf216"
+    }
+  },
+  "native_ptx_cmake_link": true,
+  "gpu5_exact_narrowv": true,
+  "gpu_kernel_hashes": {
+    "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+    "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+    "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+    "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+    "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+  },
+  "resources": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n",
+  "all_gpu_stack_local_zero": true,
+  "cpu_normalized_functions": [
+    {
+      "variant": "r",
+      "function": "cpumul::(anonymous namespace)::ntt_fwd(unsigned long*, cpumul::(anonymous namespace)::PrimeTab const&, int, int)",
+      "normalized_instruction_count": 349,
+      "normalized_sha256": "26991658be83d3d287f7ab8e32d447cd98832817fc878a3890c6e7dd4f1d3759"
+    },
+    {
+      "variant": "r",
+      "function": "cpumul::(anonymous namespace)::ntt_inv(unsigned long*, cpumul::(anonymous namespace)::PrimeTab const&, int, int)",
+      "normalized_instruction_count": 337,
+      "normalized_sha256": "a6098626e6645dbe2b49837a8fe22217aa7e2371a80a26572491ce50764a38b1"
+    },
+    {
+      "variant": "r",
+      "function": "cpumul::(anonymous namespace)::task_crt(cpumul::Engine*, int, unsigned int*, int, int)",
+      "normalized_instruction_count": 992,
+      "normalized_sha256": "6d656cfb9a23ec74b711b6ecb5c98b557e89f77ef41e76dbcf4892ebe74eafcc"
+    },
+    {
+      "variant": "r",
+      "function": "cpumul::(anonymous namespace)::task_crt(cpumul::Engine*, int, unsigned int*, int, int) [clone .constprop.0]",
+      "normalized_instruction_count": 992,
+      "normalized_sha256": "cf058a74dee7034a0b7978c5c3bfdd2d8dbc0a3374fc29b344c55426775ce418"
+    },
+    {
+      "variant": "r",
+      "function": "cpumul::(anonymous namespace)::task_pw(cpumul::Engine*, int, int, int, int)",
+      "normalized_instruction_count": 514,
+      "normalized_sha256": "ba1637a20aeb07c9bdc7a8d88713e653a63046f6b9671b42ea60684cc7c0d41c"
+    },
+    {
+      "variant": "r",
+      "function": "cpumul::(anonymous namespace)::task_pw(cpumul::Engine*, int, int, int, int) [clone .constprop.0]",
+      "normalized_instruction_count": 514,
+      "normalized_sha256": "07ed786e96f1c0590aa57af4600b702c19f3139aca6c259c015d3412b8f1dc84"
+    },
+    {
+      "variant": "r",
+      "function": "cpumul::(anonymous namespace)::worker(cpumul::Engine*)",
+      "normalized_instruction_count": 438,
+      "normalized_sha256": "627f9bb82d751adae1087f7988e4a2ea68b9cd6ced23bd643bbbfeea807c1bf5"
+    },
+    {
+      "variant": "r",
+      "function": "cpumul::(anonymous namespace)::worker(cpumul::Engine*) [clone .cold]",
+      "normalized_instruction_count": 19,
+      "normalized_sha256": "cceff39bbf737571f61ef693a6c544d09fd3f8ab25c03982f4505bda04d909db"
+    },
+    {
+      "variant": "p",
+      "function": "cpumul::(anonymous namespace)::ntt_fwd(unsigned long*, cpumul::(anonymous namespace)::PrimeTab const&, int, int)",
+      "normalized_instruction_count": 349,
+      "normalized_sha256": "26991658be83d3d287f7ab8e32d447cd98832817fc878a3890c6e7dd4f1d3759"
+    },
+    {
+      "variant": "p",
+      "function": "cpumul::(anonymous namespace)::ntt_inv(unsigned long*, cpumul::(anonymous namespace)::PrimeTab const&, int, int)",
+      "normalized_instruction_count": 337,
+      "normalized_sha256": "a6098626e6645dbe2b49837a8fe22217aa7e2371a80a26572491ce50764a38b1"
+    },
+    {
+      "variant": "p",
+      "function": "cpumul::(anonymous namespace)::task_crt(cpumul::Engine*, int, unsigned int*, int, int)",
+      "normalized_instruction_count": 993,
+      "normalized_sha256": "7e8dcb886a0a2a227666a2b35546640120a2c6254e746656999bc8867d9653f4"
+    },
+    {
+      "variant": "p",
+      "function": "cpumul::(anonymous namespace)::task_crt(cpumul::Engine*, int, unsigned int*, int, int) [clone .constprop.0]",
+      "normalized_instruction_count": 993,
+      "normalized_sha256": "82e01d20e6e0bb77d72b3f80998814b30ff1e95e7405eb9fdac56f1c02888aad"
+    },
+    {
+      "variant": "p",
+      "function": "cpumul::(anonymous namespace)::task_pw(cpumul::Engine*, int, int, int, int)",
+      "normalized_instruction_count": 515,
+      "normalized_sha256": "0d613312b929a12b50c5fa8a9adbff0a28dd884377dc2ad8bfb8e29afdbc0287"
+    },
+    {
+      "variant": "p",
+      "function": "cpumul::(anonymous namespace)::task_pw(cpumul::Engine*, int, int, int, int) [clone .constprop.0]",
+      "normalized_instruction_count": 515,
+      "normalized_sha256": "38e02f488dcb7fe139e44f8a775b7d57d87559876814b3fd04c0e4d5d24b03de"
+    },
+    {
+      "variant": "p",
+      "function": "cpumul::(anonymous namespace)::worker(cpumul::Engine*)",
+      "normalized_instruction_count": 436,
+      "normalized_sha256": "a5285bda67e582fe105ed2a6b7364933515d58812729a48784e81a0bc4fff7a0"
+    },
+    {
+      "variant": "p",
+      "function": "cpumul::(anonymous namespace)::worker(cpumul::Engine*) [clone .cold]",
+      "normalized_instruction_count": 19,
+      "normalized_sha256": "cceff39bbf737571f61ef693a6c544d09fd3f8ab25c03982f4505bda04d909db"
+    },
+    {
+      "variant": "d",
+      "function": "cpumul::(anonymous namespace)::ntt_fwd(unsigned long*, cpumul::(anonymous namespace)::PrimeTab const&, int, int)",
+      "normalized_instruction_count": 349,
+      "normalized_sha256": "76bc88f4ddfb26d21b95a85d0fe904020f5f10912f933b6c3c50bb9acd465dbf"
+    },
+    {
+      "variant": "d",
+      "function": "cpumul::(anonymous namespace)::ntt_inv(unsigned long*, cpumul::(anonymous namespace)::PrimeTab const&, int, int)",
+      "normalized_instruction_count": 337,
+      "normalized_sha256": "558a768be32f98eafa7a94cd5b53be7c9665c345f7944055fcce445864709838"
+    },
+    {
+      "variant": "d",
+      "function": "cpumul::(anonymous namespace)::task_crt(cpumul::Engine*, int, unsigned int*, int, int)",
+      "normalized_instruction_count": 990,
+      "normalized_sha256": "932f68f329e5eec209989d0afdd440402018efd7435d72cdce02248fcb7db4a5"
+    },
+    {
+      "variant": "d",
+      "function": "cpumul::(anonymous namespace)::task_crt(cpumul::Engine*, int, unsigned int*, int, int) [clone .constprop.0]",
+      "normalized_instruction_count": 990,
+      "normalized_sha256": "0018a1525c6115a151e30429911ebeb34d5f6cb904755ca031f0412ba50aae0b"
+    },
+    {
+      "variant": "d",
+      "function": "cpumul::(anonymous namespace)::task_pw(cpumul::Engine*, int, int, int, int)",
+      "normalized_instruction_count": 602,
+      "normalized_sha256": "518e9323aa3b26bdfce27f0d27136b67e1d571815fcfe1699cb5b4db19dc1da9"
+    },
+    {
+      "variant": "d",
+      "function": "cpumul::(anonymous namespace)::worker(cpumul::Engine*)",
+      "normalized_instruction_count": 453,
+      "normalized_sha256": "325b4009962d21925436ce35cfbe377789ba03f0694cfca3783a0f33bc7d2d89"
+    },
+    {
+      "variant": "d",
+      "function": "cpumul::(anonymous namespace)::worker(cpumul::Engine*) [clone .cold]",
+      "normalized_instruction_count": 19,
+      "normalized_sha256": "cceff39bbf737571f61ef693a6c544d09fd3f8ab25c03982f4505bda04d909db"
+    }
+  ],
+  "cpu_normalization_scope": "namespace names, absolute branch addresses, comments/relocations and alignment nops removed; not entire CPU object equality",
+  "small_probe_test": {
+    "log_n": 4,
+    "threads": 2,
+    "rounds": 3,
+    "asan_ubsan": true,
+    "leak_detection_disabled_under_qemu": true,
+    "reference": "3 products a*1=a",
+    "call_selection": true,
+    "gpu_mismatch_mutation_detected": true,
+    "all36_schedule_positions_balanced": true,
+    "forward_reverse_18_each": true
+  },
+  "server_defaults": {
+    "log_n": 16,
+    "threads_per_engine": 23,
+    "rounds": 36,
+    "variants": 3,
+    "duplicate_observations": 6,
+    "product_counts": [
+      1,
+      2,
+      3
+    ]
+  },
+  "native_speed_verified": false,
+  "queued": true,
+  "bench_commit": "5fa3f60c805b4eb378986d411e94d383e7a2a348",
+  "queue_basis": "AMX native correctness but rejected speed; 2-product baseline remains above 10.5ms; prior memory profile and validated CPU candidates"
+}

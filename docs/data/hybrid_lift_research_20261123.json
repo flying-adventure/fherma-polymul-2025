@@ -1,0 +1,70 @@
+{
+  "session_id": "atXRRodxYYvVPSD8",
+  "status": "completed",
+  "started_followup_at": "2026-11-23T16:18:00+09:00",
+  "updated_at": "2026-11-23T18:19:45.633913+09:00",
+  "scope": "Focused primary-source error audit completed; corrected frozen real-operator rho3u certificate and exact half-length packing audited; no GPU accuracy or speed certified",
+  "entry_paper": "https://eprint.iacr.org/2021/480",
+  "latest_exact_evidence": "docs/data/hybrid_lift_bounds_20261123.json",
+  "reports_directory": "/tmp/fherma-hybrid-lift-research-20261123",
+  "do_not_repeat_prior_catalog": true,
+  "reports": [
+    {
+      "path": "/tmp/fherma-hybrid-lift-research-20261123/d51164c4fe4859b5afbc93944dbeca1d8efc2963dc92eb8779230ec3deba1468.md",
+      "sha256": "d51164c4fe4859b5afbc93944dbeca1d8efc2963dc92eb8779230ec3deba1468",
+      "status": "corrected main audit"
+    },
+    {
+      "path": "/tmp/fherma-hybrid-lift-research-20261123/3ab5c63b1d332741dbcce08818dca5474104c39b8f5c817fac58f92a2c18db85.md",
+      "sha256": "3ab5c63b1d332741dbcce08818dca5474104c39b8f5c817fac58f92a2c18db85",
+      "status": "half-length addendum"
+    },
+    {
+      "path": "/tmp/fherma-hybrid-lift-research-20261123/c4aeace23f0429bb640655e1b860f917daf5fcd7a1a89e0066b8f53f53dad982.md",
+      "sha256": "c4aeace23f0429bb640655e1b860f917daf5fcd7a1a89e0066b8f53f53dad982",
+      "status": "mixed integer/complex slots algebra and scaling audit; implementation pending"
+    },
+    {
+      "path": "docs/data/eight_digit_audit_20261123.md",
+      "sha256": "f85a9f4593160ba5c5c841751bf0bbf0deeab579dd8f48fdad9bee692fd8270f",
+      "status": "eight weighted digits/16 primes exact algebra and all-input CRT margin; prefix flag-column clarification documented by implementation model"
+    }
+  ],
+  "sources_read": [
+    {
+      "url": "https://www.daemonology.net/papers/fft.pdf",
+      "sections": "Sections4-6; Theorems5.1 and6.1"
+    },
+    {
+      "url": "https://www.daemonology.net/papers/complexmultiply.pdf",
+      "sections": "Section1 Theorem1 and Section2"
+    },
+    {
+      "url": "https://dl.acm.org/doi/fullHtml/10.1145/3368619",
+      "sections": "Sections2.1-2.2,3.1-3.2; Equation9; Theorems3.3-3.4"
+    },
+    {
+      "url": "https://crypto.fit.cvut.cz/sites/default/files/publications/fulltexts/ffnt.pdf",
+      "sections": "Definition1, Equations8-10, Theorem1, Algorithm1, Sections3-5, AppendixA; use exact algebra, not neglected-second-order estimates"
+    },
+    {
+      "url": "https://doi.org/10.1090/S0025-5718-1994-1185244-1",
+      "sections": "Section4 Equation4.7; Section11 item5; modular side-information prior art"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.8.1/floating-point/index.html",
+      "sections": "IEEE rounding and gradual underflow conditions; no assumption that transcendentals are correctly rounded"
+    }
+  ],
+  "superseded_claims": [
+    "rho9u/4 used as frozen real-operator bound; replaced by conservative rho3u",
+    "0.22 guide/M and13.1million full-length error bound; superseded by14.833million",
+    "three-byte correction required; exact rank range fits two biased bytes"
+  ],
+  "current_evidence": [
+    "docs/data/hybrid_lift_certificate_20261123.json",
+    "docs/data/hybrid_lift_numeric_20261123.json",
+    "docs/data/hybrid_twiddles_20261123.json",
+    "docs/data/hybrid_digit_packing_20261123.json"
+  ]
+}

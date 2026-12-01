@@ -1,0 +1,476 @@
+{
+  "reviewed_at": "2026-11-23T22:08:37.461311+09:00",
+  "scope": "static source, hash, machine-code, sequence and memory audit; not GPU execution",
+  "artifact": "/tmp/fherma-crt-reuse-p7-bench-20261123",
+  "baseline_commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+  "candidate_commit": "3a2b9773aafb0193922e63b65d0ad13fd4b59c48",
+  "candidate_source_sha256": "8ed6993a984e9b02aeed6faa23600e485505afe5435349c36bbeeeafc0e01ad3",
+  "bench_commit": null,
+  "source_hashes": {
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.inc": "59a8fbb7d9162e6e7e9ea9d5a2ef8f7bcdb1127778bbd29c7c37199a46021060",
+    "v_3a2b9773aafb0193922e63b65d0ad13fd4b59c48.cu": "92927a84415f8a3d0a63ce3e58334560526a2d432668826619c2cf1eaa6db8c7",
+    "CMakeLists.txt": "9411caab431d805f32157c649bf7008e198a9987b669efa5b76d438e6b17722f",
+    "fherma.toml": "6f789e51db28826419033c4f0d3b36ecf648bdad084811a80d719f135d2260dc",
+    "fherma.h": "d2627f8a995dd8197fe8d10f72b0554b2ccfcee8883f79929e9b58e458227362",
+    "v_3a2b9773aafb0193922e63b65d0ad13fd4b59c48.inc": "1a9733478ffdded782226b8ce82b0f38aa9a8295db719b67eb7e6066c6554758",
+    "mode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "README.md": "270e7b7ad8eb6bf82edfb6506a4b1aa64f081ff2941766c842a69fb110174b56",
+    "solve.cu": "514d927257c089e6577a18474eab998addb9299ca62905886da06865ca64febb",
+    "v_07df798f15e4f64431f964e65b5b5a370c061d68.cu": "eb17b8a9c728c3a309bf0af731b67833eea540f5e2da37dc2ae113e7878e0fe0",
+    "main.cpp": "ecebb1ee8ade2da7ad0452f688b7c8ef56f416ea0e1aaff3e4a1f9e260a77457"
+  },
+  "linked_solution_sha256": "a08a304c0e3b6d0c7b1d571065184c414d159439f68256cdaaf960293a4fd02c",
+  "generator_sha256": "c289c5873793e20d66bf585c2da9353c9c0b57bae0aedd79a35487b72eea8419",
+  "builder_report_sha256": "15aa630e65cbd483f1211771ca1aff87bc3a4ae56e9cb7ef7d8ba6e45fb335ac",
+  "ten_native_kernel_hashes": {
+    "3a2b9773aafb0193922e63b65d0ad13fd4b59c48/k_crt8": "2230049e8d339f55e0566968b3ef557a1aa6037b6facde68e8bdb011723c07c3",
+    "3a2b9773aafb0193922e63b65d0ad13fd4b59c48/k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+    "3a2b9773aafb0193922e63b65d0ad13fd4b59c48/k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+    "3a2b9773aafb0193922e63b65d0ad13fd4b59c48/k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+    "3a2b9773aafb0193922e63b65d0ad13fd4b59c48/k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+    "07df798f15e4f64431f964e65b5b5a370c061d68/k_crt8": "fd49b13dc0a9bda23bf6d002ea6a499e5d3dc3a1f07484d1e2385e9f9169ea4c",
+    "07df798f15e4f64431f964e65b5b5a370c061d68/k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+    "07df798f15e4f64431f964e65b5b5a370c061d68/k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+    "07df798f15e4f64431f964e65b5b5a370c061d68/k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+    "07df798f15e4f64431f964e65b5b5a370c061d68/k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+  },
+  "native_kernels_identical_to_standalone": 10,
+  "harness_files_unchanged": [
+    "main.cpp",
+    "fherma.h",
+    "fherma.toml",
+    "mode.txt"
+  ],
+  "graph_run_h2d_d2h_free_source_unchanged": true,
+  "oracle_helpers_match_pinned_prior_benchmark": true,
+  "oracle_helpers_sha256": "668a9677e584b724660a49ef11bf3a9dd4b6295ebefb458c3020a650d1ef6887",
+  "rounds": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "position_counts": [
+    [
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12
+    ]
+  ],
+  "forward_rounds": 24,
+  "reverse_rounds": 24,
+  "adjacent_probe_counts": [
+    [
+      5,
+      18,
+      6,
+      18
+    ],
+    [
+      18,
+      6,
+      18,
+      6
+    ],
+    [
+      6,
+      18,
+      6,
+      18
+    ],
+    [
+      18,
+      6,
+      18,
+      6
+    ]
+  ],
+  "warm_batches_per_sample": 8,
+  "samples_per_instance": 48,
+  "total_timed_samples": 192,
+  "total_warm_plus_measured_batches": 1728,
+  "budget_seconds": 120,
+  "budget_scope": "measure() only, full round boundary; ERR replaces all partial data",
+  "median_rule": "upper middle element of 48, index24",
+  "known_device_bytes": 22846443008,
+  "required_free_device_bytes": 23920184832,
+  "known_device_GiB": 21.277408123016357,
+  "probe_host_pinned_bytes": 268435456,
+  "edge_known_host_bytes": 28835840,
+  "head": 1,
+  "tail": 1,
+  "crt8_default_grid_at_188SM": 272,
+  "post_burst_comparisons": 3,
+  "edge_patterns": 6,
+  "edge_instances": 2,
+  "oracle_patterns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "oracle_products": [
+    0,
+    1,
+    64,
+    127
+  ],
+  "success_note_with_9digit_times_characters": 92,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "server_submitted_by_reviewer": false,
+  "adopted": false,
+  "verdict": "PASS_LOCAL_BENCH_REVIEW_GPU_GATE_REQUIRED",
+  "blocking_findings": [],
+  "edge_auxiliary_device_bytes": 228,
+  "native_sm120a_and_compute120_PTX_verified": true,
+  "all_native_resource_entries_stack_local_zero": true,
+  "PTX_local_declarations": false,
+  "success_acceptance_conditions": [
+    "ERR가 없어야 한다.",
+    "ED e=0 o=0/0 p6 이어야 한다.",
+    "각라벨48표본이며 note n=48 이어야 한다.",
+    "c=0/0/0 이어야 한다. 최종 대조 함수는 오류수를 기록하지만 직접 throw하지 않는다.",
+    "의도된 note 예외 한 건과 나머지 일반 두 시드의 정답·기준 SHA를 별도로 확인한다.",
+    "eta=max(abs(r-r2),abs(p-p2)); P7 두 값이 기준 두 값보다 eta를 넘어 낮을 때만 속도 이득 후보로 판정한다."
+  ],
+  "nonblocking_findings": [
+    {
+      "id": "P7-BENCH-1",
+      "file": "/tmp/fherma-crt-reuse-p7-bench-20261123/src/solve.cu",
+      "lines": [
+        133,
+        134,
+        155,
+        168,
+        173,
+        178,
+        221,
+        392,
+        425
+      ],
+      "finding": "임시 hp/dp 및 edge/compare CUDA 할당은 RAII가 아니다. 정상 경로와 burst 예산 초과 경로는 hp/dp를 해제하지만, I.run 또는 중간 CUDA 오류 예외 경로에서는 일부 임시 할당이 프로세스 종료까지 남을 수 있다.",
+      "impact": "해당 경로는 ERR로 기록되어 유효한 속도 결과가 되지 않으며, 생성 완료된 네 State의 해제는 catch 뒤 실행한다. 성공 측정의 차단 결함으로 보지 않는다.",
+      "fix_requested": false
+    }
+  ],
+  "manual_contracts": {
+    "private_state_buffers_and_graphs": "각 init의 new State{}, cudaMalloc, cudaStream, graph exec이며 그래프에 해당 State 주소가 들어간다.",
+    "constant_symbols": "R/P7는 별도 CUDA단위 namespace. 같은 판 두 State는 같은 pt의 같은 불변 상수만 공유.",
+    "no_async_warm_or_spare_threads_during_bench": "FHERMA_WARM=0, FHERMA_BENCH=1로 pinned/spare 할당을 제외하며 spare.empty이면 스레드 미생성.",
+    "input_ownership": "bench init은 Point만 받고 실제 Inputs를 받지 않는다. 실제 h2d/run/d2h는 P7로 전달하며 main.cpp는 기준과 같다.",
+    "ordinary_init_delta": "inc는 벤치용 할당조건·가짜입력초기화·L2설정 실패처리 변경을 포함한다. 실제 graph/h2d/run/d2h/free 본문은 기준 후보와 같고 입력전송이 전체실입력을 덮어쓴다.",
+    "cleanup_normal": "edge 보조메모리, probe hp/dp, 출력대조counter, 네 State를 해제한 뒤 일반 P7를 새로 초기화한다.",
+    "sample_balance_scope": "위치별/정역방향 균등이며 모든 인접순서 조합이 균등한 설계라고 주장하지 않는다. 각 표본 전에 자기8배치로 예열한다."
+  },
+  "limitations": [
+    "로컬 GPU가 없어 GPU 정답·속도·실제 주소분리 및 peak메모리를 실행관측하지 않았다.",
+    "48표본 순서·할당·커널동일성은 실제 소스/산출물로 검토했다. CUDA oracle helper는 고정기존 비교판과 텍스트동일성을 확인했으며 독립 GPU 실행으로 세지 않는다.",
+    "120초는 burst 함수 내부 예산이다. 초기화/극단정답검사 전체의 서버 wall timeout은 공개근거가 없다.",
+    "21.277408GiB는 알려진 장치할당 장부다. 실제 free VRAM에 1GiB를 더 요구하나 실제 GPU peak 관측값은 아니다.",
+    "앞뒤 인스턴스 모든 쌍이 같은 빈도인 완전 균형 설계는 아니다. 48회 위치 균등/정역24회, 자기8배치 예열/82ms휴지로 정한 조건에서 비교한다."
+  ]
+}

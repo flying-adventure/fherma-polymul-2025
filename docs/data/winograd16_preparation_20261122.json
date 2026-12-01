@@ -1,0 +1,124 @@
+{
+  "sources": {
+    "generate.py": "75047d7f72ec0a7d206bdecd9c8ade988909ec76a1dffdb2f445e6cebd75ceaa",
+    "generated.h": "09030f240b62925a3b07e0cbe6473524e16ab0abca3325920e33106f21b3a586",
+    "host_test.cpp": "5c79636966810f74deb7093590ed0c08f8e6fe9ec50934cbbef0d2c92623f7aa",
+    "probe.cu": "09646e3b998738bbc2e3310b807098931fe7d000cd96e76a2c2b7f89e7ab8207"
+  },
+  "generator_reproduces": true,
+  "built_source_matches": true,
+  "host_dump_sha256": "6e5f10324269455ded6158c5fd91883c3263f554e068b42361a8b3f35ab64618",
+  "host_test": {
+    "actual_generated_CXX": true,
+    "asan_ubsan": true,
+    "scalar_weighted_output_comparisons": 126976,
+    "cyclic_root_directions": 2,
+    "whole_forward_negacyclic_output_comparisons": 2039552,
+    "whole_NTT_sizes_per_prime": [
+      256,
+      65536
+    ],
+    "primes": 31,
+    "oracle": "dense weighted16-point sum;separate twist plus ordinary normalized radix2 for whole NTT",
+    "incorrect_phi13_detected_fields": 31,
+    "input_bound": "<4p",
+    "output_bound": "<4p",
+    "log": "weighted outputs=126976 full NTT outputs=2039552 primes=31 directions=2 phi13_mutants=31;all pass\n"
+  },
+  "field_operation_counts": {
+    "weighted_Winograd16": {
+      "multiply": 28,
+      "add_sub": 74,
+      "reduce2": 50
+    },
+    "merged_radix2_four_stages": {
+      "multiply": 32,
+      "add_sub": 64,
+      "reduce2": 32
+    },
+    "input_bound": "<4p,p<2^30",
+    "output_bound": "<4p",
+    "scope": "scalar field graph;not generated GPU instructions,shuffle or whole NTT performance"
+  },
+  "gpu_compile": {
+    "native_sm120a_and_compute120_PTX": true,
+    "object_not_operating_link": true,
+    "all_stack_local_zero": true,
+    "registers": {
+      "radix2": 62,
+      "Winograd16": 72
+    },
+    "code": {
+      "radix2": {
+        "instructions_with_padding": 336,
+        "instructions_without_NOP": 323,
+        "opcodes": {
+          "LDC": 2,
+          "S2R": 1,
+          "S2UR": 1,
+          "LDCU.64": 3,
+          "HFMA2": 1,
+          "LDCU": 2,
+          "LDC.64": 1,
+          "IMAD.WIDE.U32": 2,
+          "SHF.L.U64.HI": 2,
+          "IMAD.SHL.U32": 2,
+          "IADD.64": 32,
+          "LDG.E": 16,
+          "LDG.E.64": 15,
+          "UIADD3": 1,
+          "IADD3": 96,
+          "VIMNMX.U32": 32,
+          "IMAD.HI.U32": 32,
+          "IMAD": 64,
+          "STG.E": 16,
+          "EXIT": 1,
+          "BRA": 1,
+          "NOP": 13
+        },
+        "encoding_sha256": "8ab218ca538ac77d7abf4029bcc7e968aa7003df724668d16e85628617f5b289"
+      },
+      "Winograd16": {
+        "instructions_with_padding": 376,
+        "instructions_without_NOP": 367,
+        "opcodes": {
+          "LDC": 2,
+          "S2R": 1,
+          "S2UR": 1,
+          "LDCU.64": 3,
+          "HFMA2": 1,
+          "LDC.64": 2,
+          "LDCU": 2,
+          "IMAD.WIDE.U32": 2,
+          "SHF.L.U64.HI": 2,
+          "IMAD.SHL.U32": 2,
+          "IADD.64": 32,
+          "LDG.E": 16,
+          "LDG.E.64": 24,
+          "UIADD3": 1,
+          "IADD3": 124,
+          "IMAD.HI.U32": 28,
+          "IMAD": 56,
+          "VIMNMX.U32": 50,
+          "STG.E": 16,
+          "EXIT": 1,
+          "BRA": 1,
+          "NOP": 9
+        },
+        "encoding_sha256": "b677b8878f750be78a6c8549ba3de4e3461b89a137f83fccc76fe421961c7e89"
+      }
+    }
+  },
+  "scope": "weighted scalar16-point CUDA probe;not current f2 warp/shared layout or four-digit register pressure",
+  "whole_inverse_NTT_verified": false,
+  "current_f2_integrated": false,
+  "GPU_correctness_measured": false,
+  "GPU_speed_measured": false,
+  "queued": false,
+  "sources_primary": [
+    "https://doi.org/10.3390/electronics11091342",
+    "https://mdpi-res.com/d_attachment/electronics/electronics-11-01342/article_deploy/electronics-11-01342.pdf",
+    "https://cdn.prod.website-files.com/63970f25aa7b42e284492d52/68418fe101729c59fb8cb1aa_Winograd_fft.pdf"
+  ],
+  "implementation_basis": "mathematical factorization;not copied GPL HLS implementation"
+}

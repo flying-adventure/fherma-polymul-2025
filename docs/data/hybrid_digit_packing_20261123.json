@@ -1,0 +1,64 @@
+{
+  "scope": "carry-free redundant balanced identity, exact modular packing in64 existing byte columns, and guide quantization; CPU model only",
+  "source_sha256": "f920cd9aa5928d05558b40d656d3b17155c8bd760f5994d2014451839d52260d",
+  "input_cases": 2218,
+  "prime_residue_checks": 266160,
+  "guide_quantization_checks": 8872,
+  "missing_delta_correction_mutations_detected": 32370,
+  "small_full_negacyclic_outputs": 128,
+  "layouts": [
+    {
+      "first_word": 0,
+      "first_byte_in_row": 0,
+      "input_bytes": 55,
+      "low_bit_offset": 0,
+      "digit_bits": 437
+    },
+    {
+      "first_word": 13,
+      "first_byte_in_row": 2,
+      "input_bytes": 56,
+      "low_bit_offset": 5,
+      "digit_bits": 437
+    },
+    {
+      "first_word": 27,
+      "first_byte_in_row": 1,
+      "input_bytes": 55,
+      "low_bit_offset": 2,
+      "digit_bits": 437
+    },
+    {
+      "first_word": 40,
+      "first_byte_in_row": 3,
+      "input_bytes": 56,
+      "low_bit_offset": 7,
+      "digit_bits": 436
+    }
+  ],
+  "correction_byte_columns": [
+    61,
+    62,
+    63
+  ],
+  "conversion_K_columns": 64,
+  "additional_tensor_K_tiles_required_by_this_packing": 0,
+  "input_mask_and_flag_operations_are_free": false,
+  "guide_extra_input_error_at_most": "9699327/2^437 in normalized units; separately include in certificate",
+  "raw_coefficient_bound_bits": [
+    913.2094532540726,
+    912.209453365629,
+    910.2094541093376,
+    889.5849625007212
+  ],
+  "unreduced_y_range": "0 <= y < 4p",
+  "signed_rank_conservative_interval": [
+    -18000,
+    18120
+  ],
+  "rank_bytes_with_bias32768": 2,
+  "rank_arithmetic_error_bound": 0.004541891280566651,
+  "rank_reserved_fraction": "1/64",
+  "GPU_implemented": false,
+  "GPU_speed_verified": false
+}

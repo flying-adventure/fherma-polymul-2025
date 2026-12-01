@@ -1,0 +1,15 @@
+{
+  "prepared_at": "2026-11-23 22:01 KST",
+  "candidate_commit": "3a2b9773aafb0193922e63b65d0ad13fd4b59c48",
+  "remote_branch": "mine/crt-reuse-seven-warp",
+  "remote_commit_verified": "3a2b9773aafb0193922e63b65d0ad13fd4b59c48",
+  "source_sha256": "8ed6993a984e9b02aeed6faa23600e485505afe5435349c36bbeeeafc0e01ad3",
+  "local_and_independent_review_complete": true,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "server_submitted": false,
+  "adopted": false,
+  "bench_status": "R/P7 each two duplicates,48balanced rounds,operatingHEAD1 and unchangedgrid; local preparation in progress",
+  "current_server_job": "bench-eight-input-crt/6b043757539d634995c942a1",
+  "next_existing_queued": "bench-eight-factor-stash/18ebc033adbec220a542ee8a4c08c369dfd0e194"
+}

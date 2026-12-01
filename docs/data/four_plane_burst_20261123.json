@@ -1,0 +1,162 @@
+{
+  "run": {
+    "id": "6b030678539d6349959c999f",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.019303913,
+          "median": 0.0193255195,
+          "mean": 0.0193255195,
+          "max": 0.019347126
+        },
+        "memory_mb": {
+          "min": 19674.1,
+          "median": 19674.1,
+          "max": 19674.1
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 44117,
+            "max": 44117
+          },
+          "gpu_power_w": {
+            "min": 470.1,
+            "max": 470.1
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 84,
+            "max": 84
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 67,
+            "max": 67
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08200286200000001,
+            "total": 0.16400572400000002
+          },
+          "d2h_s": {
+            "median": 0.0701838115,
+            "total": 0.140367623
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19674.1,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: E4 e=0/0/0/0/0 o=0/0/0/0/0/0 p6 U r=11093 p=11656 b=18687 c=18978 d=19388 z=19655 r2=11098 d2=19389 n=48 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.019303913,
+            "memory_mb": 19674.1,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081929182,
+              "d2h_s": 0.07029373
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.019347126,
+            "memory_mb": 19674.1,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082076542,
+              "d2h_s": 0.070073893
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T15:12:58.470Z",
+    "finished_at": "2026-11-22T15:18:35.691Z"
+  },
+  "job": "6b0304b5539d6349959c6e90",
+  "candidate_commit": "b68bf36239bdf4263ea8994bcee8e823ba013b83",
+  "benchmark_commit": "43b97ad6f6365e0e6aeba8bfd6bc9dadf4990184",
+  "label": "bench-f4",
+  "normal_case_SHA_matches_GPU_reference": true,
+  "reference_run": "6b02a312539d6349958f481c",
+  "same_burst_us": {
+    "r": 11093,
+    "p": 11656,
+    "b": 18687,
+    "c": 18978,
+    "d": 19388,
+    "z": 19655,
+    "r2": 11098,
+    "d2": 19389
+  },
+  "duplicate_noise_us": 5,
+  "buffer_plus_full_dependency_penalty_us": 7031,
+  "column_layout_over_row_us": 291,
+  "four_columns_over_one_us": [
+    410,
+    411
+  ],
+  "prefetch_off_over_on_us": [
+    266,
+    267
+  ],
+  "all_extreme_and_oracle_checks_pass": true,
+  "all8_instance_outputs_match_via7_comparisons": true,
+  "measurements_per_label": 48,
+  "decision": "reject tested A+B0+B1+T combinations;no scored6 or hybrid;extra buffer and full dependency were changed together, so 7031us cannot be assigned to one alone",
+  "family_scope": "not a proof against all buffer layouts, reuse schemes or 32-register inverse algorithms",
+  "adopted": false
+}

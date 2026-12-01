@@ -1,0 +1,58 @@
+{
+  "design": "A+B0+B1+T;conv writes A/B[j%2],f2 reads A/B and writes T,i1 reads T and writes B[j%2],CRT reads B",
+  "without_reuse_edge": {
+    "batch": 128,
+    "phase_nodes": 768,
+    "inverse_to_next_f2_full_edge": false,
+    "unordered_conflicts": 381,
+    "first_counterexample": [
+      [
+        0,
+        "f_write"
+      ],
+      [
+        1,
+        "f_write"
+      ],
+      "T"
+    ]
+  },
+  "with_reuse_edge": {
+    "batch": 128,
+    "phase_nodes": 768,
+    "inverse_to_next_f2_full_edge": true,
+    "unordered_conflicts": 0,
+    "first_counterexample": null
+  },
+  "input_output_layout_ownership": {
+    "1": {
+      "column_input_words": 65536,
+      "row_output_words": 65536,
+      "same_buffer_cross_block_words": 65280,
+      "separate_T_input_B_output_cross_buffer_alias_words": 0
+    },
+    "2": {
+      "column_input_words": 65536,
+      "row_output_words": 65536,
+      "same_buffer_cross_block_words": 65024,
+      "separate_T_input_B_output_cross_buffer_alias_words": 0
+    },
+    "4": {
+      "column_input_words": 65536,
+      "row_output_words": 65536,
+      "same_buffer_cross_block_words": 64512,
+      "separate_T_input_B_output_cross_buffer_alias_words": 0
+    },
+    "8": {
+      "column_input_words": 65536,
+      "row_output_words": 65536,
+      "same_buffer_cross_block_words": 63488,
+      "separate_T_input_B_output_cross_buffer_alias_words": 0
+    }
+  },
+  "early_B23_reads_required": false,
+  "scope": "inter-kernel phase ordering and whole-column address ownership;not hardware timing or full CUDA verification",
+  "implementation_status": "see four_plane_preparation_20261122.json",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

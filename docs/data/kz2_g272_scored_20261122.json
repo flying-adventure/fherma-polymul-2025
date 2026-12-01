@@ -1,0 +1,279 @@
+{
+  "source": "FHERMA submissions API, selected run fields only",
+  "captured_at": "2026-11-22T01:33:32.028293+00:00",
+  "runs": [
+    {
+      "label": "kz2-g272-s6",
+      "commit": "dec99526c10fa2d1d3d37480d68f3da74663dbdd",
+      "id": "6b023e28539d634995829f46",
+      "job_id": "6b023a78539d63499581ebb1",
+      "status": "finished",
+      "passed": 6,
+      "cases": 6,
+      "finished_at": "2026-11-22T01:03:22.812Z",
+      "points": [
+        {
+          "seconds": {
+            "min": 0.011091953,
+            "median": 0.011108874,
+            "mean": 0.011109854333333334,
+            "max": 0.011127856
+          },
+          "cases": [
+            {
+              "seed": 0,
+              "status": "ok",
+              "seconds": 0.011105295,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.082270964,
+                "d2h_s": 0.070493301
+              },
+              "note": null
+            },
+            {
+              "seed": 1,
+              "status": "ok",
+              "seconds": 0.011094625,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.081108893,
+                "d2h_s": 0.070465759
+              },
+              "note": null
+            },
+            {
+              "seed": 2,
+              "status": "ok",
+              "seconds": 0.011091953,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.081377774,
+                "d2h_s": 0.070875505
+              },
+              "note": null
+            },
+            {
+              "seed": 3,
+              "status": "ok",
+              "seconds": 0.011126944,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.083781845,
+                "d2h_s": 0.070013195
+              },
+              "note": null
+            },
+            {
+              "seed": 4,
+              "status": "ok",
+              "seconds": 0.011112453,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.08189814,
+                "d2h_s": 0.070244236
+              },
+              "note": null
+            },
+            {
+              "seed": 5,
+              "status": "ok",
+              "seconds": 0.011127856,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.082340932,
+                "d2h_s": 0.070501365
+              },
+              "note": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "kx2-s6",
+      "commit": "57d39154c30e3e69ca4c9fbe0efb70ea256144db",
+      "id": "6b0236c6539d634995810c67",
+      "job_id": "6b02311a539d6349957fd7b0",
+      "status": "finished",
+      "passed": 6,
+      "cases": 6,
+      "finished_at": "2026-11-22T00:32:10.647Z",
+      "points": [
+        {
+          "seconds": {
+            "min": 0.011807949,
+            "median": 0.0118186155,
+            "mean": 0.011817547666666666,
+            "max": 0.011825752
+          },
+          "cases": [
+            {
+              "seed": 0,
+              "status": "ok",
+              "seconds": 0.011825752,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.082059607,
+                "d2h_s": 0.071097239
+              },
+              "note": null
+            },
+            {
+              "seed": 1,
+              "status": "ok",
+              "seconds": 0.011807949,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.081499152,
+                "d2h_s": 0.070385945
+              },
+              "note": null
+            },
+            {
+              "seed": 2,
+              "status": "ok",
+              "seconds": 0.011824181,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.08107293,
+                "d2h_s": 0.071226783
+              },
+              "note": null
+            },
+            {
+              "seed": 3,
+              "status": "ok",
+              "seconds": 0.011818285,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.084651933,
+                "d2h_s": 0.070292018
+              },
+              "note": null
+            },
+            {
+              "seed": 4,
+              "status": "ok",
+              "seconds": 0.011818946,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.082802994,
+                "d2h_s": 0.07071347
+              },
+              "note": null
+            },
+            {
+              "seed": 5,
+              "status": "ok",
+              "seconds": 0.011810173,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.081843078,
+                "d2h_s": 0.070833245
+              },
+              "note": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ep-4",
+      "commit": "c135b4979787636bce465da0d9c314bab09eeb4a",
+      "id": "6b024531539d63499583a641",
+      "job_id": "6b0241bc539d634995831ae8",
+      "status": "finished",
+      "passed": 4,
+      "cases": 4,
+      "finished_at": "2026-11-22T01:32:08.460Z",
+      "points": [
+        {
+          "seconds": {
+            "min": 0.011162635,
+            "median": 0.0111719995,
+            "mean": 0.011175138250000001,
+            "max": 0.011193919
+          },
+          "cases": [
+            {
+              "seed": 0,
+              "status": "ok",
+              "seconds": 0.011162635,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.081421748,
+                "d2h_s": 0.070080268
+              },
+              "note": null
+            },
+            {
+              "seed": 1,
+              "status": "ok",
+              "seconds": 0.011173647,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.082021362,
+                "d2h_s": 0.071340468
+              },
+              "note": null
+            },
+            {
+              "seed": 2,
+              "status": "ok",
+              "seconds": 0.011170352,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.083278567,
+                "d2h_s": 0.069308911
+              },
+              "note": null
+            },
+            {
+              "seed": 3,
+              "status": "ok",
+              "seconds": 0.011193919,
+              "passed": true,
+              "stages": {
+                "h2d_s": 0.083204725,
+                "d2h_s": 0.071407368
+              },
+              "note": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "median_gain_ms": 0.06312550000000042,
+    "median_gain_percent": 0.5650331437984796,
+    "reference_min_minus_candidate_max_ms": 0.03477900000000041,
+    "common_seeds": [
+      {
+        "seed": 0,
+        "candidate_ms": 11.105295,
+        "reference_ms": 11.162635,
+        "gain_ms": 0.05734000000000121
+      },
+      {
+        "seed": 1,
+        "candidate_ms": 11.094625,
+        "reference_ms": 11.173647,
+        "gain_ms": 0.07902199999999977
+      },
+      {
+        "seed": 2,
+        "candidate_ms": 11.091953,
+        "reference_ms": 11.170352,
+        "gain_ms": 0.07839899999999983
+      },
+      {
+        "seed": 3,
+        "candidate_ms": 11.126944,
+        "reference_ms": 11.193919,
+        "gain_ms": 0.06697500000000037
+      }
+    ]
+  }
+}

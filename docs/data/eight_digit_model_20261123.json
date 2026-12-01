@@ -1,0 +1,274 @@
+{
+  "scope": "exact weighted8-digit/16-prime CPU model and actual constant-support count; no GPU implementation or speed claim",
+  "source_sha256": "48962ea01703b570bfae425994d7649b08231a66c099da7e8a4d663a5f8291eb",
+  "exponents": [
+    0,
+    219,
+    437,
+    656,
+    874,
+    1092,
+    1311,
+    1529,
+    1747
+  ],
+  "digit_widths": [
+    219,
+    218,
+    219,
+    218,
+    218,
+    219,
+    218,
+    218
+  ],
+  "prime_count": 16,
+  "primes": [
+    1073479681,
+    1071513601,
+    1070727169,
+    1068236801,
+    1065484289,
+    1064697857,
+    1062862849,
+    1062469633,
+    1060765697,
+    1056440321,
+    1056178177,
+    1055260673,
+    1054212097,
+    1053818881,
+    1052508161,
+    1051721729
+  ],
+  "M_bits": 479.72989006546413,
+  "coefficient_bound_bits": [
+    477.66888486256846,
+    476.7944157671889,
+    476.79441584155984,
+    475.7944159159307,
+    475.7944160150918,
+    475.20945396059585,
+    473.2094552992704,
+    454.32192809488737
+  ],
+  "max_coefficient_bound_over_M": 0.2396489953581406,
+  "FP32_rank_error_bound": 7.629398851351378e-05,
+  "remaining_half_integer_margin": 0.2602747106533459,
+  "old_four_guard_bit_test_would_reject": true,
+  "guide_FFT_required": false,
+  "input_cases": 2135,
+  "modular_packing_cases": 273280,
+  "small_full_negacyclic_outputs": 128,
+  "unreduced_HPS_rank_cases": 8248,
+  "max_observed_rank_arithmetic_error": 1.1510963475879331e-05,
+  "max_observed_rank": 47,
+  "packing": [
+    {
+      "first_word": 0,
+      "first_byte_in_row": 0,
+      "low_bit_offset": 0,
+      "raw_bytes": 28,
+      "flags": [
+        28,
+        29,
+        30
+      ],
+      "width": 219
+    },
+    {
+      "first_word": 6,
+      "first_byte_in_row": 3,
+      "low_bit_offset": 3,
+      "raw_bytes": 28,
+      "flags": [
+        0,
+        1,
+        2
+      ],
+      "width": 218
+    },
+    {
+      "first_word": 13,
+      "first_byte_in_row": 2,
+      "low_bit_offset": 5,
+      "raw_bytes": 28,
+      "flags": [
+        0,
+        1,
+        30
+      ],
+      "width": 219
+    },
+    {
+      "first_word": 20,
+      "first_byte_in_row": 2,
+      "low_bit_offset": 0,
+      "raw_bytes": 28,
+      "flags": [
+        0,
+        1,
+        30
+      ],
+      "width": 218
+    },
+    {
+      "first_word": 27,
+      "first_byte_in_row": 1,
+      "low_bit_offset": 2,
+      "raw_bytes": 28,
+      "flags": [
+        0,
+        29,
+        30
+      ],
+      "width": 218
+    },
+    {
+      "first_word": 34,
+      "first_byte_in_row": 0,
+      "low_bit_offset": 4,
+      "raw_bytes": 28,
+      "flags": [
+        28,
+        29,
+        30
+      ],
+      "width": 219
+    },
+    {
+      "first_word": 40,
+      "first_byte_in_row": 3,
+      "low_bit_offset": 7,
+      "raw_bytes": 29,
+      "flags": [
+        0,
+        1,
+        2
+      ],
+      "width": 218
+    },
+    {
+      "first_word": 47,
+      "first_byte_in_row": 3,
+      "low_bit_offset": 1,
+      "raw_bytes": 28,
+      "flags": [
+        0,
+        1,
+        2
+      ],
+      "width": 218
+    }
+  ],
+  "input_K_bytes_before_after": [
+    64,
+    32
+  ],
+  "input_conversion_MMA_count_ratio": 0.5,
+  "physical_padded_transform_channels_before_after": [
+    128,
+    128
+  ],
+  "true_f2_i1_transform_channels_before_after": [
+    124,
+    128
+  ],
+  "schoolbook_scalar_products_per_frequency_before_after": [
+    496,
+    1024
+  ],
+  "common_radix219_restoration_shifts": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    3,
+    3,
+    4
+  ],
+  "common_radix_weighted_products_checked": 8192,
+  "restoration_without_HI_cases": 47051,
+  "restoration_worst_upper_bound_in_p": 2.319042809279069,
+  "full_byte_matrix_reconstructions": 35,
+  "omitted_rank_mutants_detected": 35,
+  "CRT_baseline_exact_constants": {
+    "K_bytes": 512,
+    "K_steps": 16,
+    "n_tile_masks": [
+      4095,
+      4095,
+      3855,
+      3855,
+      3855,
+      3855,
+      65295,
+      65295,
+      61455,
+      61455,
+      61455,
+      61455,
+      61455,
+      61695,
+      61695,
+      61680,
+      61680,
+      61680,
+      61680,
+      61680,
+      65520,
+      65520,
+      4080,
+      4080,
+      4080,
+      4080,
+      4080,
+      4080
+    ],
+    "nonzero_m16n8k32_pairs_per16coefficients": 256,
+    "worst_unreduced_sum_bits": 1784,
+    "correction_Kstep_included": false,
+    "signed_q_reduction_words_sufficient": 56
+  },
+  "CRT_eight_digit_exact_constants": {
+    "K_bytes": 544,
+    "K_steps": 17,
+    "n_tile_masks": [
+      126979,
+      114691,
+      114691,
+      114703,
+      114703,
+      65551,
+      65599,
+      65599,
+      65596,
+      65596,
+      65788,
+      65776,
+      65776,
+      66544,
+      66544,
+      66496,
+      66496,
+      69568,
+      69376,
+      69376,
+      81664,
+      81664,
+      80896,
+      130048,
+      130048,
+      126976,
+      126976,
+      126976
+    ],
+    "nonzero_m16n8k32_pairs_per16coefficients": 166,
+    "worst_unreduced_sum_bits": 1784,
+    "correction_Kstep_included": true,
+    "signed_q_reduction_words_sufficient": 56
+  },
+  "GPU_implemented": false,
+  "GPU_speed_verified": false
+}

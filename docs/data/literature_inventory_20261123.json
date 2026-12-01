@@ -1,0 +1,3031 @@
+{
+  "date": "2026-11-23",
+  "documents_scanned": [
+    "docs/papers.md",
+    "docs/research_arithmetic.md",
+    "docs/research_contest_and_github.md",
+    "docs/research_exotic_arithmetic.md",
+    "docs/research_gpu_ntt_2024_2026.md",
+    "docs/research_round4.md",
+    "docs/research_round5_gpu_clock.md",
+    "docs/research_round6.md",
+    "docs/pipeline_review_20261122.md",
+    "docs/tensor_recheck_20261123.md",
+    "docs/memory_layout_20261123.md"
+  ],
+  "canonical_sources": 212,
+  "domains": {
+    "people.iiis.tsinghua.edu.cn": 1,
+    "www.acsel-lab.com": 1,
+    "www.faginfamily.net": 1,
+    "ai.rs": 1,
+    "api.semanticscholar.org": 1,
+    "arxiv.org": 34,
+    "bu-icsg.github.io": 2,
+    "cdn.prod.website-files.com": 1,
+    "cetinkayakoc.net": 1,
+    "cr.yp.to": 3,
+    "d-nb.info": 1,
+    "dam-cdn.nvd.orangelogic.com": 1,
+    "developer.download.nvidia.com": 1,
+    "developer.nvidia.com": 1,
+    "dl.acm.org": 4,
+    "docs.nvidia.com": 20,
+    "docs.rs": 1,
+    "doi.org": 21,
+    "eprint.iacr.org": 22,
+    "ethresear.ch": 1,
+    "fftw.org": 1,
+    "flintlib.org": 3,
+    "forums.developer.nvidia.com": 4,
+    "github.com": 33,
+    "gmplib.org": 1,
+    "hgpu.org": 1,
+    "igorslab.de": 2,
+    "intel.github.io": 1,
+    "junhaohuang.github.io": 1,
+    "kernel.org": 1,
+    "library.slmath.org": 1,
+    "mdpi-res.com": 1,
+    "members.loria.fr": 2,
+    "nufhe.readthedocs.io": 1,
+    "nvidia.github.io": 2,
+    "openfhe-development.readthedocs.io": 1,
+    "patents.google.com": 1,
+    "repository.tudelft.nl": 1,
+    "research.sabanciuniv.edu": 2,
+    "spiral.ece.cmu.edu": 1,
+    "thomas-plantard.github.io": 1,
+    "webusers.imj-prg.fr": 2,
+    "www.akamai.com": 1,
+    "www.cecm.sfu.ca": 1,
+    "www.computer.org": 2,
+    "www.cpsec.aist.go.jp": 1,
+    "www.fherma.io": 1,
+    "www.hwcooling.net": 1,
+    "www.igorslab.de": 1,
+    "www.intel.cn": 1,
+    "www.intel.com": 1,
+    "www.jstage.jst.go.jp": 1,
+    "www.lirmm.fr": 1,
+    "www.nvidia.com": 1,
+    "www.reed.edu": 1,
+    "www.shoup.net": 1,
+    "www.techpowerup.com": 3,
+    "www.texmacs.org": 4,
+    "www.thonking.ai": 1,
+    "www.usenix.org": 2,
+    "zenn.dev": 1,
+    "zhengfangyu.github.io": 3
+  },
+  "scope": "Bibliography inventory, including papers, code, docs and other links. Not a paper count or evidence of full-text reading. URLs with parentheses require manual review.",
+  "sources": [
+    {
+      "url": "http://people.iiis.tsinghua.edu.cn/~gaomy/pubs/pipezk.isca21.pdf",
+      "linked_urls": [
+        "http://people.iiis.tsinghua.edu.cn/~gaomy/pubs/pipezk.isca21.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 231
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "http://www.acsel-lab.com/arithmetic/arith23/data/1616a047.pdf",
+      "linked_urls": [
+        "http://www.acsel-lab.com/arithmetic/arith23/data/1616a047.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 219
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "http://www.faginfamily.net/barry/Papers/Discrete%20Weighted%20Transforms.pdf",
+      "linked_urls": [
+        "http://www.faginfamily.net/barry/Papers/Discrete%20Weighted%20Transforms.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 362
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://ai.rs/ai-developer/rtx-5090-tensor-core-unlock-blackwell",
+      "linked_urls": [
+        "https://ai.rs/ai-developer/rtx-5090-tensor-core-unlock-blackwell"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 282
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TIFS.2026.3750740",
+      "linked_urls": [
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TIFS.2026.3750740"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 256
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/0712.4046",
+      "linked_urls": [
+        "https://arxiv.org/html/0712.4046"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 292
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/0810.3203",
+      "linked_urls": [
+        "https://arxiv.org/html/0810.3203v1"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 362
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1205.2926",
+      "linked_urls": [
+        "https://arxiv.org/abs/1205.2926"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 78
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 358
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1407.3360",
+      "linked_urls": [
+        "https://arxiv.org/abs/1407.3360"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 138
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 363
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1407.3361",
+      "linked_urls": [
+        "https://arxiv.org/pdf/1407.3361"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 282
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1407.3383",
+      "linked_urls": [
+        "https://arxiv.org/abs/1407.3383",
+        "https://arxiv.org/pdf/1407.3383"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 63
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 359
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.02800",
+      "linked_urls": [
+        "https://arxiv.org/pdf/1502.02800"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 293
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.07144",
+      "linked_urls": [
+        "https://arxiv.org/pdf/1611.07144"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 285
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.05778",
+      "linked_urls": [
+        "https://arxiv.org/abs/1612.05778"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 189
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.00640",
+      "linked_urls": [
+        "https://arxiv.org/abs/1703.00640"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 286
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.03693",
+      "linked_urls": [
+        "https://arxiv.org/pdf/1712.03693"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 283
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.07932",
+      "linked_urls": [
+        "https://arxiv.org/pdf/1802.07932"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 284
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.01490",
+      "linked_urls": [
+        "https://arxiv.org/abs/1811.01490"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 201
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.11485",
+      "linked_urls": [
+        "https://arxiv.org/abs/1901.11485"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 366
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.11571",
+      "linked_urls": [
+        "https://arxiv.org/abs/2004.11571"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 63
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 360
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.01968",
+      "linked_urls": [
+        "https://arxiv.org/abs/2012.01968",
+        "https://arxiv.org/pdf/2012.01968"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 15
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 265
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.16400",
+      "linked_urls": [
+        "https://arxiv.org/pdf/2103.16400"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 299
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.08473",
+      "linked_urls": [
+        "https://arxiv.org/abs/2107.08473"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 376
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.01290",
+      "linked_urls": [
+        "https://arxiv.org/abs/2209.01290"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 97
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.14191",
+      "linked_urls": [
+        "https://arxiv.org/abs/2212.14191",
+        "https://arxiv.org/pdf/2212.14191"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 27
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 251
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.11001",
+      "linked_urls": [
+        "https://arxiv.org/abs/2309.11001"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 109
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.02741",
+      "linked_urls": [
+        "https://arxiv.org/html/2312.02741v3",
+        "https://arxiv.org/pdf/2312.02741v2"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 311
+        },
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 29
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.08608",
+      "linked_urls": [
+        "https://arxiv.org/html/2407.08608v2",
+        "https://arxiv.org/pdf/2407.08608"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 304
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 304
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.13055",
+      "linked_urls": [
+        "https://arxiv.org/abs/2407.13055",
+        "https://arxiv.org/html/2407.13055v2",
+        "https://arxiv.org/pdf/2407.13055v2"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 55
+        },
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 841
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 264
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.05934",
+      "linked_urls": [
+        "https://arxiv.org/pdf/2410.05934"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 263
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.07047",
+      "linked_urls": [
+        "https://arxiv.org/html/2501.07047v4#S4.SS1",
+        "https://arxiv.org/pdf/2501.07047"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 253
+        },
+        {
+          "file": "docs/tensor_recheck_20261123.md",
+          "line": 7
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.20075",
+      "linked_urls": [
+        "https://arxiv.org/html/2502.20075v1"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 30
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.08009",
+      "linked_urls": [
+        "https://arxiv.org/abs/2504.08009"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 157
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.04775",
+      "linked_urls": [
+        "https://arxiv.org/abs/2507.04775",
+        "https://arxiv.org/pdf/2507.04775"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 103
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 261
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.18345",
+      "linked_urls": [
+        "https://arxiv.org/abs/2512.18345",
+        "https://arxiv.org/pdf/2512.18345"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 69
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 259
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.22229",
+      "linked_urls": [
+        "https://arxiv.org/abs/2602.22229",
+        "https://arxiv.org/html/2602.22229v2",
+        "https://arxiv.org/pdf/2602.22229"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 115
+        },
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 863
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 260
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.19866",
+      "linked_urls": [
+        "https://arxiv.org/pdf/2606.19866"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 254
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.16219",
+      "linked_urls": [
+        "https://arxiv.org/html/2611.16219v1"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round6.md",
+          "line": 36
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.17042",
+      "linked_urls": [
+        "https://arxiv.org/html/2611.17042"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 277
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://bu-icsg.github.io/publications/2022/fhe_gpu_seed_2022.pdf",
+      "linked_urls": [
+        "https://bu-icsg.github.io/publications/2022/fhe_gpu_seed_2022.pdf#page=4"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/pipeline_review_20261122.md",
+          "line": 80
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://bu-icsg.github.io/publications/2023/livesay_micro_2023.pdf",
+      "linked_urls": [
+        "https://bu-icsg.github.io/publications/2023/livesay_micro_2023.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 803
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/63970f25aa7b42e284492d52/68418fe101729c59fb8cb1aa_Winograd_fft.pdf",
+      "linked_urls": [
+        "https://cdn.prod.website-files.com/63970f25aa7b42e284492d52/68418fe101729c59fb8cb1aa_Winograd_fft.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 213
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://cetinkayakoc.net/docs/j92.pdf",
+      "linked_urls": [
+        "https://cetinkayakoc.net/docs/j92.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 64
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://cr.yp.to/antiforgery/meecrt-20060914-ams.pdf",
+      "linked_urls": [
+        "https://cr.yp.to/antiforgery/meecrt-20060914-ams.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 310
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://cr.yp.to/arith/tangentfft-20070919.pdf",
+      "linked_urls": [
+        "https://cr.yp.to/arith/tangentfft-20070919.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 193
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 373
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://cr.yp.to/papers.html",
+      "linked_urls": [
+        "https://cr.yp.to/papers.html#meecrt"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 380
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://d-nb.info/1246458438/34",
+      "linked_urls": [
+        "https://d-nb.info/1246458438/34"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 21
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://dam-cdn.nvd.orangelogic.com/AssetLink/707m1632ypg4du1fj3ci1jo3h4w1k78j.pdf",
+      "linked_urls": [
+        "https://dam-cdn.nvd.orangelogic.com/AssetLink/707m1632ypg4du1fj3ci1jo3h4w1k78j.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 271
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9956-best-practices-when-benchmarking-cuda-applications_V2.pdf",
+      "linked_urls": [
+        "https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9956-best-practices-when-benchmarking-cuda-applications_V2.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 20
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas/",
+      "linked_urls": [
+        "https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas/"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 169
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3575693.3575711",
+      "linked_urls": [
+        "https://dl.acm.org/doi/10.1145/3575693.3575711"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 225
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3695053.3731408",
+      "linked_urls": [
+        "https://dl.acm.org/doi/10.1145/3695053.3731408"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 49
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 257
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3731599.3767539",
+      "linked_urls": [
+        "https://dl.acm.org/doi/10.1145/3731599.3767539"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 163
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3773656.3773673",
+      "linked_urls": [
+        "https://dl.acm.org/doi/10.1145/3773656.3773673"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 121
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 255
+        },
+        {
+          "file": "docs/tensor_recheck_20261123.md",
+          "line": 9
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.8.0/cuda-c-programming-guide/index.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/archive/12.8.0/cuda-c-programming-guide/index.html#programmatic-dependent-launch-and-synchronization"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/pipeline_review_20261122.md",
+          "line": 130
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.8.0/cuda-driver-api/group__CUDA__GREEN__CONTEXTS.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/archive/12.8.0/cuda-driver-api/group__CUDA__GREEN__CONTEXTS.html#group__CUDA__GREEN__CONTEXTS_1gf0779ec72ce1d5d7eb003d7d9b25afcb"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/pipeline_review_20261122.md",
+          "line": 128
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.8.0/cuda-driver-api/structCUDA__KERNEL__NODE__PARAMS__v2.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/archive/12.8.0/cuda-driver-api/structCUDA__KERNEL__NODE__PARAMS__v2.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/pipeline_review_20261122.md",
+          "line": 128
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.8.1/cuda-c-programming-guide/index.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/archive/12.8.1/cuda-c-programming-guide/index.html#shared-memory-7-x"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round6.md",
+          "line": 44
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.8.1/cuda-driver-api/group__CUDA__GREEN__CONTEXTS.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/archive/12.8.1/cuda-driver-api/group__CUDA__GREEN__CONTEXTS.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round6.md",
+          "line": 40
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.8.1/cuda-driver-api/structCUDA__KERNEL__NODE__PARAMS__v2.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/archive/12.8.1/cuda-driver-api/structCUDA__KERNEL__NODE__PARAMS__v2.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round6.md",
+          "line": 38
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.8.1/parallel-thread-execution/index.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/archive/12.8.1/parallel-thread-execution/index.html#vectors"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/memory_layout_20261123.md",
+          "line": 27
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.9.0/parallel-thread-execution/index.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/archive/12.9.0/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-ld",
+        "https://docs.nvidia.com/cuda/archive/12.9.0/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-st"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/memory_layout_20261123.md",
+          "line": 29
+        },
+        {
+          "file": "docs/memory_layout_20261123.md",
+          "line": 29
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/blackwell-tuning-guide/index.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/blackwell-tuning-guide/index.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 302
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/04-special-topics/async-copies.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/cuda-programming-guide/04-special-topics/async-copies.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 308
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/04-special-topics/green-contexts.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/cuda-programming-guide/04-special-topics/green-contexts.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 307
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cupqc/libraries/cupqc_bigint/cupqc_bigint_usage.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cuda/cupqc/libraries/cupqc_bigint/cupqc_bigint_usage.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 127
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cutlass/latest/media/docs/cpp/blackwell_functionality.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cutlass/latest/media/docs/cpp/blackwell_functionality.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 306
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/cutlass/latest/media/docs/cpp/gemm_performance_measurement_methodology_guidelines.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/cutlass/latest/media/docs/cpp/gemm_performance_measurement_methodology_guidelines.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 33
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/deeplearning/tensorrt/10.x.x/performance/hw-sw-environment.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/deeplearning/tensorrt/10.x.x/performance/hw-sw-environment.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 20
+        },
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 28
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/deploy/nvidia-smi/index.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 28
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/deploy/nvml-api/api/group__nvmlClocksEventReasons.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/deploy/nvml-api/api/group__nvmlClocksEventReasons.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 28
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/deploy/nvml-api/api/group__nvmlFieldValueEnums.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/deploy/nvml-api/api/group__nvmlFieldValueEnums.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 39
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/deploy/nvml-api/api/structnvmlGpuDynamicPstatesInfo__t.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/deploy/nvml-api/api/structnvmlGpuDynamicPstatesInfo__t.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 39
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.nvidia.com/nsight-compute/2025.1/ProfilingGuide/index.html",
+      "linked_urls": [
+        "https://docs.nvidia.com/nsight-compute/2025.1/ProfilingGuide/index.html#memory-tables-l1",
+        "https://docs.nvidia.com/nsight-compute/2025.1/ProfilingGuide/index.html#metrics-quantities"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/memory_layout_20261123.md",
+          "line": 17
+        },
+        {
+          "file": "docs/memory_layout_20261123.md",
+          "line": 17
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://docs.rs/stwo/latest/src/stwo/core/fields/m31.rs.html",
+      "linked_urls": [
+        "https://docs.rs/stwo/latest/src/stwo/core/fields/m31.rs.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 232
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 377
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-031-68382-4_3",
+      "linked_urls": [
+        "https://doi.org/10.1007/978-3-031-68382-4_3"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 771
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-032-15541-2_7",
+      "linked_urls": [
+        "https://doi.org/10.1007/978-3-032-15541-2_7"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 182
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 371
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1007/BF01386832",
+      "linked_urls": [
+        "https://doi.org/10.1007/BF01386832"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 378
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jsc.2009.05.004",
+      "linked_urls": [
+        "https://doi.org/10.1016/j.jsc.2009.05.004"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 292
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.tcs.2009.03.014",
+      "linked_urls": [
+        "https://doi.org/10.1016/j.tcs.2009.03.014"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 362
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1109/12.16508",
+      "linked_urls": [
+        "https://doi.org/10.1109/12.16508"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 526
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1109/ACCESS.2025.3570024",
+      "linked_urls": [
+        "https://doi.org/10.1109/ACCESS.2025.3570024"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 833
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1109/MM.2023.3253052",
+      "linked_urls": [
+        "https://doi.org/10.1109/MM.2023.3253052"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 803
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1109/TC.2025.3590972",
+      "linked_urls": [
+        "https://doi.org/10.1109/TC.2025.3590972"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 793
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1109/TETC.2021.3073475",
+      "linked_urls": [
+        "https://doi.org/10.1109/TETC.2021.3073475"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 62
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1109/TIFS.2024.3371369",
+      "linked_urls": [
+        "https://doi.org/10.1109/TIFS.2024.3371369"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 64
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1145/1005285.1005327",
+      "linked_urls": [
+        "https://doi.org/10.1145/1005285.1005327"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 361
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1145/3725843.3756116",
+      "linked_urls": [
+        "https://doi.org/10.1145/3725843.3756116"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_gpu_ntt_2024_2026.md",
+          "line": 141
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1145/3760250.3762223",
+      "linked_urls": [
+        "https://doi.org/10.1145/3760250.3762223"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 841
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773656.3773673",
+      "linked_urls": [
+        "https://doi.org/10.1145/3773656.3773673"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 849
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.1587/transfun.2025DMP0006",
+      "linked_urls": [
+        "https://doi.org/10.1587/transfun.2025DMP0006"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 557
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.3390/electronics11091342",
+      "linked_urls": [
+        "https://doi.org/10.3390/electronics11091342"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 211
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.46586/tches.v2022.i1.94-126",
+      "linked_urls": [
+        "https://doi.org/10.46586/tches.v2022.i1.94-126"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 169
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.46586/tches.v2022.i4.614-636",
+      "linked_urls": [
+        "https://doi.org/10.46586/tches.v2022.i4.614-636"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 63
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.46586/tches.v2025.i1.160-202",
+      "linked_urls": [
+        "https://doi.org/10.46586/tches.v2025.i1.160-202"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 372
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://doi.org/10.46586/tches.v2025.i4.763-794",
+      "linked_urls": [
+        "https://doi.org/10.46586/tches.v2025.i4.763-794"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 363
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2016/504",
+      "linked_urls": [
+        "https://eprint.iacr.org/2016/504"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 176
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 367
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2016/510",
+      "linked_urls": [
+        "https://eprint.iacr.org/2016/510"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 145
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 295
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2017/727",
+      "linked_urls": [
+        "https://eprint.iacr.org/2017/727"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 176
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 370
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2018/039",
+      "linked_urls": [
+        "https://eprint.iacr.org/2018/039"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 176
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 368
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2018/117",
+      "linked_urls": [
+        "https://eprint.iacr.org/2018/117"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 151
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 381
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2019/040",
+      "linked_urls": [
+        "https://eprint.iacr.org/2019/040"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 176
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 369
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2020/861",
+      "linked_urls": [
+        "https://eprint.iacr.org/2020/861"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 288
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2021/480",
+      "linked_urls": [
+        "https://eprint.iacr.org/2021/480"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 183
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2021/508",
+      "linked_urls": [
+        "https://eprint.iacr.org/2021/508"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 21
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2022/099",
+      "linked_urls": [
+        "https://eprint.iacr.org/2022/099"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 289
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2022/1321",
+      "linked_urls": [
+        "https://eprint.iacr.org/2022/1321"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 237
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2023/049",
+      "linked_urls": [
+        "https://eprint.iacr.org/2023/049"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 79
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2023/1410",
+      "linked_urls": [
+        "https://eprint.iacr.org/2023/1410"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 91
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2023/541",
+      "linked_urls": [
+        "https://eprint.iacr.org/2023/541"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 379
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2024/1543",
+      "linked_urls": [
+        "https://eprint.iacr.org/2024/1543"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 85
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2024/1729",
+      "linked_urls": [
+        "https://eprint.iacr.org/2024/1729"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 266
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2024/1976",
+      "linked_urls": [
+        "https://eprint.iacr.org/2024/1976"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 267
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2024/278",
+      "linked_urls": [
+        "https://eprint.iacr.org/2024/278"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 235
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 375
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 287
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2024/314",
+      "linked_urls": [
+        "https://eprint.iacr.org/2024/314"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 771
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2025/768",
+      "linked_urls": [
+        "https://eprint.iacr.org/2025/768"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 290
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2025/768.pdf",
+      "linked_urls": [
+        "https://eprint.iacr.org/2025/768.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/tensor_recheck_20261123.md",
+          "line": 13
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://eprint.iacr.org/2026/971",
+      "linked_urls": [
+        "https://eprint.iacr.org/2026/971"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 291
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://ethresear.ch/t/qingming-g64-ntt-cuda-rtx4090-24g-results-for-native-goldilocks-g64-stark-lde-ntt/25373",
+      "linked_urls": [
+        "https://ethresear.ch/t/qingming-g64-ntt-cuda-rtx4090-24g-results-for-native-goldilocks-g64-stark-lde-ntt/25373"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 276
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://fftw.org/newsplit.pdf",
+      "linked_urls": [
+        "https://fftw.org/newsplit.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 193
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 374
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://flintlib.org/doc/algorithms/integers/multimodular-reduction.html",
+      "linked_urls": [
+        "https://flintlib.org/doc/algorithms/integers/multimodular-reduction.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 589
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://flintlib.org/doc/fft/index.html",
+      "linked_urls": [
+        "https://flintlib.org/doc/fft/index.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 292
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://flintlib.org/doc/fft_small/index.html",
+      "linked_urls": [
+        "https://flintlib.org/doc/fft_small/index.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 292
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://forums.developer.nvidia.com/t/blackwell-integer/320578?page=7",
+      "linked_urls": [
+        "https://forums.developer.nvidia.com/t/blackwell-integer/320578?page=7"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 276
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://forums.developer.nvidia.com/t/blackwell-pro-6000-mhz-degrading/355157?page=2",
+      "linked_urls": [
+        "https://forums.developer.nvidia.com/t/blackwell-pro-6000-mhz-degrading/355157?page=2"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 42
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://forums.developer.nvidia.com/t/pro-6000-blackwell-ws-sw-power-cap-600-mhz-600-w-35-c-fix-or-rma/376937",
+      "linked_urls": [
+        "https://forums.developer.nvidia.com/t/pro-6000-blackwell-ws-sw-power-cap-600-mhz-600-w-35-c-fix-or-rma/376937"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 42
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://forums.developer.nvidia.com/t/prpll-ntt-now-supports-both-cuda-and-opencl/367918",
+      "linked_urls": [
+        "https://forums.developer.nvidia.com/t/prpll-ntt-now-supports-both-cuda-and-opencl/367918"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 271
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/0xSero/blackwell-gpu-wiki/blob/main/docs/blackwell/sm100-vs-sm120.md",
+      "linked_urls": [
+        "https://github.com/0xSero/blackwell-gpu-wiki/blob/main/docs/blackwell/sm100-vs-sm120.md"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 287
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/Akram275/fherma-polymult",
+      "linked_urls": [
+        "https://github.com/Akram275/fherma-polymult"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 134
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/Alisah-Ozcan/GPU-NTT",
+      "linked_urls": [
+        "https://github.com/Alisah-Ozcan/GPU-NTT"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 91
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/Alisah-Ozcan/HEonGPU",
+      "linked_urls": [
+        "https://github.com/Alisah-Ozcan/HEonGPU"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 85
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/CAPS-UMU/FIDESlib",
+      "linked_urls": [
+        "https://github.com/CAPS-UMU/FIDESlib"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 103
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/EfficientPPML/CROSS/blob/10ee58b35cb1712b019d0f71c9570cb56fb20cee/jaxite_word/pedagagy/bat.py",
+      "linked_urls": [
+        "https://github.com/EfficientPPML/CROSS/blob/10ee58b35cb1712b019d0f71c9570cb56fb20cee/jaxite_word/pedagagy/bat.py#L428-L448"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/tensor_recheck_20261123.md",
+          "line": 7
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/NVIDIA/cuPQC",
+      "linked_urls": [
+        "https://github.com/NVIDIA/cuPQC"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 146
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/NVIDIA/nvbench/blob/main/docs/cli_help.md",
+      "linked_urls": [
+        "https://github.com/NVIDIA/nvbench/blob/main/docs/cli_help.md"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 40
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/NVlabs/CGBN",
+      "linked_urls": [
+        "https://github.com/NVlabs/CGBN"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 207
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/Terminus-IMRC/tensor-core-ntt/blob/6f407daa8a4cef96331511ae86b922b520d7aa33/include/polyarith/cuda/ntt.cuh",
+      "linked_urls": [
+        "https://github.com/Terminus-IMRC/tensor-core-ntt/blob/6f407daa8a4cef96331511ae86b922b520d7aa33/include/polyarith/cuda/ntt.cuh#L77-L107"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/tensor_recheck_20261123.md",
+          "line": 9
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/aritomas3123-boop/fherma-gpu-polymul",
+      "linked_urls": [
+        "https://github.com/aritomas3123-boop/fherma-gpu-polymul"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 135
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/blucca/fherma-bytecrt",
+      "linked_urls": [
+        "https://github.com/blucca/fherma-bytecrt"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 131
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/cicuvc/nvidia-sass-document",
+      "linked_urls": [
+        "https://github.com/cicuvc/nvidia-sass-document"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_gpu_ntt_2024_2026.md",
+          "line": 33
+        },
+        {
+          "file": "docs/research_gpu_ntt_2024_2026.md",
+          "line": 339
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/encryptorion-lab/phantom-fhe",
+      "linked_urls": [
+        "https://github.com/encryptorion-lab/phantom-fhe"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 79
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/engelstands-hue/engel-cuda-negacyclic-multiply",
+      "linked_urls": [
+        "https://github.com/engelstands-hue/engel-cuda-negacyclic-multiply"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 136
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/fherma-ai/negacyclic-batched-python",
+      "linked_urls": [
+        "https://github.com/fherma-ai/negacyclic-batched-python"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 143
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/fherma-ai/polynomial-mult-cupqc-example",
+      "linked_urls": [
+        "https://github.com/fherma-ai/polynomial-mult-cupqc-example"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 142
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/gwoltman/gpuowl",
+      "linked_urls": [
+        "https://github.com/gwoltman/gpuowl"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 272
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/ilyausmanov2015/fherma-polymul-baseline",
+      "linked_urls": [
+        "https://github.com/ilyausmanov2015/fherma-polymul-baseline"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 133
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/ingonyama-zk/icicle",
+      "linked_urls": [
+        "https://github.com/ingonyama-zk/icicle"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 249
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/ingonyama-zk/icicle/issues/1046",
+      "linked_urls": [
+        "https://github.com/ingonyama-zk/icicle/issues/1046"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 275
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/ingonyama-zk/ntt_winograd",
+      "linked_urls": [
+        "https://github.com/ingonyama-zk/ntt_winograd"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 213
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/lightbulb128/troy-nova",
+      "linked_urls": [
+        "https://github.com/lightbulb128/troy-nova"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 268
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/matter-labs/zksync-airbender",
+      "linked_urls": [
+        "https://github.com/matter-labs/zksync-airbender"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 273
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/noname9006/polynomial-multiplication-negacyclic-batched",
+      "linked_urls": [
+        "https://github.com/noname9006/polynomial-multiplication-negacyclic-batched"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 130
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/nucypher/nufhe",
+      "linked_urls": [
+        "https://github.com/nucypher/nufhe"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 135
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/pokymono/fherma-polynomial-cuda",
+      "linked_urls": [
+        "https://github.com/pokymono/fherma-polynomial-cuda"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 132
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/primesearch/Mlucas/blob/main/docs/gpuowl_stats.txt",
+      "linked_urls": [
+        "https://github.com/primesearch/Mlucas/blob/main/docs/gpuowl_stats.txt"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 119
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 382
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/pscamillo/icicle-blackwell-ntt",
+      "linked_urls": [
+        "https://github.com/pscamillo/icicle-blackwell-ntt"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 275
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/shafferjohn/Prime95/blob/master/gwnum/tutorial.txt",
+      "linked_urls": [
+        "https://github.com/shafferjohn/Prime95/blob/master/gwnum/tutorial.txt"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 382
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/succinctlabs/sp1",
+      "linked_urls": [
+        "https://github.com/succinctlabs/sp1"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 274
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/supranational/sppark",
+      "linked_urls": [
+        "https://github.com/supranational/sppark"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 249
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://github.com/vernamlab/cuFHE",
+      "linked_urls": [
+        "https://github.com/vernamlab/cuFHE"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 135
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://gmplib.org/manual/Karatsuba-Multiplication",
+      "linked_urls": [
+        "https://gmplib.org/manual/Karatsuba-Multiplication"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 590
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://hgpu.org/?p=16959",
+      "linked_urls": [
+        "https://hgpu.org/?p=16959"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 195
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://igorslab.de/en/the-secret-behind-nvidias-sophisticated-telemetry-the-role-of-buckets-speedo-and-continuous-virtual-binning-cvb/2/",
+      "linked_urls": [
+        "https://igorslab.de/en/the-secret-behind-nvidias-sophisticated-telemetry-the-role-of-buckets-speedo-and-continuous-virtual-binning-cvb/2/"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 19
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://igorslab.de/en/various-binnings-in-nvidias-geforce-rtx-4070-msrp-cards-with-unintended-oc-feature-and-the-technical-background/2/",
+      "linked_urls": [
+        "https://igorslab.de/en/various-binnings-in-nvidias-geforce-rtx-4070-msrp-cards-with-unintended-oc-feature-and-the-technical-background/2/"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 19
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://intel.github.io/optimization-zone/hardware/NUMA/cloud_instances/",
+      "linked_urls": [
+        "https://intel.github.io/optimization-zone/hardware/NUMA/cloud_instances/"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round6.md",
+          "line": 54
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://junhaohuang.github.io/assets/paper/TCHES2022.pdf",
+      "linked_urls": [
+        "https://junhaohuang.github.io/assets/paper/TCHES2022.pdf",
+        "https://junhaohuang.github.io/assets/paper/TCHES2022.pdf#page=9"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 63
+        },
+        {
+          "file": "docs/pipeline_review_20261122.md",
+          "line": 80
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://kernel.org/doc/html/v6.15/arch/x86/xstate.html",
+      "linked_urls": [
+        "https://kernel.org/doc/html/v6.15/arch/x86/xstate.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round6.md",
+          "line": 30
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://library.slmath.org/books/Book44/files/10bern.pdf",
+      "linked_urls": [
+        "https://library.slmath.org/books/Book44/files/10bern.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 588
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-11-01342/article_deploy/electronics-11-01342.pdf",
+      "linked_urls": [
+        "https://mdpi-res.com/d_attachment/electronics/electronics-11-01342/article_deploy/electronics-11-01342.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 211
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://members.loria.fr/PZimmermann/mca/mca-cup-0.5.9.pdf",
+      "linked_urls": [
+        "https://members.loria.fr/PZimmermann/mca/mca-cup-0.5.9.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round6.md",
+          "line": 85
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://members.loria.fr/PZimmermann/papers/fft.pdf",
+      "linked_urls": [
+        "https://members.loria.fr/PZimmermann/papers/fft.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 280
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://nufhe.readthedocs.io/en/latest/implementation_details.html",
+      "linked_urls": [
+        "https://nufhe.readthedocs.io/en/latest/implementation_details.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 135
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://nvidia.github.io/cccl/unstable/libcudacxx/ptx/instructions/setmaxnreg.html",
+      "linked_urls": [
+        "https://nvidia.github.io/cccl/unstable/libcudacxx/ptx/instructions/setmaxnreg.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 305
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://nvidia.github.io/cuPQC/releases/v0.6",
+      "linked_urls": [
+        "https://nvidia.github.io/cuPQC/releases/v0.6"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 127
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://openfhe-development.readthedocs.io/en/latest/api/classlbcrypto_1_1DCRTPolyInterface.html",
+      "linked_urls": [
+        "https://openfhe-development.readthedocs.io/en/latest/api/classlbcrypto_1_1DCRTPolyInterface.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 152
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://patents.google.com/patent/US10649514",
+      "linked_urls": [
+        "https://patents.google.com/patent/US10649514"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 22
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://repository.tudelft.nl/file/File_7215872e-08cb-4663-a82e-989aeddbeddc",
+      "linked_urls": [
+        "https://repository.tudelft.nl/file/File_7215872e-08cb-4663-a82e-989aeddbeddc"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 262
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://research.sabanciuniv.edu/id/eprint/51889/1/High-Performance.pdf",
+      "linked_urls": [
+        "https://research.sabanciuniv.edu/id/eprint/51889/1/High-Performance.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 833
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://research.sabanciuniv.edu/id/eprint/53728/1/Optimized.pdf",
+      "linked_urls": [
+        "https://research.sabanciuniv.edu/id/eprint/53728/1/Optimized.pdf#page=6"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/pipeline_review_20261122.md",
+          "line": 80
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://spiral.ece.cmu.edu/pub-spiral/pubfile/PACT_2024_AVX_371.pdf",
+      "linked_urls": [
+        "https://spiral.ece.cmu.edu/pub-spiral/pubfile/PACT_2024_AVX_371.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 303
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://thomas-plantard.github.io/pdf/Plantard21.pdf",
+      "linked_urls": [
+        "https://thomas-plantard.github.io/pdf/Plantard21.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 62
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://webusers.imj-prg.fr/~jean-claude.bajard/MesPublis/CARDIS2014.pdf",
+      "linked_urls": [
+        "https://webusers.imj-prg.fr/~jean-claude.bajard/MesPublis/CARDIS2014.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 551
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://webusers.imj-prg.fr/~jean-claude.bajard/MesPublis/IEEEtc2004.pdf",
+      "linked_urls": [
+        "https://webusers.imj-prg.fr/~jean-claude.bajard/MesPublis/IEEEtc2004.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 509
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 294
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.akamai.com/site/en/documents/corporate/nvidia-rtx-pro-6000-blackwell-server-edition-datasheet.pdf",
+      "linked_urls": [
+        "https://www.akamai.com/site/en/documents/corporate/nvidia-rtx-pro-6000-blackwell-server-edition-datasheet.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 309
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.cecm.sfu.ca/CAG/papers/LawPasco2015.pdf",
+      "linked_urls": [
+        "https://www.cecm.sfu.ca/CAG/papers/LawPasco2015.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 737
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.computer.org/csdl/journal/tc/2026/02/11230299/2boU7WU428E",
+      "linked_urls": [
+        "https://www.computer.org/csdl/journal/tc/2026/02/11230299/2boU7WU428E"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 33
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.computer.org/csdl/proceedings-article/micro/2024/505700a380/22niyxTgJsQ",
+      "linked_urls": [
+        "https://www.computer.org/csdl/proceedings-article/micro/2024/505700a380/22niyxTgJsQ"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 213
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.cpsec.aist.go.jp/institute/member/kawamura/index_en.html",
+      "linked_urls": [
+        "https://www.cpsec.aist.go.jp/institute/member/kawamura/index_en.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 510
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.fherma.io/kernels/polynomial-multiplication/discussions/6ad2305beb1f4723711fb71d",
+      "linked_urls": [
+        "https://www.fherma.io/kernels/polynomial-multiplication/discussions/6ad2305beb1f4723711fb71d"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_contest_and_github.md",
+          "line": 261
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.hwcooling.net/en/geforce-rtx-3080-vs-rtx-5080-thermals-normal-or-overheating/8/",
+      "linked_urls": [
+        "https://www.hwcooling.net/en/geforce-rtx-3080-vs-rtx-5080-thermals-normal-or-overheating/8/"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 21
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.igorslab.de/en/nvidias-and-amds-claims-to-the-pci-sig-for-the-new-600-watt-card-limits-allowed-exceeding-and-load-peaks-exclusive/2/",
+      "linked_urls": [
+        "https://www.igorslab.de/en/nvidias-and-amds-claims-to-the-pci-sig-for-the-new-600-watt-card-limits-allowed-exceeding-and-load-peaks-exclusive/2/"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 31
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.intel.cn/content/www/cn/zh/developer/articles/code-sample/advanced-matrix-extensions-intrinsics-functions.html",
+      "linked_urls": [
+        "https://www.intel.cn/content/www/cn/zh/developer/articles/code-sample/advanced-matrix-extensions-intrinsics-functions.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round6.md",
+          "line": 30
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/sku/243691/intel-xeon-6776p-processor-336m-cache-2-30-ghz/specifications.html",
+      "linked_urls": [
+        "https://www.intel.com/content/www/us/en/products/sku/243691/intel-xeon-6776p-processor-336m-cache-2-30-ghz/specifications.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 302
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/transfun/E109.A/9/E109.A_2025DMP0006/_pdf/-char/en",
+      "linked_urls": [
+        "https://www.jstage.jst.go.jp/article/transfun/E109.A/9/E109.A_2025DMP0006/_pdf/-char/en"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 557
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.lirmm.fr/~imbert/pdfs/amns_sac_2004.pdf",
+      "linked_urls": [
+        "https://www.lirmm.fr/~imbert/pdfs/amns_sac_2004.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 365
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/quadro-product-literature/pdf/NVIDIA-RTX-Blackwell-PRO-GPU-Architecture-v1_1.pdf",
+      "linked_urls": [
+        "https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/quadro-product-literature/pdf/NVIDIA-RTX-Blackwell-PRO-GPU-Architecture-v1_1.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 261
+        },
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 32
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.reed.edu/physics/faculty/crandall/papers/confgt.pdf",
+      "linked_urls": [
+        "https://www.reed.edu/physics/faculty/crandall/papers/confgt.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 210
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 364
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.shoup.net/papers/rns-bfv.pdf",
+      "linked_urls": [
+        "https://www.shoup.net/papers/rns-bfv.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 151
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.techpowerup.com/gpu-specs/rtx-pro-6000-blackwell-server.c4274",
+      "linked_urls": [
+        "https://www.techpowerup.com/gpu-specs/rtx-pro-6000-blackwell-server.c4274"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 271
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.techpowerup.com/review/nvidia-geforce-gtx-1080/29.html",
+      "linked_urls": [
+        "https://www.techpowerup.com/review/nvidia-geforce-gtx-1080/29.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 18
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.techpowerup.com/review/nvidia-geforce-rtx-3080-founders-edition/39.html",
+      "linked_urls": [
+        "https://www.techpowerup.com/review/nvidia-geforce-rtx-3080-founders-edition/39.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round5_gpu_clock.md",
+          "line": 18
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.texmacs.org/joris/amx/amx-v2.html",
+      "linked_urls": [
+        "https://www.texmacs.org/joris/amx/amx-v2.html"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_gpu_ntt_2024_2026.md",
+          "line": 261
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.texmacs.org/joris/amx/amx-v2.pdf",
+      "linked_urls": [
+        "https://www.texmacs.org/joris/amx/amx-v2.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 301
+        },
+        {
+          "file": "docs/research_round6.md",
+          "line": 16
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.texmacs.org/joris/nlogn/nlogn.pdf",
+      "linked_urls": [
+        "https://www.texmacs.org/joris/nlogn/nlogn.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 281
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.texmacs.org/joris/ntt/ntt.pdf",
+      "linked_urls": [
+        "https://www.texmacs.org/joris/ntt/ntt.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 300
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.thonking.ai/p/strangely-matrix-multiplications",
+      "linked_urls": [
+        "https://www.thonking.ai/p/strangely-matrix-multiplications"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_round4.md",
+          "line": 310
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.usenix.org/conference/usenixsecurity22/presentation/bos",
+      "linked_urls": [
+        "https://www.usenix.org/conference/usenixsecurity22/presentation/bos"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_arithmetic.md",
+          "line": 294
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://www.usenix.org/system/files/usenixsecurity26-lu-tao.pdf",
+      "linked_urls": [
+        "https://www.usenix.org/system/files/usenixsecurity26-lu-tao.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 243
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://zenn.dev/toropippi/articles/52bb42d2212794",
+      "linked_urls": [
+        "https://zenn.dev/toropippi/articles/52bb42d2212794"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 297
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://zhengfangyu.github.io/assets/papers/HPCA2025.pdf",
+      "linked_urls": [
+        "https://zhengfangyu.github.io/assets/papers/HPCA2025.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/papers.md",
+          "line": 39
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 250
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://zhengfangyu.github.io/assets/papers/IPDPS2023.pdf",
+      "linked_urls": [
+        "https://zhengfangyu.github.io/assets/papers/IPDPS2023.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 117
+        },
+        {
+          "file": "docs/research_exotic_arithmetic.md",
+          "line": 361
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    },
+    {
+      "url": "https://zhengfangyu.github.io/assets/papers/ISCA2026-HyperDrive.pdf",
+      "linked_urls": [
+        "https://zhengfangyu.github.io/assets/papers/ISCA2026-HyperDrive.pdf"
+      ],
+      "occurrences": [
+        {
+          "file": "docs/research_gpu_ntt_2024_2026.md",
+          "line": 166
+        },
+        {
+          "file": "docs/research_round4.md",
+          "line": 252
+        },
+        {
+          "file": "docs/research_round6.md",
+          "line": 73
+        }
+      ],
+      "audit_status": "existing_note_only_not_rechecked"
+    }
+  ]
+}

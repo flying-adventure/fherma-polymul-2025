@@ -1,0 +1,18 @@
+{
+  "header_sha256": "c87fef31aede786b56a71bf04550796f908f1f0c3a5fca49678d5b7258f02f3d",
+  "table_sha256": "6e5f10324269455ded6158c5fd91883c3263f554e068b42361a8b3f35ab64618",
+  "primes": 31,
+  "input_vectors": 837,
+  "variants": 6,
+  "exact_numerator_outputs": 5022,
+  "valid_centered_coefficient_vectors": 261,
+  "ASan_UBSan_passed": true,
+  "wrong_difference_sign_detected_vectors": 690,
+  "output_sha256": "e8bcdf313f331b78c33b159c784f0748ba8d82a07c5cecd26eb52d622423857a",
+  "P_bits": 930,
+  "max_H_bits": 936,
+  "max_rounded_quotient": 124,
+  "scope": "exact unreduced numerator only;GPU execution,rank computation,four-digit recombination and q fold pending",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

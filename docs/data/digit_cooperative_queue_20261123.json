@@ -1,0 +1,16 @@
+{
+  "label": "bench-digit-cooperative",
+  "commit": "8cb1a80f1c39e625b1159d2fe3340535f24c9c36",
+  "seeds": 3,
+  "queued_at": "2026-11-23T14:40:08.990966+09:00",
+  "remote_commit_verified": true,
+  "candidate_commits": {
+    "resident": "09596db6b7ed64846f0cd0767385a0239cd0ce61",
+    "late": "b5101cf209a6e4538d41bca8cc1e91a625ee6a9d",
+    "registers576": "e7ff6e4170c94e1d14d73caf92e922d794e3f6c0"
+  },
+  "runner_restarted": false,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "adopted": false
+}

@@ -1,0 +1,192 @@
+{
+  "label": "bench-eight-quartic-ic",
+  "commit": "027f558a04cf3bc5c0f7d8437a9980019fb4f2e2",
+  "job_id": "6b044e2f539d634995cd768f",
+  "run": {
+    "id": "6b0451af539d634995ce1ece",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.015107204,
+          "median": 0.015115023500000001,
+          "mean": 0.015115023500000001,
+          "max": 0.015122843
+        },
+        "memory_mb": {
+          "min": 19670.3,
+          "median": 19670.3,
+          "max": 19670.3
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43907,
+            "max": 43907
+          },
+          "gpu_power_w": {
+            "min": 440.1,
+            "max": 440.1
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 45,
+            "max": 45
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 63,
+            "max": 63
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08189047999999999,
+            "total": 0.16378095999999998
+          },
+          "d2h_s": {
+            "median": 0.070919696,
+            "total": 0.141839392
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19670.3,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U r=11163 ic=15455 qic=15209 t=15211 r2=11206 ic2=15447 qic2=15193 t2=15153 n=48 cmp=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.015122843,
+            "memory_mb": 19670.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081866209,
+              "d2h_s": 0.071367237
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.015107204,
+            "memory_mb": 19670.3,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081914751,
+              "d2h_s": 0.070472155
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T14:46:10.964Z",
+    "finished_at": "2026-11-23T14:51:44.296Z",
+    "failure": null
+  },
+  "diagnostic_note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U r=11163 ic=15455 qic=15209 t=15211 r2=11206 ic2=15447 qic2=15193 t2=15153 n=48 cmp=0/0/0/0/0/0/0",
+  "measurements_us": {
+    "R": [
+      11163,
+      11206
+    ],
+    "IC": [
+      15455,
+      15447
+    ],
+    "QIC": [
+      15209,
+      15193
+    ],
+    "QICT": [
+      15211,
+      15153
+    ]
+  },
+  "eta_us": 58,
+  "difference_ranges_us": {
+    "IC_minus_R": [
+      4241,
+      4292
+    ],
+    "QIC_minus_IC": [
+      -262,
+      -238
+    ],
+    "QICT_minus_QIC": [
+      -56,
+      18
+    ],
+    "QIC_minus_R": [
+      3987,
+      4046
+    ],
+    "QICT_minus_R": [
+      3947,
+      4048
+    ]
+  },
+  "range_definition": "All cross-products of duplicate upper medians; not a confidence interval.",
+  "edge_patterns": 6,
+  "independent_oracles": 4,
+  "whole_output_comparisons": 7,
+  "all_diagnostic_correctness_differences_zero": true,
+  "normal_case_SHA_matches_verified_baseline": true,
+  "normal_cases_are": "QICT",
+  "normal_median_ms": 15.1150235,
+  "speed_gates": {
+    "IC_beats_R": false,
+    "QIC_beats_IC": true,
+    "QICT_beats_QIC": false,
+    "QIC_beats_R": false,
+    "QICT_beats_R": false
+  },
+  "decision": "QIC recovers 238..262 us versus IC, but QICT has no resolved advantage over QIC and remains 3947..4048 us slower than operating R. No extra ordinary scoring or GPU micro-variants of QIC/QICT now. Preserve the already-started sign local probe without GPU queue, then prioritize D3. This rejects these implementations, not the entire eight-digit family.",
+  "adopted": false
+}

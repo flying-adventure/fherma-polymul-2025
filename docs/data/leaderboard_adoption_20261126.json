@@ -1,0 +1,241 @@
+{
+  "authorization": {
+    "date_kst": "2026-11-26",
+    "request": "그 가장 빨랐던 기록? 그거 대회에 다시 등록 ㄱㄴ?",
+    "cpu_permission_override": "아 허락 없어도 ㄱㅊ아",
+    "scope": "이번 최단 기록 등록. 주최 측 승인 확인은 아님."
+  },
+  "eligible_run_count": 71,
+  "selected": {
+    "id": "6b02ca3b539d63499593fda4",
+    "job_id": "6b02c7a7539d634995933609",
+    "finished_at": "2026-11-22T11:01:21.563Z",
+    "runner": "fherma-gpu-rtx6000",
+    "commit": "01e50ca9970ea92d95744abe9e55d7c23ed8b79a",
+    "image": "fherma/cupqc@sha256:17b7ae721d6effe968f4c2ccf3876cde7a3a77df1eb3f28a1f41ea643a6fa802",
+    "median_s": 0.010891066500000001,
+    "seeds": 6,
+    "passed": 6,
+    "already_entered": false,
+    "qualifies": true,
+    "why": []
+  },
+  "fastest_five": [
+    {
+      "id": "6b02ca3b539d63499593fda4",
+      "job_id": "6b02c7a7539d634995933609",
+      "finished_at": "2026-11-22T11:01:21.563Z",
+      "runner": "fherma-gpu-rtx6000",
+      "commit": "01e50ca9970ea92d95744abe9e55d7c23ed8b79a",
+      "image": "fherma/cupqc@sha256:17b7ae721d6effe968f4c2ccf3876cde7a3a77df1eb3f28a1f41ea643a6fa802",
+      "median_s": 0.010891066500000001,
+      "seeds": 6,
+      "passed": 6,
+      "already_entered": false,
+      "qualifies": true,
+      "why": []
+    },
+    {
+      "id": "6b03261d539d634995a1a231",
+      "job_id": "6b032591539d634995a15781",
+      "finished_at": "2026-11-22T17:33:21.870Z",
+      "runner": "fherma-gpu-rtx6000",
+      "commit": "0750b1b02093508386e013afd22ad2cb8fc89aa8",
+      "image": "fherma/cupqc@sha256:17b7ae721d6effe968f4c2ccf3876cde7a3a77df1eb3f28a1f41ea643a6fa802",
+      "median_s": 0.0108987215,
+      "seeds": 6,
+      "passed": 6,
+      "already_entered": false,
+      "qualifies": true,
+      "why": []
+    },
+    {
+      "id": "6b0321e5539d634995a0d46b",
+      "job_id": "6b031f7d539d634995a080ec",
+      "finished_at": "2026-11-22T17:15:15.679Z",
+      "runner": "fherma-gpu-rtx6000",
+      "commit": "07df798f15e4f64431f964e65b5b5a370c061d68",
+      "image": "fherma/cupqc@sha256:17b7ae721d6effe968f4c2ccf3876cde7a3a77df1eb3f28a1f41ea643a6fa802",
+      "median_s": 0.0109816225,
+      "seeds": 6,
+      "passed": 6,
+      "already_entered": false,
+      "qualifies": true,
+      "why": []
+    },
+    {
+      "id": "6b02a312539d6349958f481c",
+      "job_id": "6b02a30d539d6349958f46a6",
+      "finished_at": "2026-11-22T08:13:47.090Z",
+      "runner": "fherma-gpu-rtx6000",
+      "commit": "6b4f15d2e6c3a9fc98027908dc9ad63af31f22cc",
+      "image": "fherma/cupqc@sha256:17b7ae721d6effe968f4c2ccf3876cde7a3a77df1eb3f28a1f41ea643a6fa802",
+      "median_s": 0.011004363999999999,
+      "seeds": 6,
+      "passed": 6,
+      "already_entered": false,
+      "qualifies": true,
+      "why": []
+    },
+    {
+      "id": "6b028b64539d6349958cec3b",
+      "job_id": "6b028b27539d6349958ce775",
+      "finished_at": "2026-11-22T06:33:07.882Z",
+      "runner": "fherma-gpu-rtx6000",
+      "commit": "0dbd9897dfe3f225d5e6786c390338f3369ffb6d",
+      "image": "fherma/cupqc@sha256:17b7ae721d6effe968f4c2ccf3876cde7a3a77df1eb3f28a1f41ea643a6fa802",
+      "median_s": 0.0110629,
+      "seeds": 6,
+      "passed": 6,
+      "already_entered": false,
+      "qualifies": true,
+      "why": []
+    }
+  ],
+  "run_validation": {
+    "status": "finished",
+    "passed": 6,
+    "cases": 6,
+    "verify": true,
+    "debug": false,
+    "commit": "01e50ca9970ea92d95744abe9e55d7c23ed8b79a"
+  },
+  "adoption": {
+    "requested_at_utc": "2026-11-26T11:49:24.599020+00:00",
+    "request": {
+      "implementation_id": "6b001062539d63499542ad58",
+      "run_id": "6b02ca3b539d63499593fda4"
+    },
+    "http_status": 201,
+    "response": {
+      "ok": true,
+      "run": "6b02ca3b539d63499593fda4",
+      "entered": true
+    }
+  },
+  "previous_entry": {
+    "rank": 4,
+    "median_ms": 11.1972235,
+    "run_id": "6b0184a3539d6349956693c3"
+  },
+  "verified_board": {
+    "checked_at_utc": "2026-11-26T11:49:46.186476+00:00",
+    "top": [
+      {
+        "rank": 1,
+        "owner": "raj-pathak",
+        "implementation_id": "6b0352e1539d634995a84c49",
+        "median_ms": 7.703342,
+        "status": "ranked",
+        "run_id": "6b0731e9b63eb7cba0f3c2ca",
+        "passed": 3,
+        "seeds": 3
+      },
+      {
+        "rank": 2,
+        "owner": "alakazam",
+        "implementation_id": "6afe9bf0539d63499524a1b3",
+        "median_ms": 10.534306,
+        "status": "ranked",
+        "run_id": "6b069c04b63eb7cba0e8df08",
+        "passed": 3,
+        "seeds": 3
+      },
+      {
+        "rank": 3,
+        "owner": "우리",
+        "implementation_id": "6b001062539d63499542ad58",
+        "median_ms": 10.8910665,
+        "status": "ranked",
+        "run_id": "6b02ca3b539d63499593fda4",
+        "passed": 6,
+        "seeds": 6
+      },
+      {
+        "rank": 4,
+        "owner": "gershon-bialer",
+        "implementation_id": "6af4a34c233d19715496a205",
+        "median_ms": 11.182726,
+        "status": "ranked",
+        "run_id": "6b07d9a1b63eb7cba0ffd19b",
+        "passed": 3,
+        "seeds": 3
+      },
+      {
+        "rank": 5,
+        "owner": "원저자",
+        "implementation_id": "6af9a9a4b97be166849a35ec",
+        "median_ms": 11.33777,
+        "status": "ranked",
+        "run_id": "6b08136ab63eb7cba00357a7",
+        "passed": 3,
+        "seeds": 3
+      }
+    ],
+    "ours": {
+      "rank": 3,
+      "implementation": {
+        "id": "6b001062539d63499542ad58",
+        "slug": "",
+        "name": "",
+        "owner": "우리",
+        "mine": false,
+        "tags": [],
+        "scheme": null,
+        "library": null
+      },
+      "value": 0.010891066500000001,
+      "unit": "s",
+      "status": "ranked",
+      "reason": null,
+      "best": {
+        "point": "b128-n65536-w1747",
+        "value": 0.010891066500000001,
+        "runner": {
+          "id": "6aa6690fd4413d278e91947e",
+          "name": "fherma-gpu-rtx6000",
+          "hardware": "Intel(R) Xeon(R) 6776P · NVIDIA RTX PRO 6000 Blackwell Server Edition · 97887 MiB · 24 cores",
+          "reference": false
+        },
+        "image": "fherma/cupqc@sha256:17b7ae721d6effe968f4c2ccf3876cde7a3a77df1eb3f28a1f41ea643a6fa802",
+        "parameters": null,
+        "accuracy": null,
+        "seeds": 6,
+        "passed": 6,
+        "at": "2026-11-22T11:01:21.563Z",
+        "run": "6b02ca3b539d63499593fda4"
+      },
+      "points": [
+        {
+          "point": "b128-n65536-w1747",
+          "value": 0.010891066500000001,
+          "runner": {
+            "id": "6aa6690fd4413d278e91947e",
+            "name": "fherma-gpu-rtx6000",
+            "hardware": "Intel(R) Xeon(R) 6776P · NVIDIA RTX PRO 6000 Blackwell Server Edition · 97887 MiB · 24 cores",
+            "reference": false
+          },
+          "image": "fherma/cupqc@sha256:17b7ae721d6effe968f4c2ccf3876cde7a3a77df1eb3f28a1f41ea643a6fa802",
+          "parameters": null,
+          "accuracy": null,
+          "seeds": 6,
+          "passed": 6,
+          "at": "2026-11-22T11:01:21.563Z",
+          "run": "6b02ca3b539d63499593fda4"
+        }
+      ],
+      "at": "2026-11-22T11:01:21.563Z",
+      "others": []
+    }
+  },
+  "new_measurement": false,
+  "solution_changed": false,
+  "latest_recheck": {
+    "checked_at_utc": "2026-11-26T13:23:04.676161+00:00",
+    "rank": 3,
+    "median_ms": 10.8910665,
+    "run_id": "6b02ca3b539d63499593fda4",
+    "passed": 6,
+    "seeds": 6
+  }
+}

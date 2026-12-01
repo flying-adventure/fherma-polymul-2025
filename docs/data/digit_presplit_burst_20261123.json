@@ -1,0 +1,158 @@
+{
+  "run": {
+    "id": "6b032c18539d634995a2e9d3",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.027438093,
+          "median": 0.0275096965,
+          "mean": 0.0275096965,
+          "max": 0.0275813
+        },
+        "memory_mb": {
+          "min": 19666.9,
+          "median": 19666.9,
+          "max": 19666.9
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43947,
+            "max": 43947
+          },
+          "gpu_power_w": {
+            "min": 459.3,
+            "max": 459.3
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 50,
+            "max": 50
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 66,
+            "max": 66
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.0814506385,
+            "total": 0.162901277
+          },
+          "d2h_s": {
+            "median": 0.0704116735,
+            "total": 0.140823347
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19666.9,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U r=11062 h=25787 f=11064 z=11085 r2=11107 h2=24500 f2=11074 z2=11052 n=48 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.0275813,
+            "memory_mb": 19666.9,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081175815,
+              "d2h_s": 0.070524394
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.027438093,
+            "memory_mb": 19666.9,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081725462,
+              "d2h_s": 0.070298953
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-22T17:53:30.393Z",
+    "finished_at": "2026-11-22T17:58:31.022Z"
+  },
+  "analysis": {
+    "same_seed_output_sha_equal": true,
+    "note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U r=11062 h=25787 f=11064 z=11085 r2=11107 h2=24500 f2=11074 z2=11052 n=48 c=0/0/0/0/0/0/0",
+    "same_run_us": {
+      "r": 11062,
+      "h": 25787,
+      "f": 11064,
+      "z": 11085,
+      "r2": 11107,
+      "h2": 24500,
+      "f2": 11074,
+      "z2": 11052,
+      "n": 48
+    },
+    "eta_us": 1287,
+    "adopted": false,
+    "decision": "conversion presplit loses; f2 split has no resolved gain; no more scored runs for 9b09eb5",
+    "conversion_slowdown_range_us": [
+      13393,
+      14725
+    ],
+    "cause_not_separated": [
+      "two-window MMA work",
+      "volatile constant loads",
+      "late twiddle loads",
+      "fixed loop schedule"
+    ],
+    "next_evidence": "reuse two positive conversion outputs and inspect constant load scheduling; current source reloads fragments inside each matrix tile"
+  }
+}

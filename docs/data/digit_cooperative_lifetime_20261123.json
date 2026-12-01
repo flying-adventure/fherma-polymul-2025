@@ -1,0 +1,113 @@
+{
+  "source_sha256": "6dbde35589b11a4c2ac604476f6a9db672ca4d313fb4ddca35819d74e0a1fa1e",
+  "address_cpp_sha256": "1c5bcf6708c1a1d82461285299e270cab81d2b8b080e509154b6af63ad3cddf1",
+  "address_copies_matched_to_original_loader": 8388608,
+  "all8192_destination_words_once_per_unit": true,
+  "source_bounds_match_original_with_padding": true,
+  "actual_and_warm_input_padding_bytes": 256,
+  "ASan_UBSan": "pass",
+  "wrong_copy_stride_mutant_detected": true,
+  "fixed_units_per_block": 8,
+  "prefetch_copies_per_thread_per_group": 16,
+  "max_committed_pending_groups_per_thread": 2,
+  "private_values_after_input_release": true,
+  "transpose_and_output_identical_to_private_parent": true,
+  "group_age_trace": [
+    {
+      "unit": 0,
+      "wait_group": 1,
+      "completed": [
+        0
+      ],
+      "pending_after_refill": [
+        1,
+        2
+      ]
+    },
+    {
+      "unit": 1,
+      "wait_group": 1,
+      "completed": [
+        1
+      ],
+      "pending_after_refill": [
+        2,
+        3
+      ]
+    },
+    {
+      "unit": 2,
+      "wait_group": 1,
+      "completed": [
+        2
+      ],
+      "pending_after_refill": [
+        3,
+        4
+      ]
+    },
+    {
+      "unit": 3,
+      "wait_group": 1,
+      "completed": [
+        3
+      ],
+      "pending_after_refill": [
+        4,
+        5
+      ]
+    },
+    {
+      "unit": 4,
+      "wait_group": 1,
+      "completed": [
+        4
+      ],
+      "pending_after_refill": [
+        5,
+        6
+      ]
+    },
+    {
+      "unit": 5,
+      "wait_group": 1,
+      "completed": [
+        5
+      ],
+      "pending_after_refill": [
+        6,
+        7
+      ]
+    },
+    {
+      "unit": 6,
+      "wait_group": 1,
+      "completed": [
+        6
+      ],
+      "pending_after_refill": [
+        7
+      ]
+    },
+    {
+      "unit": 7,
+      "wait_group": 0,
+      "completed": [
+        7
+      ],
+      "pending_after_refill": []
+    }
+  ],
+  "shared_input_bytes": 65536,
+  "disjoint_transpose_bytes": 32768,
+  "ordered_async_hazard_pairs": 3584,
+  "unordered_async_hazard_pairs": 0,
+  "mutants_detected": {
+    "final_wait_zero": 256,
+    "ready_barrier": 1920,
+    "release_barrier": 1440
+  },
+  "scope": "Actual copy address expressions and fixed eight-unit asynchronous ordering model; inherited transpose internals unchanged; not GPU execution or race sanitizer.",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

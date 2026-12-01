@@ -1,0 +1,22 @@
+{
+  "source_sha256": "94e087df4233584ee61c64ab939644af96b7a5f078e70c03fb920e4245cd78bf",
+  "loader_and_cold_fill_source_identical_to_reference": true,
+  "compute_warps": 16,
+  "loader_warps": 2,
+  "threads": 576,
+  "dynamic_shared_bytes": 98304,
+  "warp_tile_words": 512,
+  "disjoint_tile_words": 8192,
+  "scalar_store_bank_multiplicity": 1,
+  "vector_128B_wave_bank_multiplicity": 1,
+  "previous_output_bank_multiplicity": 2,
+  "full_32B_output_sectors_per_warp_job": 64,
+  "unfilled_output_sectors": 0,
+  "same_lane_owns_second_stage_read_and_write": true,
+  "warp_barriers": 3,
+  "grid_sizes_checked": 512,
+  "unit_jobs_checked": 16777216,
+  "scope": "source-bound address, ownership and ordering audit; bank wave model, not GPU timing or race sanitizer",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

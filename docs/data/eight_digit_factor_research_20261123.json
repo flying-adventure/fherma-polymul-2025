@@ -1,0 +1,23 @@
+{
+  "session_id": "atXRRodxYYvVPSD8",
+  "reports": [
+    {
+      "scope": "math",
+      "sha256": "f3c6f6f19f3d8cc21daec7a73f091aeb84ea86b0a57585e8b87c6a8e2f99ae13",
+      "saved_report": "docs/data/eight_digit_factor_audit_math_20261123.md"
+    },
+    {
+      "scope": "generator",
+      "sha256": "99a83e5e183be193722494fc9fb8b3aaf6218b28152bde98594502ff31c5ef7b",
+      "saved_report": "docs/data/eight_digit_factor_audit_generator_20261123.md"
+    },
+    {
+      "scope": "actual CUDA excerpts: modular arithmetic, roots and gb, final GS",
+      "sha256": "5068b3f7af10202237ea4fc74cfa4d72b080059e12313d5de0be2c9edbaebe10",
+      "saved_report": "docs/data/eight_digit_factor_audit_cuda_20261123.md"
+    }
+  ],
+  "actual_cuda_excerpts_followup": "completed",
+  "GPU_review_complete": false,
+  "specific_followup": "actual cv_mod, gq/psi/omega, B scale, final GS and source prefix flags provided as message"
+}

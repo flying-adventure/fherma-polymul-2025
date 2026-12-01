@@ -1,0 +1,73 @@
+{
+  "design": "A+B0+B1+T0+T1;T alternates by product parity",
+  "four_plane_with_extra_edge": {
+    "T_slots": 1,
+    "batch": 128,
+    "phase_nodes": 768,
+    "extra_inverse_edge": true,
+    "crt_reuse_edge": true,
+    "unordered_conflicts": 0,
+    "first_counterexample": null,
+    "inverse_before_next_same_T_write_pairs": 127,
+    "same_T_reuse_pairs": 127
+  },
+  "four_plane_without_extra_edge": {
+    "T_slots": 1,
+    "batch": 128,
+    "phase_nodes": 768,
+    "extra_inverse_edge": false,
+    "crt_reuse_edge": true,
+    "unordered_conflicts": 381,
+    "first_counterexample": [
+      [
+        0,
+        "f_write"
+      ],
+      [
+        1,
+        "f_write"
+      ],
+      "T0"
+    ],
+    "inverse_before_next_same_T_write_pairs": 0,
+    "same_T_reuse_pairs": 127
+  },
+  "five_plane_no_extra_edge": {
+    "T_slots": 2,
+    "batch": 128,
+    "phase_nodes": 768,
+    "extra_inverse_edge": false,
+    "crt_reuse_edge": true,
+    "unordered_conflicts": 0,
+    "first_counterexample": null,
+    "inverse_before_next_same_T_write_pairs": 126,
+    "same_T_reuse_pairs": 126
+  },
+  "missing_CRT_reuse_guard_mutant": {
+    "T_slots": 2,
+    "batch": 128,
+    "phase_nodes": 768,
+    "extra_inverse_edge": false,
+    "crt_reuse_edge": false,
+    "unordered_conflicts": 68544,
+    "first_counterexample": [
+      [
+        0,
+        "f_tail"
+      ],
+      [
+        2,
+        "conv"
+      ],
+      "B0/23"
+    ],
+    "inverse_before_next_same_T_write_pairs": 0,
+    "same_T_reuse_pairs": 126
+  },
+  "proof_chain": "inverse(j) -> crt(j) -> conv(j+2) -> f2(j+2) -> write T[j%2]",
+  "extra_storage_vs_three_plane_MiB": 68,
+  "extra_storage_vs_four_plane_MiB": 34,
+  "scope": "abstract phase ordering only;CUDA implementation, source binding, GPU correctness and speed pending",
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false
+}

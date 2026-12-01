@@ -1,0 +1,119 @@
+{
+  "sources": {
+    "padded_CPU_commit": "75bff28abe919ab242a4ff01e9767724b9355773",
+    "GPU_and_probe_integration_commit": "5fa3f60c805b4eb378986d411e94d383e7a2a348",
+    "sources": {
+      "solve.cu": "229a77d8a96b786614bd679e7cd7806ebce7680aebba11d026e046e049939306",
+      "cpu_p.inc": "ea5c720b90134ce513150c74454c522d45cb133b8a866c61f86655362f8fd32b",
+      "cpu_p.cpp": "bfabcea72c44a7ff7665a3115e297f0ab5e4c2ddc2f6b0aa1ad7d5a7e3e9f07c",
+      "cpu_probe.cpp": "97f575ae5006c853af01bbd8d90f362734ec3cde5ebff9360b7bf117b284a34f",
+      "cpu_ops.h": "1efdb2c7294dc36e3ac250eca1d4f6d8d4cac559005d5fa2bac4965a8a4fc965",
+      "cpu_mul.h": "e1d6f9305f1ea5b4462af3ddfdc3f55ed69ac43f9ea8bcbafb2827acef2bf970",
+      "simd.h": "e26e46b7998f3e7ca102c8f32a815ba6436ed416677bc6e1e0db86ae61c522dc",
+      "CMakeLists.txt": "8603c86e620de1556b9bf70042f5b6d783ae96c0215f3267b6dc59813604c7a8",
+      "warm.txt": "dcf7fc77e7ac3d1e22e1b99797069ad2df7dbad311966921f2f7787c07b2b881"
+    },
+    "variants": {
+      "r": "23 workers, default scheduler",
+      "l": "12 workers, default scheduler",
+      "a": "12 workers, one allowed logical CPU per physical core"
+    },
+    "CPU_input_computation_in_run_only": true
+  },
+  "native_ptx_cmake_link": true,
+  "gpu5_exact_narrowv": true,
+  "gpu_kernel_hashes": {
+    "k_crt8": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+    "k_crt": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+    "k_i1": "2616157fb794978f6c8c75ccd3f0556f617121d00137fbe16cdf11687a9097f8",
+    "k_f2": "25629eaf25ee64733691a5d491f504364a9a7effa659332a46a2f2067a0fb1be",
+    "k_conv": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed"
+  },
+  "all_gpu_stack_local_zero": true,
+  "resources": "\nFatbin elf code:\n================\narch = sm_120a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /out/src/solve.cu\n\nResource usage:\n Common:\n  GLOBAL:0 CONSTANT[3]:864\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_crt8ILi0EEEvPKjPjPK5uint2iS2_:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:48 CONSTANT[0]:936 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e35k_crtILi0EEEvPKjPjPK5uint2i:\n  REG:122 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:192 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_i1ILi0EEEvPjPK5uint2:\n  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:912 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e34k_f2ILi0EEEvPKjPjS2_PK5uint2S2_S6_:\n  REG:123 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function _ZN40_GLOBAL__N__5060379c_8_solve_cu_798e97e36k_convILi0EEEvPKjS2_PjS3_PK5uint2S6_S6_i:\n  REG:96 STACK:0 SHARED:1056 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:956 TEXTURE:0 SURFACE:0 SAMPLER:0\n\nFatbin ptx code:\n================\narch = sm_120\ncode version = [8,7]\nhost = linux\ncompile_size = 64bit\ncompressed\nidentifier = /out/src/solve.cu\nptxasOptions =  --generate-line-info \n",
+  "cpu_normalized_functions": [
+    {
+      "function": "cpumul::(anonymous namespace)::ntt_fwd(unsigned long*, cpumul::(anonymous namespace)::PrimeTab const&, int, int)",
+      "instruction_count": 349,
+      "normalized_sha256": "26991658be83d3d287f7ab8e32d447cd98832817fc878a3890c6e7dd4f1d3759"
+    },
+    {
+      "function": "cpumul::(anonymous namespace)::ntt_inv(unsigned long*, cpumul::(anonymous namespace)::PrimeTab const&, int, int)",
+      "instruction_count": 337,
+      "normalized_sha256": "a6098626e6645dbe2b49837a8fe22217aa7e2371a80a26572491ce50764a38b1"
+    },
+    {
+      "function": "cpumul::(anonymous namespace)::task_crt(cpumul::Engine*, int, unsigned int*, int, int)",
+      "instruction_count": 993,
+      "normalized_sha256": "7e8dcb886a0a2a227666a2b35546640120a2c6254e746656999bc8867d9653f4"
+    },
+    {
+      "function": "cpumul::(anonymous namespace)::task_crt(cpumul::Engine*, int, unsigned int*, int, int) [clone .constprop.0]",
+      "instruction_count": 993,
+      "normalized_sha256": "82e01d20e6e0bb77d72b3f80998814b30ff1e95e7405eb9fdac56f1c02888aad"
+    },
+    {
+      "function": "cpumul::(anonymous namespace)::task_pw(cpumul::Engine*, int, int, int, int)",
+      "instruction_count": 515,
+      "normalized_sha256": "0d613312b929a12b50c5fa8a9adbff0a28dd884377dc2ad8bfb8e29afdbc0287"
+    },
+    {
+      "function": "cpumul::(anonymous namespace)::task_pw(cpumul::Engine*, int, int, int, int) [clone .constprop.0]",
+      "instruction_count": 515,
+      "normalized_sha256": "38e02f488dcb7fe139e44f8a775b7d57d87559876814b3fd04c0e4d5d24b03de"
+    },
+    {
+      "function": "cpumul::(anonymous namespace)::worker(cpumul::Engine*)",
+      "instruction_count": 436,
+      "normalized_sha256": "a5285bda67e582fe105ed2a6b7364933515d58812729a48784e81a0bc4fff7a0"
+    },
+    {
+      "function": "cpumul::(anonymous namespace)::worker(cpumul::Engine*) [clone .cold]",
+      "instruction_count": 19,
+      "normalized_sha256": "cceff39bbf737571f61ef693a6c544d09fd3f8ab25c03982f4505bda04d909db"
+    }
+  ],
+  "cpu_normalization_scope": "namespace, absolute branch addresses, comments/relocations, alignment nops, byte-continuation lines; not full object equality",
+  "small_actual_probe": {
+    "log_n": 4,
+    "workers": [
+      2,
+      1,
+      1
+    ],
+    "rounds": 3,
+    "asan_ubsan": true,
+    "leak_detection_disabled_under_qemu": true,
+    "independent_oracle": "3 products a*1=a",
+    "all_three_outputs_match": true,
+    "only_second_call_reports": true,
+    "gpu_mismatch_detected": true,
+    "invalid_affinity_index_detected": true,
+    "output": "J r=1276/2244/3270 l=1906/3887/5709 a=1883/3791/5760 r2=1256/2245/3319 l2=1861/3872/5803 a2=1869/4011/5778 c0 g0 e0 n3 w2/1 T15/15/0/g-1\nprobe call selection and all3 CPU answers passed; GPU mismatch and invalid affinity detected\n"
+  },
+  "server": {
+    "workers": [
+      23,
+      12,
+      12
+    ],
+    "pin_last_variant": "one allowed logical CPU per physical core",
+    "rounds": 36,
+    "each_label_at_each_position": 6,
+    "forward_reverse_rounds": [
+      18,
+      18
+    ],
+    "product_counts": [
+      1,
+      2,
+      3
+    ],
+    "expected_topology": "24 logical/12 physical/1 NUMA/GPU node0"
+  },
+  "native_speed_verified": false,
+  "gpu_overlap_speed_verified": false,
+  "queued": true,
+  "bench_commit": "59915c6ab21a6fa610ac80660f7ed3ae70d13de0",
+  "queued_date_kst": "2026-11-22 21:22"
+}

@@ -1,0 +1,199 @@
+{
+  "base_commit": "7e496f5783c6062047fa1dea53541180cf8caf5e",
+  "source_sha256": "747d3c4593ca2a5317ebfbaad91c7f327d04688c1388df698cb414a9190ecae6",
+  "source_reproduces": true,
+  "variants": {
+    "on": {
+      "code": {
+        "k_crt8": {
+          "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+          "encoded_bytes": 56320,
+          "non_NOP_instructions": 3304
+        },
+        "k_crt": {
+          "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+          "encoded_bytes": 90752,
+          "non_NOP_instructions": 5250
+        },
+        "k_i1": {
+          "sha256": "8a2690808e6f9186e27aafd5e90d21a6101bd072564c9cd2f228147a875d7aa9",
+          "encoded_bytes": 37760,
+          "non_NOP_instructions": 2348
+        },
+        "k_f2": {
+          "sha256": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644",
+          "encoded_bytes": 65664,
+          "non_NOP_instructions": 4079
+        },
+        "k_conv": {
+          "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+          "encoded_bytes": 24576,
+          "non_NOP_instructions": 1498
+        },
+        "k_icrt64": {
+          "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+          "encoded_bytes": 98816,
+          "non_NOP_instructions": 5949
+        }
+      },
+      "resources": {
+        "k_crt8": {
+          "REG": 128,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 32,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        },
+        "k_icrt64": {
+          "REG": 120,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      }
+    },
+    "off": {
+      "code": {
+        "k_crt8": {
+          "sha256": "75da02f25be71dd28d772dabdd2ca8a695e9c4130c7a8f359e9b85eb8db70850",
+          "encoded_bytes": 56320,
+          "non_NOP_instructions": 3304
+        },
+        "k_crt": {
+          "sha256": "289d9dd14e8b704fe0a0e1add327e13ecbc03acbfcaa2d1f84fe02c5a7dca021",
+          "encoded_bytes": 90752,
+          "non_NOP_instructions": 5250
+        },
+        "k_i1": {
+          "sha256": "dd21af7c63e7a1301a43880b583c3e6d61e098a36b01e53827b884672a1fa050",
+          "encoded_bytes": 5760,
+          "non_NOP_instructions": 349
+        },
+        "k_f2": {
+          "sha256": "69e05bebd6acabd4a5c5e159e36fadc018956151f9e932b058c82fd916840644",
+          "encoded_bytes": 65664,
+          "non_NOP_instructions": 4079
+        },
+        "k_conv": {
+          "sha256": "b8529033a5c62fcd7d587fff40e1c3b553bf2ed4b59f9d60d8eadca4a470e8ed",
+          "encoded_bytes": 24576,
+          "non_NOP_instructions": 1498
+        },
+        "k_icrt64": {
+          "sha256": "68ed7ee0763e811eb21c7c6cb476740c3ddd61ad78f8dd75312a895095983137",
+          "encoded_bytes": 98816,
+          "non_NOP_instructions": 5949
+        }
+      },
+      "resources": {
+        "k_crt8": {
+          "REG": 128,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_crt": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_i1": {
+          "REG": 32,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        "k_f2": {
+          "REG": 122,
+          "STACK": 0,
+          "SHARED": 17472,
+          "LOCAL": 0
+        },
+        "k_conv": {
+          "REG": 96,
+          "STACK": 0,
+          "SHARED": 1056,
+          "LOCAL": 0
+        },
+        "k_icrt64": {
+          "REG": 120,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      }
+    }
+  },
+  "compile_screen": {
+    "1": {
+      "REG": 32,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "2": {
+      "REG": 32,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "4": {
+      "REG": 32,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "8": {
+      "REG": 32,
+      "STACK": 0,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "16": {
+      "REG": 32,
+      "STACK": 32,
+      "SHARED": 1024,
+      "LOCAL": 0
+    },
+    "32": {
+      "REG": 32,
+      "STACK": 32,
+      "SHARED": 1024,
+      "LOCAL": 0
+    }
+  },
+  "off_all6_kernels_exact_parent": true,
+  "on_other5_kernels_exact_parent": true,
+  "graph_allocation_and_host_path_unchanged": true,
+  "actual_cpp_source_checks_bound": true,
+  "columns": 8,
+  "i1_CTA_count": 992,
+  "parent_i1_CTA_count": 7936,
+  "GPU_correctness_verified": false,
+  "GPU_speed_verified": false,
+  "instruction_count_scope": "parent handles1 column,new handles8;static counts are not directly comparable speed evidence"
+}

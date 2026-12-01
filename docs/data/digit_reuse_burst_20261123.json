@@ -1,0 +1,170 @@
+{
+  "commit": "c11cd6464271d047af890c05e91a8434153a2ec8",
+  "label": "bench-digit-reuse",
+  "job_id": "6b03be30539d634995b42137",
+  "run": {
+    "id": "6b03c3a0539d634995b51e22",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.012332902,
+          "median": 0.012340114,
+          "mean": 0.012340114,
+          "max": 0.012347326
+        },
+        "memory_mb": {
+          "min": 19669.7,
+          "median": 19669.7,
+          "max": 19669.7
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 43947,
+            "max": 43947
+          },
+          "gpu_power_w": {
+            "min": 468.9,
+            "max": 468.9
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 56,
+            "max": 56
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 68,
+            "max": 68
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.082301839,
+            "total": 0.164603678
+          },
+          "d2h_s": {
+            "median": 0.07070836550000001,
+            "total": 0.14141673100000002
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19669.7,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ED e=0/0/0 o=0/0/0/0 p6 U r=11159 h=12467 v=18806 f=11185 r2=11187 h2=12403 v2=19419 f2=11182 n=48 c=0/0/0/0/0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.012332902,
+            "memory_mb": 19669.7,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082237884,
+              "d2h_s": 0.071275902
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.012347326,
+            "memory_mb": 19669.7,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082365794,
+              "d2h_s": 0.070140829
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T04:40:04.979Z",
+    "finished_at": "2026-11-23T04:45:28.857Z"
+  },
+  "normal_output_shas_match_reference": true,
+  "extremes_and_oracles_all_zero": true,
+  "burst_us": {
+    "r": 11159,
+    "h": 12467,
+    "v": 18806,
+    "f": 11185,
+    "r2": 11187,
+    "h2": 12403,
+    "v2": 19419,
+    "f2": 11182
+  },
+  "duplicate_eta_us": 613,
+  "comparison": {
+    "h": {
+      "range_us": [
+        1216,
+        1308
+      ],
+      "passes_gain_gate": false
+    },
+    "v": {
+      "range_us": [
+        7619,
+        8260
+      ],
+      "passes_gain_gate": false
+    },
+    "f": {
+      "range_us": [
+        -5,
+        26
+      ],
+      "passes_gain_gate": false
+    }
+  },
+  "interpretation": "Both reuse implementations lose; f2 split has no resolved gain. h-v jointly changes fragment and T4 loads. Large volatile duplicate variation is retained.",
+  "next": "Resident-T4 combination justified by current repeated table reads and historical jobwise-T4 loss; do not rescore these unchanged losing variants."
+}

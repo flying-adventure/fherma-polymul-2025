@@ -1,0 +1,207 @@
+{
+  "label": "bench-eight-stages",
+  "commit": "4ef4d66b4982abb44923a0a4f0d25f846bbe6cd9",
+  "job_id": "6b042340539d634995c435ee",
+  "run": {
+    "id": "6b04282f539d634995c548a3",
+    "status": "finished",
+    "cases": 3,
+    "passed": 2,
+    "points": [
+      {
+        "point": "B128-N65536-W1747",
+        "seeds": 3,
+        "passed": 2,
+        "unjudged": 0,
+        "lost": 1,
+        "seconds": {
+          "min": 0.011083487,
+          "median": 0.0110860865,
+          "mean": 0.0110860865,
+          "max": 0.011088686
+        },
+        "memory_mb": {
+          "min": 19629.6,
+          "median": 19629.6,
+          "max": 19629.6
+        },
+        "metrics": {
+          "gpu_mem_mb": {
+            "min": 22117,
+            "max": 22117
+          },
+          "gpu_power_w": {
+            "min": 464.9,
+            "max": 464.9
+          },
+          "gpu_util_pct": {
+            "min": 100,
+            "max": 100
+          },
+          "gpu_mem_util_pct": {
+            "min": 48,
+            "max": 48
+          },
+          "gpu_sm_clock_mhz": {
+            "min": 2422,
+            "max": 2422
+          },
+          "gpu_mem_clock_mhz": {
+            "min": 12481,
+            "max": 12481
+          },
+          "gpu_temp_c": {
+            "min": 60,
+            "max": 60
+          }
+        },
+        "stages": {
+          "h2d_s": {
+            "median": 0.08216781749999999,
+            "total": 0.16433563499999998
+          },
+          "d2h_s": {
+            "median": 0.0707407805,
+            "total": 0.141481561
+          }
+        },
+        "cases": [
+          {
+            "seed": 0,
+            "status": "crashed",
+            "seconds": null,
+            "memory_mb": 19629.6,
+            "passed": false,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": null,
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": "fherma_d2h: ST r=6885/4814/2141/3658/17495/11170 e=11245/6818/2103/3675/23834/16786 r2=6858/4767/2140/3620/17366/11236 e2=11235/6823/2105/3701/23851/16794 n=24 c=0/0/0",
+            "output_sha": null
+          },
+          {
+            "seed": 1,
+            "status": "ok",
+            "seconds": 0.011088686,
+            "memory_mb": 19629.6,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.082773744,
+              "d2h_s": 0.071259004
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "0586b85dfc3dddc724a3b4b3424c38355d7b66f0a3a680fb8f1b97535daf1d98"
+          },
+          {
+            "seed": 2,
+            "status": "ok",
+            "seconds": 0.011083487,
+            "memory_mb": 19629.6,
+            "passed": true,
+            "encoding_s": null,
+            "encrypt_s": null,
+            "decrypt_s": null,
+            "decoding_s": null,
+            "stages": {
+              "h2d_s": 0.081561891,
+              "d2h_s": 0.070222557
+            },
+            "result_level": null,
+            "ciphertexts_in": null,
+            "ciphertexts_out": null,
+            "note": null,
+            "output_sha": "59aaf1730945402a62150b3e6f9fe67b45cf1f42701af263bf78c0409a4437e0"
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-11-23T11:49:05.502Z",
+    "finished_at": "2026-11-23T11:53:12.303Z",
+    "failure": null
+  },
+  "diagnostic_note": "fherma_d2h: ST r=6885/4814/2141/3658/17495/11170 e=11245/6818/2103/3675/23834/16786 r2=6858/4767/2140/3620/17366/11236 e2=11235/6823/2105/3701/23851/16794 n=24 c=0/0/0",
+  "measurements_us": {
+    "r": [
+      6885,
+      4814,
+      2141,
+      3658,
+      17495,
+      11170
+    ],
+    "e": [
+      11245,
+      6818,
+      2103,
+      3675,
+      23834,
+      16786
+    ],
+    "r2": [
+      6858,
+      4767,
+      2140,
+      3620,
+      17366,
+      11236
+    ],
+    "e2": [
+      11235,
+      6823,
+      2105,
+      3701,
+      23851,
+      16794
+    ]
+  },
+  "difference_ranges_us": {
+    "conv": {
+      "min_us": 4350,
+      "max_us": 4387
+    },
+    "f2": {
+      "min_us": 2004,
+      "max_us": 2056
+    },
+    "i1": {
+      "min_us": -38,
+      "max_us": -35
+    },
+    "crt": {
+      "min_us": 17,
+      "max_us": 81
+    },
+    "serial_total": {
+      "min_us": 6339,
+      "max_us": 6485
+    },
+    "production_pipeline": {
+      "min_us": 5550,
+      "max_us": 5624
+    }
+  },
+  "serial_full_output_differences": [
+    0,
+    0,
+    0
+  ],
+  "normal_cases_are": "baseline 07df798, not eight-digit candidate",
+  "interpretation_limit": "serialized event graph changes overlap and cache; not an additive attribution of production pipeline",
+  "next_actions": [
+    "prioritize input extraction cost in conv",
+    "test independently reviewed A stash for measured f2 regression",
+    "prepare factor+stash interaction test",
+    "investigate missing CRT saving"
+  ]
+}
